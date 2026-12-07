@@ -1,1 +1,34 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¥¹±Õ‘”€‰¤É}‰ÕÌ¹ ˆ((¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ()ÍÑ…Ñ¥Œ$É}!…¹‘±•QåÁ••˜¤ÉŒÄì()Ù½¥¤É}‰ÕÍ}¥¹¥Ð¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=	}1-}9	1 ¤ì(€€€}}!1}I}$ÉÅ}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|àðA%=}A%9|äì(€€€Á¥¼¹5½‘”€ôA%=}5=}}=ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì€¼¨Ñ¥Ù„±½ÌÁÕ±°µÕÀ¥¹Ñ•É¹½Ì“¥‰¥±•Ì‘•°MQ4ÌÈ¸€¨¼(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}Ñ}$ÉÄì(€€€!1}A%=}%¹¥Ð¡A%=°€™Á¥¼¤ì((€€€¤ÉŒÄ¹%¹ÍÑ…¹”€ô$ÉÄì(€€€¤ÉŒÄ¹%¹¥Ð¹±½­MÁ••€ô€ÄÀÀÀÀÁTì€¼¨€ÄÀÀ­!è•ÍÓ…¹‘…ÈÁ…É„=1äMÌÀÜà¸€¨¼(€€€¤ÉŒÄ¹%¹¥Ð¹ÕÑåå±”€ô$É}UQee1|Èì(€€€¤ÉŒÄ¹%¹¥Ð¹=Ý¹‘‘É•ÍÌÄ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ð¹‘‘É•ÍÍ¥¹5½‘”€ô$É}IMM%95=|Ý	%Pì(€€€¤ÉŒÄ¹%¹¥Ð¹Õ…±‘‘É•ÍÍ5½‘”€ô$É}U1IMM}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ð¹=Ý¹‘‘É•ÍÌÈ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ð¹•¹•É…±…±±5½‘”€ô$É}9I111}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ð¹9½MÑÉ•Ñ¡5½‘”€ô$É}9=MQIQ!}%M	1ì(€€€¥˜€¡!1}$É}%¹¥Ð ™¤ÉŒÄ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô()$É}!…¹‘±•QåÁ••˜€©¤É}‰ÕÍ}¡…¹‘±”¡Ù½¥¤)ì(€€€É•ÑÕÉ¸€™¤ÉŒÄì)ô(
+#include "i2c_bus.h"
+
+#include "system.h"
+
+static I2C_HandleTypeDef i2c1;
+
+void i2c_bus_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    __HAL_RCC_I2C1_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_8 | GPIO_PIN_9;
+    gpio.Mode = GPIO_MODE_AF_OD;
+    gpio.Pull = GPIO_PULLUP; /* Activa los pull-up internos dÃ©biles del STM32. */
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF4_I2C1;
+    HAL_GPIO_Init(GPIOB, &gpio);
+
+    i2c1.Instance = I2C1;
+    i2c1.Init.ClockSpeed = 100000U; /* 100 kHz estÃ¡ndar para OLED y SD3078. */
+    i2c1.Init.DutyCycle = I2C_DUTYCYCLE_2;
+    i2c1.Init.OwnAddress1 = 0U;
+    i2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+    i2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+    i2c1.Init.OwnAddress2 = 0U;
+    i2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+    i2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+    if (HAL_I2C_Init(&i2c1) != HAL_OK) Error_Handler();
+}
+
+I2C_HandleTypeDef *i2c_bus_handle(void)
+{
+    return &i2c1;
+}

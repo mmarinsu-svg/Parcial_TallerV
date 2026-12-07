@@ -1,1 +1,7 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜AA} (‘•™¥¹”AA} ()Ù½¥…ÁÁ}¥¹¥Ğ¡Ù½¥¤ì)Ù½¥…ÁÁ}±½½À¡Ù½¥¤ì((•¹‘¥˜€¼¨AA} €¨¼(
+#ifndef APP_H
+#define APP_H
+
+void app_init(void);
+void app_loop(void);
+
+#endif /* APP_H */

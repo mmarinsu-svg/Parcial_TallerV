@@ -1,1 +1,533 @@
-®•y€hr∑öµÎ-≠Ê¶}”©z∂≠äâÁ¢⁄^Æh≠µÁEj)^v⁄≠Ê≠zÀky©ütÍ^≠´b¢yË∂ó´ö+my—ZäWù∂á+y´^≤⁄ﬁjg›:ó´jÿ®ûz-•ÍÊä€^tº®®(ÄÄ®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®(ÄÄ®Åô•±îÄÄÄÅÕ—¥Ã…ò—··}°Ö±}ù¡•ºπå(ÄÄ®ÅÖ’—°Ω»ÄÅ5Å¡¡±•çÖ—•Ω∏ÅQïÖ¥(ÄÄ®Åâ…•ïòÄÄÅA%<Å!0ÅµΩë’±îÅë…•Ÿï»∏(ÄÄ®ÄÄÄÄÄÄÄÄÄÅQ°•ÃÅô•±îÅ¡…ΩŸ•ëïÃÅô•…µ›Ö…îÅô’πç—•ΩπÃÅ—ºÅµÖπÖùîÅ—°îÅôΩ±±Ω›•πúÄ(ÄÄ®ÄÄÄÄÄÄÄÄÄÅô’πç—•ΩπÖ±•—•ïÃÅΩòÅ—°îÅïπï…Ö∞ÅA’…¡ΩÕîÅ%π¡’–Ω=’—¡’–Ä°A%<§Å¡ï…•¡°ï…Ö∞Ë(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄ¨Å%π•—•Ö±•ÈÖ—•Ω∏ÅÖπêÅëîµ•π•—•Ö±•ÈÖ—•Ω∏Åô’πç—•ΩπÃ(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄ¨Å%<ÅΩ¡ï…Ö—•Ω∏Åô’πç—•ΩπÃ(ÄÄ®(ÄÄ®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®(ÄÄ®ÅÖ——ïπ—•Ω∏(ÄÄ®(ÄÄ®ÅΩ¡Â…•ù°–Ä°å§Ä»¿ƒ‹ÅMQ5•ç…Ωï±ïç—…Ωπ•çÃ∏(ÄÄ®Å±∞Å…•ù°—ÃÅ…ïÕï…Ÿïê∏(ÄÄ®(ÄÄ®ÅQ°•ÃÅÕΩô—›Ö…îÅ•ÃÅ±•çïπÕïêÅ’πëï»Å—ï…µÃÅ—°Ö–ÅçÖ∏ÅâîÅôΩ’πêÅ•∏Å—°îÅ1%9MÅô•±î(ÄÄ®Å•∏Å—°îÅ…ΩΩ–Åë•…ïç—Ω…‰ÅΩòÅ—°•ÃÅÕΩô—›Ö…îÅçΩµ¡Ωπïπ–∏(ÄÄ®Å%òÅπºÅ1%9MÅô•±îÅçΩµïÃÅ›•—†Å—°•ÃÅÕΩô—›Ö…î∞Å•–Å•ÃÅ¡…ΩŸ•ëïêÅLµ%L∏(ÄÄ®(ÄÄ®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®(ÄÅŸï…âÖ—•¥(ÄÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄåååååÅA%<ÅAï…•¡°ï…Ö∞ÅôïÖ—’…ïÃÄååååå(ÄÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ(ÄÅl∏πtÄ(ÄÅM’â©ïç–Å—ºÅ—°îÅÕ¡ïç•ô•åÅ°Ö…ë›Ö…îÅç°Ö…Öç—ï…•Õ—•çÃÅΩòÅïÖç†Å$Ω<Å¡Ω…–Å±•Õ—ïêÅ•∏Å—°îÅëÖ—ÖÕ°ïï–∞ÅïÖç†(ÄÅ¡Ω…–Åâ•–ÅΩòÅ—°îÅïπï…Ö∞ÅA’…¡ΩÕîÅ%<Ä°A%<§ÅAΩ…—Ã∞ÅçÖ∏ÅâîÅ•πë•Ÿ•ë’Ö±±‰ÅçΩπô•ù’…ïêÅâ‰ÅÕΩô—›Ö…î(ÄÅ•∏ÅÕïŸï…Ö∞ÅµΩëïÃË(ÄÄ†¨§Å%π¡’–ÅµΩëîÄ(ÄÄ†¨§ÅπÖ±ΩúÅµΩëî(ÄÄ†¨§Å=’—¡’–ÅµΩëî(ÄÄ†¨§Å±—ï…πÖ—îÅô’πç—•Ω∏ÅµΩëî(ÄÄ†¨§Å·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–Å±•πïÃ((ÄÅl∏πtÄÄ(ÄÅ’…•πúÅÖπêÅ©’Õ–ÅÖô—ï»Å…ïÕï–∞Å—°îÅÖ±—ï…πÖ—îÅô’πç—•ΩπÃÅÖπêÅï·—ï…πÖ∞Å•π—ï……’¡–ÄÄ(ÄÅ±•πïÃÅÖ…îÅπΩ–ÅÖç—•ŸîÅÖπêÅ—°îÅ$Ω<Å¡Ω…—ÃÅÖ…îÅçΩπô•ù’…ïêÅ•∏Å•π¡’–Åô±ΩÖ—•πúÅµΩëî∏(ÄÄ(ÄÅl∏πtÄÄÄ(ÄÅ±∞ÅA%<Å¡•πÃÅ°ÖŸîÅ›ïÖ¨Å•π—ï…πÖ∞Å¡’±∞µ’¿ÅÖπêÅ¡’±∞µëΩ›∏Å…ïÕ•Õ—Ω…Ã∞Å›°•ç†ÅçÖ∏ÅâîÄ(ÄÅÖç—•ŸÖ—ïêÅΩ»ÅπΩ–∏((ÄÅl∏πt(ÄÅ%∏Å=’—¡’–ÅΩ»Å±—ï…πÖ—îÅµΩëî∞ÅïÖç†Å%<ÅçÖ∏ÅâîÅçΩπô•ù’…ïêÅΩ∏ÅΩ¡ï∏µë…Ö•∏ÅΩ»Å¡’Õ†µ¡’±∞(ÄÅ—Â¡îÅÖπêÅ—°îÅ%<ÅÕ¡ïïêÅçÖ∏ÅâîÅÕï±ïç—ïêÅëï¡ïπë•πúÅΩ∏Å—°îÅYÅŸÖ±’î∏((ÄÅl∏πtÄÄ(ÄÅ±∞Å¡Ω…—ÃÅ°ÖŸîÅï·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–ÅçÖ¡Öâ•±•—‰∏ÅQºÅ’ÕîÅï·—ï…πÖ∞Å•π—ï……’¡–Ä(ÄÅ±•πïÃ∞Å—°îÅ¡Ω…–Åµ’Õ–ÅâîÅçΩπô•ù’…ïêÅ•∏Å•π¡’–ÅµΩëî∏Å±∞ÅÖŸÖ•±Öâ±îÅA%<Å¡•πÃÅÖ…îÄ(ÄÅçΩππïç—ïêÅ—ºÅ—°îÄƒÿÅï·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–Å±•πïÃÅô…Ω¥ÅaQ$¿Å—ºÅaQ$ƒ‘∏(ÄÄ(ÄÅl∏πt(ÄÅQ°îÅï·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–ÅçΩπ—…Ω±±ï»ÅçΩπÕ•Õ—ÃÅΩòÅ’¿Å—ºÄ»ÃÅïëùîÅëï—ïç—Ω…ÃÄ(ÄÄ†ƒÿÅ±•πïÃÅÖ…îÅçΩππïç—ïêÅ—ºÅA%<§ÅôΩ»Åùïπï…Ö—•πúÅïŸïπ–Ω•π—ï……’¡–Å…ï≈’ïÕ—ÃÄ°ïÖç†Ä(ÄÅ•π¡’–Å±•πîÅçÖ∏ÅâîÅ•πëï¡ïπëïπ—±‰ÅçΩπô•ù’…ïêÅ—ºÅÕï±ïç–Å—°îÅ—Â¡îÄ°•π—ï……’¡–ÅΩ»ÅïŸïπ–§Ä(ÄÅÖπêÅ—°îÅçΩ……ïÕ¡Ωπë•πúÅ—…•ùùï»ÅïŸïπ–Ä°…•Õ•πúÅΩ»ÅôÖ±±•πúÅΩ»ÅâΩ—†§∏ÅÖç†Å±•πîÅçÖ∏Ä(ÄÅÖ±ÕºÅâîÅµÖÕ≠ïêÅ•πëï¡ïπëïπ—±‰∏Ä((ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄåååååÅ!Ω‹Å—ºÅ’ÕîÅ—°•ÃÅë…•Ÿï»Äååååå(ÄÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÄÄ(ÄÅl∏πt(ÄÄÄÄ†å§ÅπÖâ±îÅ—°îÅA%<Å!Åç±Ωç¨Å’Õ•πúÅ—°îÅôΩ±±Ω›•πúÅô’πç—•Ω∏ËÅ}}!1}I}A%=·}1-}9	1†§∏Ä((ÄÄÄÄ†å§ÅΩπô•ù’…îÅ—°îÅA%<Å¡•∏°Ã§Å’Õ•πúÅ!1}A%=}%π•–†§∏(ÄÄÄÄÄÄÄÄ†¨¨§ÅΩπô•ù’…îÅ—°îÅ%<ÅµΩëîÅ’Õ•πúÄâ5ΩëîàÅµïµâï»Åô…Ω¥ÅA%=}%π•—QÂ¡ïïòÅÕ—…’ç—’…î(ÄÄÄÄÄÄÄÄ†¨¨§Åç—•ŸÖ—îÅA’±∞µ’¿∞ÅA’±∞µëΩ›∏Å…ïÕ•Õ—Ω»Å’Õ•πúÄâA’±∞àÅµïµâï»Åô…Ω¥ÅA%=}%π•—QÂ¡ïïòÄ(ÄÄÄÄÄÄÄÄÄÄÄÄÅÕ—…’ç—’…î∏(ÄÄÄÄÄÄÄÄ†¨¨§Å%∏ÅçÖÕîÅΩòÅ=’—¡’–ÅΩ»ÅÖ±—ï…πÖ—îÅô’πç—•Ω∏ÅµΩëîÅÕï±ïç—•Ω∏ËÅ—°îÅÕ¡ïïêÅ•ÃÄ(ÄÄÄÄÄÄÄÄÄÄÄÄÅçΩπô•ù’…ïêÅ—°…Ω’ù†ÄâM¡ïïêàÅµïµâï»Åô…Ω¥ÅA%=}%π•—QÂ¡ïïòÅÕ—…’ç—’…î∏(ÄÄÄÄÄÄÄÄ†¨¨§Å%∏ÅÖ±—ï…πÖ—îÅµΩëîÅ•ÃÅÕï±ïç—•Ω∏∞Å—°îÅÖ±—ï…πÖ—îÅô’πç—•Ω∏ÅçΩππïç—ïêÅ—ºÅ—°îÅ%<(ÄÄÄÄÄÄÄÄÄÄÄÄÅ•ÃÅçΩπô•ù’…ïêÅ—°…Ω’ù†Äâ±—ï…πÖ—îàÅµïµâï»Åô…Ω¥ÅA%=}%π•—QÂ¡ïïòÅÕ—…’ç—’…î∏(ÄÄÄÄÄÄÄÄ†¨¨§ÅπÖ±ΩúÅµΩëîÅ•ÃÅ…ï≈’•…ïêÅ›°ï∏ÅÑÅ¡•∏Å•ÃÅ—ºÅâîÅ’ÕïêÅÖÃÅÅç°Öππï∞Ä(ÄÄÄÄÄÄÄÄÄÄÄÄÅΩ»ÅÅΩ’—¡’–∏(ÄÄÄÄÄÄÄÄ†¨¨§Å%∏ÅçÖÕîÅΩòÅï·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–ÅÕï±ïç—•Ω∏Å—°îÄâ5ΩëîàÅµïµâï»Åô…Ω¥Ä(ÄÄÄÄÄÄÄÄÄÄÄÄÅA%=}%π•—QÂ¡ïïòÅÕ—…’ç—’…îÅÕï±ïç–Å—°îÅ—Â¡îÄ°•π—ï……’¡–ÅΩ»ÅïŸïπ–§ÅÖπêÄ(ÄÄÄÄÄÄÄÄÄÄÄÄÅ—°îÅçΩ……ïÕ¡Ωπë•πúÅ—…•ùùï»ÅïŸïπ–Ä°…•Õ•πúÅΩ»ÅôÖ±±•πúÅΩ»ÅâΩ—†§∏((ÄÄÄÄ†å§Å%∏ÅçÖÕîÅΩòÅï·—ï…πÖ∞Å•π—ï……’¡–ΩïŸïπ–ÅµΩëîÅÕï±ïç—•Ω∏∞ÅçΩπô•ù’…îÅ9Y%Å%IDÅ¡…•Ω…•—‰Ä(ÄÄÄÄÄÄÄÅµÖ¡¡ïêÅ—ºÅ—°îÅaQ$Å±•πîÅ’Õ•πúÅ!1}9Y%}Mï—A…•Ω…•—‰†§ÅÖπêÅïπÖâ±îÅ•–Å’Õ•πú(ÄÄÄÄÄÄÄÅ!1}9Y%}πÖâ±ï%ID†§∏(ÄÄÄÄÄÄÄÄÄ(ÄÄÄÄ†å§ÅQºÅùï–Å—°îÅ±ïŸï∞ÅΩòÅÑÅ¡•∏ÅçΩπô•ù’…ïêÅ•∏Å•π¡’–ÅµΩëîÅ’ÕîÅ!1}A%=}IïÖëA•∏†§∏(ÄÄÄÄÄÄÄÄÄÄÄÄ(ÄÄÄÄ†å§ÅQºÅÕï–Ω…ïÕï–Å—°îÅ±ïŸï∞ÅΩòÅÑÅ¡•∏ÅçΩπô•ù’…ïêÅ•∏ÅΩ’—¡’–ÅµΩëîÅ’ÕîÄ(ÄÄÄÄÄÄÄÅ!1}A%=}]…•—ïA•∏†§Ω!1}A%=}QΩùù±ïA•∏†§∏(ÄÄÄÄ(ÄÄÄÄ†å§ÅQºÅ±Ωç¨Å¡•∏ÅçΩπô•ù’…Ö—•Ω∏Å’π—•∞Åπï·–Å…ïÕï–Å’ÕîÅ!1}A%=}1Ωç≠A•∏†§∏((ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ(ÄÄÄÄ†å§Å’…•πúÅÖπêÅ©’Õ–ÅÖô—ï»Å…ïÕï–∞Å—°îÅÖ±—ï…πÖ—îÅô’πç—•ΩπÃÅÖ…îÅπΩ–Ä(ÄÄÄÄÄÄÄÅÖç—•ŸîÅÖπêÅ—°îÅA%<Å¡•πÃÅÖ…îÅçΩπô•ù’…ïêÅ•∏Å•π¡’–Åô±ΩÖ—•πúÅµΩëîÄ°ï·çï¡–Å)Q(ÄÄÄÄÄÄÄÅ¡•πÃ§∏(ÄÄ(ÄÄÄÄ†å§ÅQ°îÅ1MÅΩÕç•±±Ö—Ω»Å¡•πÃÅ=MÃ…}%8ÅÖπêÅ=MÃ…}=UPÅçÖ∏ÅâîÅ’ÕïêÅÖÃÅùïπï…Ö∞Å¡’…¡ΩÕîÄ(ÄÄÄÄÄÄÄÄ°Aƒ–ÅÖπêÅAƒ‘∞Å…ïÕ¡ïç—•Ÿï±‰§Å›°ï∏Å—°îÅ1MÅΩÕç•±±Ö—Ω»Å•ÃÅΩôò∏ÅQ°îÅ1MÅ°ÖÃÄ(ÄÄÄÄÄÄÄÅ¡…•Ω…•—‰ÅΩŸï»Å—°îÅA%<Åô’πç—•Ω∏∏(ÄÄ(ÄÄÄÄ†å§ÅQ°îÅ!MÅΩÕç•±±Ö—Ω»Å¡•πÃÅ=M}%8Ω=M}=UPÅçÖ∏ÅâîÅ’ÕïêÅÖÃÄ(ÄÄÄÄÄÄÄÅùïπï…Ö∞Å¡’…¡ΩÕîÅA ¿ÅÖπêÅA ƒ∞Å…ïÕ¡ïç—•Ÿï±‰∞Å›°ï∏Å—°îÅ!MÅΩÕç•±±Ö—Ω»Å•ÃÅΩôò∏Ä(ÄÄÄÄÄÄÄÅQ°îÅ!MÅ°ÖÃÅ¡…•Ω…•—‰ÅΩŸï»Å—°îÅA%<Åô’πç—•Ω∏∏(ÄÄ(ÄÅïπëŸï…âÖ—•¥(ÄÄ®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®®(ÄÄ®ºÄ((º®Å%πç±’ëïÃÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(ç•πç±’ëîÄâÕ—¥Ã…ò—··}°Ö∞π†à((º®®ÅÖëë—Ωù…Ω’¿ÅMQ4Ã…—··}!1}…•Ÿï»(ÄÄ®ÅÏ(ÄÄ®º((º®®Åëïôù…Ω’¿ÅA%<ÅA%<(ÄÄ®Åâ…•ïòÅA%<Å!0ÅµΩë’±îÅë…•Ÿï»(ÄÄ®ÅÏ(ÄÄ®º((ç•ôëïòÅ!1}A%=}5=U1}9	1((º®ÅA…•ŸÖ—îÅ—Â¡ïëïòÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®ÅA…•ŸÖ—îÅëïô•πîÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®®ÅÖëë—Ωù…Ω’¿ÅA%=}A…•ŸÖ—ï}ΩπÕ—Öπ—ÃÅA%<ÅA…•ŸÖ—îÅΩπÕ—Öπ—Ã(ÄÄ®ÅÏ(ÄÄ®º((çëïô•πîÅA%=}9U5	HÄÄÄÄÄÄÄÄÄÄÄƒŸT(º®®(ÄÄ®ÅÙ(ÄÄ®º(º®ÅA…•ŸÖ—îÅµÖç…ºÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®ÅA…•ŸÖ—îÅŸÖ…•Öâ±ïÃÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®ÅA…•ŸÖ—îÅô’πç—•Ω∏Å¡…Ω—Ω—Â¡ïÃÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®ÅA…•ŸÖ—îÅô’πç—•ΩπÃÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®Å·¡Ω…—ïêÅô’πç—•ΩπÃÄ¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(º®®Åëïôù…Ω’¿ÅA%=}·¡Ω…—ïë}’πç—•ΩπÃÅA%<Å·¡Ω…—ïêÅ’πç—•ΩπÃ(ÄÄ®ÅÏ(ÄÄ®º((º®®Åëïôù…Ω’¿ÅA%=}·¡Ω…—ïë}’πç—•ΩπÕ}…Ω’¿ƒÅ%π•—•Ö±•ÈÖ—•Ω∏ÅÖπêÅëîµ•π•—•Ö±•ÈÖ—•Ω∏Åô’πç—•ΩπÃ(ÄÄ®ÄÅâ…•ïòÄÄÄÅ%π•—•Ö±•ÈÖ—•Ω∏ÅÖπêÅΩπô•ù’…Ö—•Ω∏Åô’πç—•ΩπÃ(ÄÄ®)Ÿï…âÖ—•¥ÄÄÄÄ(ÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄåååååÅ%π•—•Ö±•ÈÖ—•Ω∏ÅÖπêÅëîµ•π•—•Ö±•ÈÖ—•Ω∏Åô’πç—•ΩπÃÄååååå(ÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ(ÄÅl∏πt(ÄÄÄÅQ°•ÃÅÕïç—•Ω∏Å¡…ΩŸ•ëïÃÅô’πç—•ΩπÃÅÖ±±Ω›•πúÅ—ºÅ•π•—•Ö±•ÈîÅÖπêÅëîµ•π•—•Ö±•ÈîÅ—°îÅA%=Ã(ÄÄÄÅ—ºÅâîÅ…ïÖë‰ÅôΩ»Å’Õî∏(Ä)ïπëŸï…âÖ—•¥(ÄÄ®ÅÏ(ÄÄ®º(((º®®(ÄÄ®Åâ…•ïòÄÅ%π•—•Ö±•ÈïÃÅ—°îÅA%=‡Å¡ï…•¡°ï…Ö∞ÅÖççΩ…ë•πúÅ—ºÅ—°îÅÕ¡ïç•ô•ïêÅ¡Ö…Öµï—ï…ÃÅ•∏Å—°îÅA%=}%π•–∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π,§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–»Â`ÅëïŸ•çîÅΩ»(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ‡ÅçÖ∏ÅâîÄ°∏π$§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–¡a`ÅÖπêÅMQ4Ã…–»›`ÅëïŸ•çïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}%π•–Å¡Ω•π—ï»Å—ºÅÑÅA%=}%π•—QÂ¡ïïòÅÕ—…’ç—’…îÅ—°Ö–ÅçΩπ—Ö•πÃ(ÄÄ®ÄÄÄÄÄÄÄÄÅ—°îÅçΩπô•ù’…Ö—•Ω∏Å•πôΩ…µÖ—•Ω∏ÅôΩ»Å—°îÅÕ¡ïç•ô•ïêÅA%<Å¡ï…•¡°ï…Ö∞∏(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)ŸΩ•êÅ!1}A%=}%π•–°A%=}QÂ¡ïïòÄÄ©A%=‡∞ÅA%=}%π•—QÂ¡ïïòÄ©A%=}%π•–§)Ï(ÄÅ’•π–Ã…}–Å¡ΩÕ•—•Ω∏Ï(ÄÅ’•π–Ã…}–Å•Ω¡ΩÕ•—•Ω∏ÄÙÄ¡‡¿¡TÏ(ÄÅ’•π–Ã…}–Å•Ωç’……ïπ–ÄÙÄ¡‡¿¡TÏ(ÄÅ’•π–Ã…}–Å—ïµ¿ÄÙÄ¡‡¿¡TÏ((ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}11}%9MQ9°A%=‡§§Ï(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%8°A%=}%π•–¥˘A•∏§§Ï(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}5=°A%=}%π•–¥˘5Ωëî§§Ï((ÄÄº®ÅΩπô•ù’…îÅ—°îÅ¡Ω…–Å¡•πÃÄ®º(ÄÅôΩ»°¡ΩÕ•—•Ω∏ÄÙÄ¡TÏÅ¡ΩÕ•—•Ω∏ÄÅA%=}9U5	HÏÅ¡ΩÕ•—•Ω∏¨¨§(ÄÅÏ(ÄÄÄÄº®Åï–Å—°îÅ%<Å¡ΩÕ•—•Ω∏Ä®º(ÄÄÄÅ•Ω¡ΩÕ•—•Ω∏ÄÙÄ¡‡¿≈TÄÅ¡ΩÕ•—•Ω∏Ï(ÄÄÄÄº®Åï–Å—°îÅç’……ïπ–Å%<Å¡ΩÕ•—•Ω∏Ä®º(ÄÄÄÅ•Ωç’……ïπ–ÄÙÄ°’•π–Ã…}–§°A%=}%π•–¥˘A•∏§ÄòÅ•Ω¡ΩÕ•—•Ω∏Ï((ÄÄÄÅ•ò°•Ωç’……ïπ–ÄÙÙÅ•Ω¡ΩÕ•—•Ω∏§(ÄÄÄÅÏ(ÄÄÄÄÄÄº®¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥ÅA%<Å5ΩëîÅΩπô•ù’…Ö—•Ω∏Ä¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(ÄÄÄÄÄÄº®Å%∏ÅçÖÕîÅΩòÅ=’—¡’–ÅΩ»Å±—ï…πÖ—îÅô’πç—•Ω∏ÅµΩëîÅÕï±ïç—•Ω∏Ä®º(ÄÄÄÄÄÅ•ò††°A%=}%π•–¥˘5ΩëîÄòÅA%=}5=§ÄÙÙÅ5=}=UQAUP§ÅÒÅp(ÄÄÄÄÄÄÄÄÄÄ°A%=}%π•–¥˘5ΩëîÄòÅA%=}5=§ÄÙÙÅ5=}§(ÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄº®Å°ïç¨Å—°îÅM¡ïïêÅ¡Ö…Öµï—ï»Ä®º(ÄÄÄÄÄÄÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}MA°A%=}%π•–¥˘M¡ïïê§§Ï(ÄÄÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅ%<ÅM¡ïïêÄ®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅA%=‡¥˘=MAHÏÄ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯°A%=}=MAI}=MAH¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÄ°A%=}%π•–¥˘M¡ïïêÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÄÄÅA%=‡¥˘=MAHÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅ%<Å=’—¡’–ÅQÂ¡îÄ®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅA%=‡¥˘=QeAHÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯°A%=}=QeAI}=Q|¿ÄÅ¡ΩÕ•—•Ω∏§ÄÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÄ††°A%=}%π•–¥˘5ΩëîÄòÅ=UQAUQ}QeA§Ä¯¯Å=UQAUQ}QeA}AΩÃ§ÄÅ¡ΩÕ•—•Ω∏§Ï(ÄÄÄÄÄÄÄÅA%=‡¥˘=QeAHÄÙÅ—ïµ¿Ï(ÄÄÄÄÄÄÅÙ((ÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅA%=}5=§ÄÑÙÅ5=}91=§(ÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÄÄÄÄÄÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}AU10°A%=}%π•–¥˘A’±∞§§Ï(ÄÄÄÄÄÄÄÄ(ÄÄÄÄÄÄÄÄº®Åç—•ŸÖ—îÅ—°îÅA’±∞µ’¿ÅΩ»ÅA’±∞ÅëΩ›∏Å…ïÕ•Õ—Ω»ÅôΩ»Å—°îÅç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅA%=‡¥˘AUAHÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯°A%=}AUAI}AUAH¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÄ†°A%=}%π•–¥˘A’±∞§ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÄÄÅA%=‡¥˘AUAHÄÙÅ—ïµ¿Ï(ÄÄÄÄÄÅÙ((ÄÄÄÄÄÄº®Å%∏ÅçÖÕîÅΩòÅ±—ï…πÖ—îÅô’πç—•Ω∏ÅµΩëîÅÕï±ïç—•Ω∏Ä®º(ÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅA%=}5=§ÄÙÙÅ5=}§(ÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄº®Å°ïç¨Å—°îÅ±—ï…πÖ—îÅô’πç—•Ω∏Å¡Ö…Öµï—ï»Ä®º(ÄÄÄÄÄÄÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}°A%=}%π•–¥˘±—ï…πÖ—î§§Ï(ÄÄÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ±—ï…πÖ—îÅô’πç—•Ω∏ÅµÖ¡¡ïêÅ›•—†Å—°îÅç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅA%=‡¥˘Im¡ΩÕ•—•Ω∏Ä¯¯ÄÕUtÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†¡·TÄÄ†°’•π–Ã…}–§°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿›T§Ä®Ä—T§§ÄÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÄ†°’•π–Ã…}–§°A%=}%π•–¥˘±—ï…πÖ—î§ÄÄ††°’•π–Ã…}–•¡ΩÕ•—•Ω∏ÄòÄ¡‡¿›T§Ä®Ä—T§§Ï(ÄÄÄÄÄÄÄÅA%=‡¥˘Im¡ΩÕ•—•Ω∏Ä¯¯ÄÕUtÄÙÅ—ïµ¿Ï(ÄÄÄÄÄÅÙ((ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ%<Å•…ïç—•Ω∏ÅµΩëîÄ°%π¡’–∞Å=’—¡’–∞Å±—ï…πÖ—îÅΩ»ÅπÖ±Ωú§Ä®º(ÄÄÄÄÄÅ—ïµ¿ÄÙÅA%=‡¥˘5=HÏ(ÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯°A%=}5=I}5=H¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÅ—ïµ¿ÅÙÄ†°A%=}%π•–¥˘5ΩëîÄòÅA%=}5=§ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÄÄÅA%=‡¥˘5=HÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄº®¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥ÅaQ$Å5ΩëîÅΩπô•ù’…Ö—•Ω∏Ä¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅ·—ï…πÖ∞Å%π—ï……’¡–ÅΩ»ÅïŸïπ–ÅôΩ»Å—°îÅç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅaQ%}5=§ÄÑÙÄ¡‡¿¡T§(ÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄº®ÅπÖâ±îÅMeMÅ±Ωç¨Ä®º(ÄÄÄÄÄÄÄÅ}}!1}I}MeM}1-}9	1†§Ï((ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅMeM¥˘aQ%Im¡ΩÕ•—•Ω∏Ä¯¯Ä…UtÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†¡‡¡TÄÄ†—TÄ®Ä°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿ÕT§§§Ï(ÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÄ†°’•π–Ã…}–§°A%=}Q}%9`°A%=‡§§ÄÄ†—TÄ®Ä°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿ÕT§§§Ï(ÄÄÄÄÄÄÄÅMeM¥˘aQ%Im¡ΩÕ•—•Ω∏Ä¯¯Ä…UtÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄÄÄº®Å±ïÖ»ÅI•Õ•πúÅÖ±±•πúÅïëùîÅçΩπô•ù’…Ö—•Ω∏Ä®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅaQ$¥˘IQMHÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅQI%I}I%M%9§ÄÑÙÄ¡‡¿¡T§(ÄÄÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÅ•Ωç’……ïπ–Ï(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÅaQ$¥˘IQMHÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅaQ$¥˘QMHÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅQI%I}11%9§ÄÑÙÄ¡‡¿¡T§(ÄÄÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÅ•Ωç’……ïπ–Ï(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÅaQ$¥˘QMHÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅaQ$¥˘5HÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅaQ%}YP§ÄÑÙÄ¡‡¿¡T§(ÄÄÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÅ•Ωç’……ïπ–Ï(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÅaQ$¥˘5HÄÙÅ—ïµ¿Ï((ÄÄÄÄÄÄÄÄº®Å±ïÖ»ÅaQ$Å±•πîÅçΩπô•ù’…Ö—•Ω∏Ä®º(ÄÄÄÄÄÄÄÅ—ïµ¿ÄÙÅaQ$¥˘%5HÏ(ÄÄÄÄÄÄÄÅ—ïµ¿ÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅ•ò†°A%=}%π•–¥˘5ΩëîÄòÅaQ%}%P§ÄÑÙÄ¡‡¿¡T§(ÄÄÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄÄÅ—ïµ¿ÅÙÅ•Ωç’……ïπ–Ï(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÅaQ$¥˘%5HÄÙÅ—ïµ¿Ï(ÄÄÄÄÄÅÙ(ÄÄÄÅÙ(ÄÅÙ)Ù((º®®(ÄÄ®Åâ…•ïòÄÅîµ•π•—•Ö±•ÈïÃÅ—°îÅA%=‡Å¡ï…•¡°ï…Ö∞Å…ïù•Õ—ï…ÃÅ—ºÅ—°ï•»ÅëïôÖ’±–Å…ïÕï–ÅŸÖ±’ïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π,§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–»Â`ÅëïŸ•çîÅΩ»(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ‡ÅçÖ∏ÅâîÄ°∏π$§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–¡a`ÅÖπêÅMQ4Ã…–»›`ÅëïŸ•çïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅÕ¡ïç•ô•ïÃÅ—°îÅ¡Ω…–Åâ•–Å—ºÅâîÅ›…•——ï∏∏(ÄÄ®ÄÄÄÄÄÄÄÄÄÅQ°•ÃÅ¡Ö…Öµï—ï»ÅçÖ∏ÅâîÅΩπîÅΩòÅA%=}A%9}‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ†¿∏∏ƒ‘§∏(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)ŸΩ•êÅ!1}A%=}ï%π•–°A%=}QÂ¡ïïòÄÄ©A%=‡∞Å’•π–Ã…}–ÅA%=}A•∏§)Ï(ÄÅ’•π–Ã…}–Å¡ΩÕ•—•Ω∏Ï(ÄÅ’•π–Ã…}–Å•Ω¡ΩÕ•—•Ω∏ÄÙÄ¡‡¿¡TÏ(ÄÅ’•π–Ã…}–Å•Ωç’……ïπ–ÄÙÄ¡‡¿¡TÏ(ÄÅ’•π–Ã…}–Å—µ¿ÄÙÄ¡‡¿¡TÏ((ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}11}%9MQ9°A%=‡§§Ï(ÄÄ(ÄÄº®ÅΩπô•ù’…îÅ—°îÅ¡Ω…–Å¡•πÃÄ®º(ÄÅôΩ»°¡ΩÕ•—•Ω∏ÄÙÄ¡TÏÅ¡ΩÕ•—•Ω∏ÄÅA%=}9U5	HÏÅ¡ΩÕ•—•Ω∏¨¨§(ÄÅÏ(ÄÄÄÄº®Åï–Å—°îÅ%<Å¡ΩÕ•—•Ω∏Ä®º(ÄÄÄÅ•Ω¡ΩÕ•—•Ω∏ÄÙÄ¡‡¿≈TÄÅ¡ΩÕ•—•Ω∏Ï(ÄÄÄÄº®Åï–Å—°îÅç’……ïπ–Å%<Å¡ΩÕ•—•Ω∏Ä®º(ÄÄÄÅ•Ωç’……ïπ–ÄÙÄ°A%=}A•∏§ÄòÅ•Ω¡ΩÕ•—•Ω∏Ï((ÄÄÄÅ•ò°•Ωç’……ïπ–ÄÙÙÅ•Ω¡ΩÕ•—•Ω∏§(ÄÄÄÅÏ(ÄÄÄÄÄÄº®¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥ÅaQ$Å5ΩëîÅΩπô•ù’…Ö—•Ω∏Ä¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(ÄÄÄÄÄÅ—µ¿ÄÙÅMeM¥˘aQ%Im¡ΩÕ•—•Ω∏Ä¯¯Ä…UtÏ(ÄÄÄÄÄÅ—µ¿ÄòÙÄ†¡‡¡TÄÄ†—TÄ®Ä°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿ÕT§§§Ï(ÄÄÄÄÄÅ•ò°—µ¿ÄÙÙÄ†°’•π–Ã…}–§°A%=}Q}%9`°A%=‡§§ÄÄ†—TÄ®Ä°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿ÕT§§§§(ÄÄÄÄÄÅÏ(ÄÄÄÄÄÄÄÄº®Å±ïÖ»ÅaQ$Å±•πîÅçΩπô•ù’…Ö—•Ω∏Ä®º(ÄÄÄÄÄÄÄÅaQ$¥˘%5HÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅaQ$¥˘5HÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÄ(ÄÄÄÄÄÄÄÄº®Å±ïÖ»ÅI•Õ•πúÅÖ±±•πúÅïëùîÅçΩπô•ù’…Ö—•Ω∏Ä®º(ÄÄÄÄÄÄÄÅaQ$¥˘QMHÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï(ÄÄÄÄÄÄÄÅaQ$¥˘IQMHÄòÙÅ¯†°’•π–Ã…}–••Ωç’……ïπ–§Ï((ÄÄÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅ·—ï…πÖ∞Å%π—ï……’¡–ÅΩ»ÅïŸïπ–ÅôΩ»Å—°îÅç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÄÄÅ—µ¿ÄÙÄ¡‡¡TÄÄ†—TÄ®Ä°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿ÕT§§Ï(ÄÄÄÄÄÄÄÅMeM¥˘aQ%Im¡ΩÕ•—•Ω∏Ä¯¯Ä…UtÄòÙÅ˘—µ¿Ï(ÄÄÄÄÄÅÙ((ÄÄÄÄÄÄº®¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥ÅA%<Å5ΩëîÅΩπô•ù’…Ö—•Ω∏Ä¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥®º(ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ%<Å•…ïç—•Ω∏Å•∏Å%π¡’–Å±ΩÖ—•πúÅ5ΩëîÄ®º(ÄÄÄÄÄÅA%=‡¥˘5=HÄòÙÅ¯°A%=}5=I}5=H¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï((ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅëïôÖ’±–Å±—ï…πÖ—îÅ’πç—•Ω∏Å•∏Åç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÅA%=‡¥˘Im¡ΩÕ•—•Ω∏Ä¯¯ÄÕUtÄòÙÅ¯†¡·TÄÄ†°’•π–Ã…}–§°¡ΩÕ•—•Ω∏ÄòÄ¡‡¿›T§Ä®Ä—T§§ÄÏ((ÄÄÄÄÄÄº®ÅïÖç—•ŸÖ—îÅ—°îÅA’±∞µ’¿ÅÖπêÅA’±∞µëΩ›∏Å…ïÕ•Õ—Ω»ÅôΩ»Å—°îÅç’……ïπ–Å%<Ä®º(ÄÄÄÄÄÅA%=‡¥˘AUAHÄòÙÅ¯°A%=}AUAI}AUAH¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï((ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅëïôÖ’±–ÅŸÖ±’îÅ%<Å=’—¡’–ÅQÂ¡îÄ®º(ÄÄÄÄÄÅA%=‡¥˘=QeAHÄÄòÙÅ¯°A%=}=QeAI}=Q|¿ÄÅ¡ΩÕ•—•Ω∏§ÄÏ((ÄÄÄÄÄÄº®ÅΩπô•ù’…îÅ—°îÅëïôÖ’±–ÅŸÖ±’îÅôΩ»Å%<ÅM¡ïïêÄ®º(ÄÄÄÄÄÅA%=‡¥˘=MAHÄòÙÅ¯°A%=}=MAI}=MAH¿ÄÄ°¡ΩÕ•—•Ω∏Ä®Ä…T§§Ï(ÄÄÄÅÙ(ÄÅÙ)Ù((º®®(ÄÄ®ÅÙ(ÄÄ®º((º®®Åëïôù…Ω’¿ÅA%=}·¡Ω…—ïë}’πç—•ΩπÕ}…Ω’¿»Å%<ÅΩ¡ï…Ö—•Ω∏Åô’πç—•ΩπÃÄ(ÄÄ®ÄÅâ…•ïòÄÄÅA%<ÅIïÖêÅÖπêÅ]…•—î(ÄÄ®)Ÿï…âÖ—•¥(ÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ(ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄåååååÅ%<ÅΩ¡ï…Ö—•Ω∏Åô’πç—•ΩπÃÄååååå(ÄÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙÙ()ïπëŸï…âÖ—•¥(ÄÄ®ÅÏ(ÄÄ®º((º®®(ÄÄ®Åâ…•ïòÄÅIïÖëÃÅ—°îÅÕ¡ïç•ô•ïêÅ•π¡’–Å¡Ω…–Å¡•∏∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π,§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–»Â`ÅëïŸ•çîÅΩ»(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ‡ÅçÖ∏ÅâîÄ°∏π$§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–¡a`ÅÖπêÅMQ4Ã…–»›`ÅëïŸ•çïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅÕ¡ïç•ô•ïÃÅ—°îÅ¡Ω…–Åâ•–Å—ºÅ…ïÖê∏(ÄÄ®ÄÄÄÄÄÄÄÄÅQ°•ÃÅ¡Ö…Öµï—ï»ÅçÖ∏ÅâîÅA%=}A%9}‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ†¿∏∏ƒ‘§∏(ÄÄ®Å…ï—ŸÖ∞ÅQ°îÅ•π¡’–Å¡Ω…–Å¡•∏ÅŸÖ±’î∏(ÄÄ®º)A%=}A•πM—Ö—îÅ!1}A%=}IïÖëA•∏°A%=}QÂ¡ïïò®ÅA%=‡∞Å’•π–ƒŸ}–ÅA%=}A•∏§)Ï(ÄÅA%=}A•πM—Ö—îÅâ•—Õ—Ö—’ÃÏ((ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%8°A%=}A•∏§§Ï((ÄÅ•ò†°A%=‡¥˘%HÄòÅA%=}A•∏§ÄÑÙÄ°’•π–Ã…}–•A%=}A%9}IMP§(ÄÅÏ(ÄÄÄÅâ•—Õ—Ö—’ÃÄÙÅA%=}A%9}MPÏ(ÄÅÙ(ÄÅï±Õî(ÄÅÏ(ÄÄÄÅâ•—Õ—Ö—’ÃÄÙÅA%=}A%9}IMPÏ(ÄÅÙ(ÄÅ…ï—’…∏Åâ•—Õ—Ö—’ÃÏ)Ù((º®®(ÄÄ®Åâ…•ïòÄÅMï—ÃÅΩ»Åç±ïÖ…ÃÅ—°îÅÕï±ïç—ïêÅëÖ—ÑÅ¡Ω…–Åâ•–∏(ÄÄ®(ÄÄ®ÅπΩ—îÄÄÅQ°•ÃÅô’πç—•Ω∏Å’ÕïÃÅA%=·}	MIHÅ…ïù•Õ—ï»Å—ºÅÖ±±Ω‹ÅÖ—Ωµ•åÅ…ïÖêΩµΩë•ô‰(ÄÄ®ÄÄÄÄÄÄÄÄÅÖççïÕÕïÃ∏Å%∏Å—°•ÃÅ›Ö‰∞Å—°ï…îÅ•ÃÅπºÅ…•Õ¨ÅΩòÅÖ∏Å%IDÅΩçç’……•πúÅâï—›ïï∏(ÄÄ®ÄÄÄÄÄÄÄÄÅ—°îÅ…ïÖêÅÖπêÅ—°îÅµΩë•ô‰ÅÖççïÕÃ∏(ÄÄ®(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π,§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–»Â`ÅëïŸ•çîÅΩ»(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ‡ÅçÖ∏ÅâîÄ°∏π$§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–¡a`ÅÖπêÅMQ4Ã…–»›`ÅëïŸ•çïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅÕ¡ïç•ô•ïÃÅ—°îÅ¡Ω…–Åâ•–Å—ºÅâîÅ›…•——ï∏∏(ÄÄ®ÄÄÄÄÄÄÄÄÄÅQ°•ÃÅ¡Ö…Öµï—ï»ÅçÖ∏ÅâîÅΩπîÅΩòÅA%=}A%9}‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ†¿∏∏ƒ‘§∏(ÄÄ®Å¡Ö…Ö¥ÄÅA•πM—Ö—îÅÕ¡ïç•ô•ïÃÅ—°îÅŸÖ±’îÅ—ºÅâîÅ›…•——ï∏Å—ºÅ—°îÅÕï±ïç—ïêÅâ•–∏(ÄÄ®ÄÄÄÄÄÄÄÄÄÅQ°•ÃÅ¡Ö…Öµï—ï»ÅçÖ∏ÅâîÅΩπîÅΩòÅ—°îÅA%=}A•πM—Ö—îÅïπ’¥ÅŸÖ±’ïÃË(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÅÖ…úÅA%=}A%9}IMPËÅ—ºÅç±ïÖ»Å—°îÅ¡Ω…–Å¡•∏(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÅÖ…úÅA%=}A%9}MPËÅ—ºÅÕï–Å—°îÅ¡Ω…–Å¡•∏(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)ŸΩ•êÅ!1}A%=}]…•—ïA•∏°A%=}QÂ¡ïïò®ÅA%=‡∞Å’•π–ƒŸ}–ÅA%=}A•∏∞ÅA%=}A•πM—Ö—îÅA•πM—Ö—î§)Ï(ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%8°A%=}A•∏§§Ï(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%9}Q%=8°A•πM—Ö—î§§Ï((ÄÅ•ò°A•πM—Ö—îÄÑÙÅA%=}A%9}IMP§(ÄÅÏ(ÄÄÄÅA%=‡¥˘	MIHÄÙÅA%=}A•∏Ï(ÄÅÙ(ÄÅï±Õî(ÄÅÏ(ÄÄÄÅA%=‡¥˘	MIHÄÙÄ°’•π–Ã…}–•A%=}A•∏ÄÄƒŸTÏ(ÄÅÙ)Ù((º®®(ÄÄ®Åâ…•ïòÄÅQΩùù±ïÃÅ—°îÅÕ¡ïç•ô•ïêÅA%<Å¡•πÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å]°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π,§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–»Â`ÅëïŸ•çîÅΩ»(ÄÄ®ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅ‡ÅçÖ∏ÅâîÄ°∏π$§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–¡a`ÅÖπêÅMQ4Ã…–»›`ÅëïŸ•çïÃ∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅM¡ïç•ô•ïÃÅ—°îÅ¡•πÃÅ—ºÅâîÅ—Ωùù±ïê∏(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)ŸΩ•êÅ!1}A%=}QΩùù±ïA•∏°A%=}QÂ¡ïïò®ÅA%=‡∞Å’•π–ƒŸ}–ÅA%=}A•∏§)Ï(ÄÅ’•π–Ã…}–ÅΩë»Ï((ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%8°A%=}A•∏§§Ï((ÄÄº®Åùï–Åç’……ïπ–Å=’—¡’–ÅÖ—ÑÅIïù•Õ—ï»ÅŸÖ±’îÄ®º(ÄÅΩë»ÄÙÅA%=‡¥˘=HÏ((ÄÄº®ÅMï–ÅÕï±ïç—ïêÅ¡•πÃÅ—°Ö–Å›ï…îÅÖ–Å±Ω‹Å±ïŸï∞∞ÅÖπêÅ…ïÕï–ÅΩπïÃÅ—°Ö–Å›ï…îÅ°•ù†Ä®º(ÄÅA%=‡¥˘	MIHÄÙÄ†°Ωë»ÄòÅA%=}A•∏§ÄÅA%=}9U5	H§ÅÄ°˘Ωë»ÄòÅA%=}A•∏§Ï)Ù((º®®(ÄÄ®Åâ…•ïòÄÅ1Ωç≠ÃÅA%<ÅA•πÃÅçΩπô•ù’…Ö—•Ω∏Å…ïù•Õ—ï…Ã∏(ÄÄ®ÅπΩ—îÄÄÅQ°îÅ±Ωç≠ïêÅ…ïù•Õ—ï…ÃÅÖ…îÅA%=·}5=H∞ÅA%=·}=QeAH∞ÅA%=·}=MAH∞(ÄÄ®ÄÄÄÄÄÄÄÄÅA%=·}AUAH∞ÅA%=·}I0ÅÖπêÅA%=·}I ∏(ÄÄ®ÅπΩ—îÄÄÅQ°îÅçΩπô•ù’…Ö—•Ω∏ÅΩòÅ—°îÅ±Ωç≠ïêÅA%<Å¡•πÃÅçÖ∏ÅπºÅ±Ωπùï»ÅâîÅµΩë•ô•ïê(ÄÄ®ÄÄÄÄÄÄÄÄÅ’π—•∞Å—°îÅπï·–Å…ïÕï–∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ°∏π§Å—ºÅÕï±ïç–Å—°îÅA%<Å¡ï…•¡°ï…Ö∞ÅôΩ»ÅMQ4Ã…–ÅôÖµ•±‰(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅÕ¡ïç•ô•ïÃÅ—°îÅ¡Ω…–Åâ•–Å—ºÅâîÅ±Ωç≠ïê∏(ÄÄ®ÄÄÄÄÄÄÄÄÅQ°•ÃÅ¡Ö…Öµï—ï»ÅçÖ∏ÅâîÅÖπ‰ÅçΩµâ•πÖ—•Ω∏ÅΩòÅA%=}A%9}‡Å›°ï…îÅ‡ÅçÖ∏ÅâîÄ†¿∏∏ƒ‘§∏(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)!1}M—Ö—’ÕQÂ¡ïïòÅ!1}A%=}1Ωç≠A•∏°A%=}QÂ¡ïïò®ÅA%=‡∞Å’•π–ƒŸ}–ÅA%=}A•∏§)Ï(ÄÅ}}%<Å’•π–Ã…}–Å—µ¿ÄÙÅA%=}1-I}1-,Ï((ÄÄº®Å°ïç¨Å—°îÅ¡Ö…Öµï—ï…ÃÄ®º(ÄÅÖÕÕï…—}¡Ö…Ö¥°%M}A%=}A%8°A%=}A•∏§§Ï((ÄÄº®Å¡¡±‰Å±Ωç¨Å≠ï‰Å›…•—îÅÕï≈’ïπçîÄ®º(ÄÅ—µ¿ÅÙÅA%=}A•∏Ï(ÄÄº®ÅMï–Å1-‡Åâ•–°Ã§ËÅ1-,ÙúƒúÄ¨Å1-lƒ‘¥¡tÄ®º(ÄÅA%=‡¥˘1-HÄÙÅ—µ¿Ï(ÄÄº®ÅIïÕï–Å1-‡Åâ•–°Ã§ËÅ1-,Ùú¿úÄ¨Å1-lƒ‘¥¡tÄ®º(ÄÅA%=‡¥˘1-HÄÙÅA%=}A•∏Ï(ÄÄº®ÅMï–Å1-‡Åâ•–°Ã§ËÅ1-,ÙúƒúÄ¨Å1-lƒ‘¥¡tÄ®º(ÄÅA%=‡¥˘1-HÄÙÅ—µ¿Ï(ÄÄº®ÅIïÖêÅ1-HÅ…ïù•Õ—ï»∏ÅQ°•ÃÅ…ïÖêÅ•ÃÅµÖπëÖ—Ω…‰Å—ºÅçΩµ¡±ï—îÅ≠ï‰Å±Ωç¨ÅÕï≈’ïπçîÄ®º(ÄÅ—µ¿ÄÙÅA%=‡¥˘1-HÏ((ÄÄº®ÅIïÖêÅÖùÖ•∏Å•∏ÅΩ…ëï»Å—ºÅçΩπô•…¥Å±Ωç¨Å•ÃÅÖç—•ŸîÄ®º(Å•ò†°A%=‡¥˘1-HÄòÅA%=}1-I}1-,§ÄÑÙÅIMP§(ÄÅÏ(ÄÄÄÅ…ï—’…∏Å!1}=,Ï(ÄÅÙ(ÄÅï±Õî(ÄÅÏ(ÄÄÄÅ…ï—’…∏Å!1}II=HÏ(ÄÅÙ)Ù((º®®(ÄÄ®Åâ…•ïòÄÅQ°•ÃÅô’πç—•Ω∏Å°Öπë±ïÃÅaQ$Å•π—ï……’¡–Å…ï≈’ïÕ–∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅM¡ïç•ô•ïÃÅ—°îÅ¡•πÃÅçΩππïç—ïêÅaQ$Å±•πî(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)ŸΩ•êÅ!1}A%=}aQ%}%IE!Öπë±ï»°’•π–ƒŸ}–ÅA%=}A•∏§)Ï(ÄÄº®ÅaQ$Å±•πîÅ•π—ï……’¡–Åëï—ïç—ïêÄ®º(ÄÅ•ò°}}!1}A%=}aQ%}Q}%P°A%=}A•∏§ÄÑÙÅIMP§(ÄÅÏ(ÄÄÄÅ}}!1}A%=}aQ%}1I}%P°A%=}A•∏§Ï(ÄÄÄÅ!1}A%=}aQ%}Ö±±âÖç¨°A%=}A•∏§Ï(ÄÅÙ)Ù((º®®(ÄÄ®Åâ…•ïòÄÅaQ$Å±•πîÅëï—ïç—•Ω∏ÅçÖ±±âÖç≠Ã∏(ÄÄ®Å¡Ö…Ö¥ÄÅA%=}A•∏ÅM¡ïç•ô•ïÃÅ—°îÅ¡•πÃÅçΩππïç—ïêÅaQ$Å±•πî(ÄÄ®Å…ï—ŸÖ∞Å9Ωπî(ÄÄ®º)}}›ïÖ¨ÅŸΩ•êÅ!1}A%=}aQ%}Ö±±âÖç¨°’•π–ƒŸ}–ÅA%=}A•∏§)Ï(ÄÄº®ÅA…ïŸïπ–Å’π’ÕïêÅÖ…ù’µïπ–°Ã§ÅçΩµ¡•±Ö—•Ω∏Å›Ö…π•πúÄ®º(ÄÅU9UM°A%=}A•∏§Ï(ÄÄº®Å9=QËÅQ°•ÃÅô’πç—•Ω∏ÅM°Ω’±êÅπΩ–ÅâîÅµΩë•ô•ïê∞Å›°ï∏Å—°îÅçÖ±±âÖç¨Å•ÃÅπïïëïê∞(ÄÄÄÄÄÄÄÄÄÄÅ—°îÅ!1}A%=}aQ%}Ö±±âÖç¨ÅçΩ’±êÅâîÅ•µ¡±ïµïπ—ïêÅ•∏Å—°îÅ’Õï»Åô•±î(ÄÄÄ®º)Ù((º®®(ÄÄ®ÅÙ(ÄÄ®º(((º®®(ÄÄ®ÅÙ(ÄÄ®º((çïπë•òÄº®Å!1}A%=}5=U1}9	1Ä®º(º®®(ÄÄ®ÅÙ(ÄÄ®º((º®®(ÄÄ®ÅÙ(ÄÄ®º((
+/**
+  ******************************************************************************
+  * @file    stm32f4xx_hal_gpio.c
+  * @author  MCD Application Team
+  * @brief   GPIO HAL module driver.
+  *          This file provides firmware functions to manage the following 
+  *          functionalities of the General Purpose Input/Output (GPIO) peripheral:
+  *           + Initialization and de-initialization functions
+  *           + IO operation functions
+  *
+  ******************************************************************************
+  * @attention
+  *
+  * Copyright (c) 2017 STMicroelectronics.
+  * All rights reserved.
+  *
+  * This software is licensed under terms that can be found in the LICENSE file
+  * in the root directory of this software component.
+  * If no LICENSE file comes with this software, it is provided AS-IS.
+  *
+  ******************************************************************************
+  @verbatim
+  ==============================================================================
+                    ##### GPIO Peripheral features #####
+  ==============================================================================
+  [..] 
+  Subject to the specific hardware characteristics of each I/O port listed in the datasheet, each
+  port bit of the General Purpose IO (GPIO) Ports, can be individually configured by software
+  in several modes:
+  (+) Input mode 
+  (+) Analog mode
+  (+) Output mode
+  (+) Alternate function mode
+  (+) External interrupt/event lines
+
+  [..]  
+  During and just after reset, the alternate functions and external interrupt  
+  lines are not active and the I/O ports are configured in input floating mode.
+  
+  [..]   
+  All GPIO pins have weak internal pull-up and pull-down resistors, which can be 
+  activated or not.
+
+  [..]
+  In Output or Alternate mode, each IO can be configured on open-drain or push-pull
+  type and the IO speed can be selected depending on the VDD value.
+
+  [..]  
+  All ports have external interrupt/event capability. To use external interrupt 
+  lines, the port must be configured in input mode. All available GPIO pins are 
+  connected to the 16 external interrupt/event lines from EXTI0 to EXTI15.
+  
+  [..]
+  The external interrupt/event controller consists of up to 23 edge detectors 
+  (16 lines are connected to GPIO) for generating event/interrupt requests (each 
+  input line can be independently configured to select the type (interrupt or event) 
+  and the corresponding trigger event (rising or falling or both). Each line can 
+  also be masked independently. 
+
+                     ##### How to use this driver #####
+  ==============================================================================  
+  [..]
+    (#) Enable the GPIO AHB clock using the following function: __HAL_RCC_GPIOx_CLK_ENABLE(). 
+
+    (#) Configure the GPIO pin(s) using HAL_GPIO_Init().
+        (++) Configure the IO mode using "Mode" member from GPIO_InitTypeDef structure
+        (++) Activate Pull-up, Pull-down resistor using "Pull" member from GPIO_InitTypeDef 
+             structure.
+        (++) In case of Output or alternate function mode selection: the speed is 
+             configured through "Speed" member from GPIO_InitTypeDef structure.
+        (++) In alternate mode is selection, the alternate function connected to the IO
+             is configured through "Alternate" member from GPIO_InitTypeDef structure.
+        (++) Analog mode is required when a pin is to be used as ADC channel 
+             or DAC output.
+        (++) In case of external interrupt/event selection the "Mode" member from 
+             GPIO_InitTypeDef structure select the type (interrupt or event) and 
+             the corresponding trigger event (rising or falling or both).
+
+    (#) In case of external interrupt/event mode selection, configure NVIC IRQ priority 
+        mapped to the EXTI line using HAL_NVIC_SetPriority() and enable it using
+        HAL_NVIC_EnableIRQ().
+         
+    (#) To get the level of a pin configured in input mode use HAL_GPIO_ReadPin().
+            
+    (#) To set/reset the level of a pin configured in output mode use 
+        HAL_GPIO_WritePin()/HAL_GPIO_TogglePin().
+    
+    (#) To lock pin configuration until next reset use HAL_GPIO_LockPin().
+
+                 
+    (#) During and just after reset, the alternate functions are not 
+        active and the GPIO pins are configured in input floating mode (except JTAG
+        pins).
+  
+    (#) The LSE oscillator pins OSC32_IN and OSC32_OUT can be used as general purpose 
+        (PC14 and PC15, respectively) when the LSE oscillator is off. The LSE has 
+        priority over the GPIO function.
+  
+    (#) The HSE oscillator pins OSC_IN/OSC_OUT can be used as 
+        general purpose PH0 and PH1, respectively, when the HSE oscillator is off. 
+        The HSE has priority over the GPIO function.
+  
+  @endverbatim
+  ******************************************************************************
+  */ 
+
+/* Includes ------------------------------------------------------------------*/
+#include "stm32f4xx_hal.h"
+
+/** @addtogroup STM32F4xx_HAL_Driver
+  * @{
+  */
+
+/** @defgroup GPIO GPIO
+  * @brief GPIO HAL module driver
+  * @{
+  */
+
+#ifdef HAL_GPIO_MODULE_ENABLED
+
+/* Private typedef -----------------------------------------------------------*/
+/* Private define ------------------------------------------------------------*/
+/** @addtogroup GPIO_Private_Constants GPIO Private Constants
+  * @{
+  */
+
+#define GPIO_NUMBER           16U
+/**
+  * @}
+  */
+/* Private macro -------------------------------------------------------------*/
+/* Private variables ---------------------------------------------------------*/
+/* Private function prototypes -----------------------------------------------*/
+/* Private functions ---------------------------------------------------------*/
+/* Exported functions --------------------------------------------------------*/
+/** @defgroup GPIO_Exported_Functions GPIO Exported Functions
+  * @{
+  */
+
+/** @defgroup GPIO_Exported_Functions_Group1 Initialization and de-initialization functions
+  *  @brief    Initialization and Configuration functions
+  *
+@verbatim    
+ ===============================================================================
+              ##### Initialization and de-initialization functions #####
+ ===============================================================================
+  [..]
+    This section provides functions allowing to initialize and de-initialize the GPIOs
+    to be ready for use.
+ 
+@endverbatim
+  * @{
+  */
+
+
+/**
+  * @brief  Initializes the GPIOx peripheral according to the specified parameters in the GPIO_Init.
+  * @param  GPIOx where x can be (A..K) to select the GPIO peripheral for STM32F429X device or
+  *                      x can be (A..I) to select the GPIO peripheral for STM32F40XX and STM32F427X devices.
+  * @param  GPIO_Init pointer to a GPIO_InitTypeDef structure that contains
+  *         the configuration information for the specified GPIO peripheral.
+  * @retval None
+  */
+void HAL_GPIO_Init(GPIO_TypeDef  *GPIOx, GPIO_InitTypeDef *GPIO_Init)
+{
+  uint32_t position;
+  uint32_t ioposition = 0x00U;
+  uint32_t iocurrent = 0x00U;
+  uint32_t temp = 0x00U;
+
+  /* Check the parameters */
+  assert_param(IS_GPIO_ALL_INSTANCE(GPIOx));
+  assert_param(IS_GPIO_PIN(GPIO_Init->Pin));
+  assert_param(IS_GPIO_MODE(GPIO_Init->Mode));
+
+  /* Configure the port pins */
+  for(position = 0U; position < GPIO_NUMBER; position++)
+  {
+    /* Get the IO position */
+    ioposition = 0x01U << position;
+    /* Get the current IO position */
+    iocurrent = (uint32_t)(GPIO_Init->Pin) & ioposition;
+
+    if(iocurrent == ioposition)
+    {
+      /*--------------------- GPIO Mode Configuration ------------------------*/
+      /* In case of Output or Alternate function mode selection */
+      if(((GPIO_Init->Mode & GPIO_MODE) == MODE_OUTPUT) || \
+          (GPIO_Init->Mode & GPIO_MODE) == MODE_AF)
+      {
+        /* Check the Speed parameter */
+        assert_param(IS_GPIO_SPEED(GPIO_Init->Speed));
+        /* Configure the IO Speed */
+        temp = GPIOx->OSPEEDR; 
+        temp &= ~(GPIO_OSPEEDER_OSPEEDR0 << (position * 2U));
+        temp |= (GPIO_Init->Speed << (position * 2U));
+        GPIOx->OSPEEDR = temp;
+
+        /* Configure the IO Output Type */
+        temp = GPIOx->OTYPER;
+        temp &= ~(GPIO_OTYPER_OT_0 << position) ;
+        temp |= (((GPIO_Init->Mode & OUTPUT_TYPE) >> OUTPUT_TYPE_Pos) << position);
+        GPIOx->OTYPER = temp;
+       }
+
+      if((GPIO_Init->Mode & GPIO_MODE) != MODE_ANALOG)
+      {
+        /* Check the parameters */
+        assert_param(IS_GPIO_PULL(GPIO_Init->Pull));
+        
+        /* Activate the Pull-up or Pull down resistor for the current IO */
+        temp = GPIOx->PUPDR;
+        temp &= ~(GPIO_PUPDR_PUPDR0 << (position * 2U));
+        temp |= ((GPIO_Init->Pull) << (position * 2U));
+        GPIOx->PUPDR = temp;
+      }
+
+      /* In case of Alternate function mode selection */
+      if((GPIO_Init->Mode & GPIO_MODE) == MODE_AF)
+      {
+        /* Check the Alternate function parameter */
+        assert_param(IS_GPIO_AF(GPIO_Init->Alternate));
+        /* Configure Alternate function mapped with the current IO */
+        temp = GPIOx->AFR[position >> 3U];
+        temp &= ~(0xFU << ((uint32_t)(position & 0x07U) * 4U)) ;
+        temp |= ((uint32_t)(GPIO_Init->Alternate) << (((uint32_t)position & 0x07U) * 4U));
+        GPIOx->AFR[position >> 3U] = temp;
+      }
+
+      /* Configure IO Direction mode (Input, Output, Alternate or Analog) */
+      temp = GPIOx->MODER;
+      temp &= ~(GPIO_MODER_MODER0 << (position * 2U));
+      temp |= ((GPIO_Init->Mode & GPIO_MODE) << (position * 2U));
+      GPIOx->MODER = temp;
+
+      /*--------------------- EXTI Mode Configuration ------------------------*/
+      /* Configure the External Interrupt or event for the current IO */
+      if((GPIO_Init->Mode & EXTI_MODE) != 0x00U)
+      {
+        /* Enable SYSCFG Clock */
+        __HAL_RCC_SYSCFG_CLK_ENABLE();
+
+        temp = SYSCFG->EXTICR[position >> 2U];
+        temp &= ~(0x0FU << (4U * (position & 0x03U)));
+        temp |= ((uint32_t)(GPIO_GET_INDEX(GPIOx)) << (4U * (position & 0x03U)));
+        SYSCFG->EXTICR[position >> 2U] = temp;
+
+        /* Clear Rising Falling edge configuration */
+        temp = EXTI->RTSR;
+        temp &= ~((uint32_t)iocurrent);
+        if((GPIO_Init->Mode & TRIGGER_RISING) != 0x00U)
+        {
+          temp |= iocurrent;
+        }
+        EXTI->RTSR = temp;
+
+        temp = EXTI->FTSR;
+        temp &= ~((uint32_t)iocurrent);
+        if((GPIO_Init->Mode & TRIGGER_FALLING) != 0x00U)
+        {
+          temp |= iocurrent;
+        }
+        EXTI->FTSR = temp;
+
+        temp = EXTI->EMR;
+        temp &= ~((uint32_t)iocurrent);
+        if((GPIO_Init->Mode & EXTI_EVT) != 0x00U)
+        {
+          temp |= iocurrent;
+        }
+        EXTI->EMR = temp;
+
+        /* Clear EXTI line configuration */
+        temp = EXTI->IMR;
+        temp &= ~((uint32_t)iocurrent);
+        if((GPIO_Init->Mode & EXTI_IT) != 0x00U)
+        {
+          temp |= iocurrent;
+        }
+        EXTI->IMR = temp;
+      }
+    }
+  }
+}
+
+/**
+  * @brief  De-initializes the GPIOx peripheral registers to their default reset values.
+  * @param  GPIOx where x can be (A..K) to select the GPIO peripheral for STM32F429X device or
+  *                      x can be (A..I) to select the GPIO peripheral for STM32F40XX and STM32F427X devices.
+  * @param  GPIO_Pin specifies the port bit to be written.
+  *          This parameter can be one of GPIO_PIN_x where x can be (0..15).
+  * @retval None
+  */
+void HAL_GPIO_DeInit(GPIO_TypeDef  *GPIOx, uint32_t GPIO_Pin)
+{
+  uint32_t position;
+  uint32_t ioposition = 0x00U;
+  uint32_t iocurrent = 0x00U;
+  uint32_t tmp = 0x00U;
+
+  /* Check the parameters */
+  assert_param(IS_GPIO_ALL_INSTANCE(GPIOx));
+  
+  /* Configure the port pins */
+  for(position = 0U; position < GPIO_NUMBER; position++)
+  {
+    /* Get the IO position */
+    ioposition = 0x01U << position;
+    /* Get the current IO position */
+    iocurrent = (GPIO_Pin) & ioposition;
+
+    if(iocurrent == ioposition)
+    {
+      /*------------------------- EXTI Mode Configuration --------------------*/
+      tmp = SYSCFG->EXTICR[position >> 2U];
+      tmp &= (0x0FU << (4U * (position & 0x03U)));
+      if(tmp == ((uint32_t)(GPIO_GET_INDEX(GPIOx)) << (4U * (position & 0x03U))))
+      {
+        /* Clear EXTI line configuration */
+        EXTI->IMR &= ~((uint32_t)iocurrent);
+        EXTI->EMR &= ~((uint32_t)iocurrent);
+        
+        /* Clear Rising Falling edge configuration */
+        EXTI->FTSR &= ~((uint32_t)iocurrent);
+        EXTI->RTSR &= ~((uint32_t)iocurrent);
+
+        /* Configure the External Interrupt or event for the current IO */
+        tmp = 0x0FU << (4U * (position & 0x03U));
+        SYSCFG->EXTICR[position >> 2U] &= ~tmp;
+      }
+
+      /*------------------------- GPIO Mode Configuration --------------------*/
+      /* Configure IO Direction in Input Floating Mode */
+      GPIOx->MODER &= ~(GPIO_MODER_MODER0 << (position * 2U));
+
+      /* Configure the default Alternate Function in current IO */
+      GPIOx->AFR[position >> 3U] &= ~(0xFU << ((uint32_t)(position & 0x07U) * 4U)) ;
+
+      /* Deactivate the Pull-up and Pull-down resistor for the current IO */
+      GPIOx->PUPDR &= ~(GPIO_PUPDR_PUPDR0 << (position * 2U));
+
+      /* Configure the default value IO Output Type */
+      GPIOx->OTYPER  &= ~(GPIO_OTYPER_OT_0 << position) ;
+
+      /* Configure the default value for IO Speed */
+      GPIOx->OSPEEDR &= ~(GPIO_OSPEEDER_OSPEEDR0 << (position * 2U));
+    }
+  }
+}
+
+/**
+  * @}
+  */
+
+/** @defgroup GPIO_Exported_Functions_Group2 IO operation functions 
+  *  @brief   GPIO Read and Write
+  *
+@verbatim
+ ===============================================================================
+                       ##### IO operation functions #####
+ ===============================================================================
+
+@endverbatim
+  * @{
+  */
+
+/**
+  * @brief  Reads the specified input port pin.
+  * @param  GPIOx where x can be (A..K) to select the GPIO peripheral for STM32F429X device or
+  *                      x can be (A..I) to select the GPIO peripheral for STM32F40XX and STM32F427X devices.
+  * @param  GPIO_Pin specifies the port bit to read.
+  *         This parameter can be GPIO_PIN_x where x can be (0..15).
+  * @retval The input port pin value.
+  */
+GPIO_PinState HAL_GPIO_ReadPin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin)
+{
+  GPIO_PinState bitstatus;
+
+  /* Check the parameters */
+  assert_param(IS_GPIO_PIN(GPIO_Pin));
+
+  if((GPIOx->IDR & GPIO_Pin) != (uint32_t)GPIO_PIN_RESET)
+  {
+    bitstatus = GPIO_PIN_SET;
+  }
+  else
+  {
+    bitstatus = GPIO_PIN_RESET;
+  }
+  return bitstatus;
+}
+
+/**
+  * @brief  Sets or clears the selected data port bit.
+  *
+  * @note   This function uses GPIOx_BSRR register to allow atomic read/modify
+  *         accesses. In this way, there is no risk of an IRQ occurring between
+  *         the read and the modify access.
+  *
+  * @param  GPIOx where x can be (A..K) to select the GPIO peripheral for STM32F429X device or
+  *                      x can be (A..I) to select the GPIO peripheral for STM32F40XX and STM32F427X devices.
+  * @param  GPIO_Pin specifies the port bit to be written.
+  *          This parameter can be one of GPIO_PIN_x where x can be (0..15).
+  * @param  PinState specifies the value to be written to the selected bit.
+  *          This parameter can be one of the GPIO_PinState enum values:
+  *            @arg GPIO_PIN_RESET: to clear the port pin
+  *            @arg GPIO_PIN_SET: to set the port pin
+  * @retval None
+  */
+void HAL_GPIO_WritePin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin, GPIO_PinState PinState)
+{
+  /* Check the parameters */
+  assert_param(IS_GPIO_PIN(GPIO_Pin));
+  assert_param(IS_GPIO_PIN_ACTION(PinState));
+
+  if(PinState != GPIO_PIN_RESET)
+  {
+    GPIOx->BSRR = GPIO_Pin;
+  }
+  else
+  {
+    GPIOx->BSRR = (uint32_t)GPIO_Pin << 16U;
+  }
+}
+
+/**
+  * @brief  Toggles the specified GPIO pins.
+  * @param  GPIOx Where x can be (A..K) to select the GPIO peripheral for STM32F429X device or
+  *                      x can be (A..I) to select the GPIO peripheral for STM32F40XX and STM32F427X devices.
+  * @param  GPIO_Pin Specifies the pins to be toggled.
+  * @retval None
+  */
+void HAL_GPIO_TogglePin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin)
+{
+  uint32_t odr;
+
+  /* Check the parameters */
+  assert_param(IS_GPIO_PIN(GPIO_Pin));
+
+  /* get current Output Data Register value */
+  odr = GPIOx->ODR;
+
+  /* Set selected pins that were at low level, and reset ones that were high */
+  GPIOx->BSRR = ((odr & GPIO_Pin) << GPIO_NUMBER) | (~odr & GPIO_Pin);
+}
+
+/**
+  * @brief  Locks GPIO Pins configuration registers.
+  * @note   The locked registers are GPIOx_MODER, GPIOx_OTYPER, GPIOx_OSPEEDR,
+  *         GPIOx_PUPDR, GPIOx_AFRL and GPIOx_AFRH.
+  * @note   The configuration of the locked GPIO pins can no longer be modified
+  *         until the next reset.
+  * @param  GPIOx where x can be (A..F) to select the GPIO peripheral for STM32F4 family
+  * @param  GPIO_Pin specifies the port bit to be locked.
+  *         This parameter can be any combination of GPIO_PIN_x where x can be (0..15).
+  * @retval None
+  */
+HAL_StatusTypeDef HAL_GPIO_LockPin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin)
+{
+  __IO uint32_t tmp = GPIO_LCKR_LCKK;
+
+  /* Check the parameters */
+  assert_param(IS_GPIO_PIN(GPIO_Pin));
+
+  /* Apply lock key write sequence */
+  tmp |= GPIO_Pin;
+  /* Set LCKx bit(s): LCKK='1' + LCK[15-0] */
+  GPIOx->LCKR = tmp;
+  /* Reset LCKx bit(s): LCKK='0' + LCK[15-0] */
+  GPIOx->LCKR = GPIO_Pin;
+  /* Set LCKx bit(s): LCKK='1' + LCK[15-0] */
+  GPIOx->LCKR = tmp;
+  /* Read LCKR register. This read is mandatory to complete key lock sequence */
+  tmp = GPIOx->LCKR;
+
+  /* Read again in order to confirm lock is active */
+ if((GPIOx->LCKR & GPIO_LCKR_LCKK) != RESET)
+  {
+    return HAL_OK;
+  }
+  else
+  {
+    return HAL_ERROR;
+  }
+}
+
+/**
+  * @brief  This function handles EXTI interrupt request.
+  * @param  GPIO_Pin Specifies the pins connected EXTI line
+  * @retval None
+  */
+void HAL_GPIO_EXTI_IRQHandler(uint16_t GPIO_Pin)
+{
+  /* EXTI line interrupt detected */
+  if(__HAL_GPIO_EXTI_GET_IT(GPIO_Pin) != RESET)
+  {
+    __HAL_GPIO_EXTI_CLEAR_IT(GPIO_Pin);
+    HAL_GPIO_EXTI_Callback(GPIO_Pin);
+  }
+}
+
+/**
+  * @brief  EXTI line detection callbacks.
+  * @param  GPIO_Pin Specifies the pins connected EXTI line
+  * @retval None
+  */
+__weak void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
+{
+  /* Prevent unused argument(s) compilation warning */
+  UNUSED(GPIO_Pin);
+  /* NOTE: This function Should not be modified, when the callback is needed,
+           the HAL_GPIO_EXTI_Callback could be implemented in the user file
+   */
+}
+
+/**
+  * @}
+  */
+
+
+/**
+  * @}
+  */
+
+#endif /* HAL_GPIO_MODULE_ENABLED */
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+

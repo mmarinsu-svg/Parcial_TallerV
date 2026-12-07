@@ -1,1 +1,68 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((¼¨ÑÕ…±¥é„•°É•±½¨‘”!0ä…Ñ¥•¹‘”ÍÔ¥¹Ñ•ÉÉÕÁ§Í¸Á•É§Í‘¥„‘”€ÄµÌ¸€¨¼)Ù½¥MåÍQ¥­}!…¹‘±•È¡Ù½¥¤)ì(€€€!1}%¹Q¥¬ ¤ì€¼½%¹±•µ•¹Ñ„•°½¹Ñ…‘½È‘”µ¥±¥Í•Õ¹‘½Ì‘”!0°Á•Éµ¥Ñ¥•¹‘¼ÅÕ”™Õ¹¥½¹•Ì½µ¼¡…±}‘•±…ää¡…±}¡•ÑÑ¥­•™Õ¹¥½¹•¸¸(€€€!1}MeMQ%-}%IE!…¹‘±•È ¤ì€¼¼•ÍÑ¥½¹„±…Ì¥¹Ñ•ÉÉÕÁ¥½¹•Ì‘”MåÍQ¥¬°¥¹±Õå•¹‘¼±„±±…µ…‘„„!1}%¹Q¥¬ ¤ä±„•©•Õ§Í¸‘”…±±‰…­Ì‘”Ñ•µÁ½É¥é…‘½È¸)ô(¼½½¹™¥ÕÉ…§Í¸‘•°É•±½¨‘•°Í¥ÍÑ•µ„Á…É„•°MQ4ÌÉĞÄÄ°•ÍÑ…‰±•¥•¹‘¼±„™Õ•¹Ñ”‘”É•±½¨°€(¼¼±„Ù•±½¥‘…‘•°Í¥ÍÑ•µ„ä±½Ì‘¥Ù¥Í½É•Ì‘”‰ÕÌ¸)Ù½¥MåÍÑ•µ±½­}½¹™¥œ¡Ù½¥¤)ì(€€€€€¼½M”‘•±…É…¸±…Ì•ÍÑÉÕÑÕÉ…Ì‘”¥¹¥¥…±¥é…§Í¸‘”½Í¥±…‘½Èä‘”½¹™¥ÕÉ…§Í¸‘”É•±½¨°€(€€€€€¼¼ÅÕ”Í”ÕÑ¥±¥é…¸Á…É„½¹™¥ÕÉ…È•°Í¥ÍÑ•µ„‘”É•±½¨‘•°µ¥É½½¹ÑÉ½±…‘½È¸(€€€I}=Í%¹¥ÑQåÁ••˜½Í¥±±…Ñ½È€ôìÁôì(€€€I}±­%¹¥ÑQåÁ••˜±½­Ì€ôìÁôì((€€€€¼¨€Ä¸!…‰¥±¥Ñ…ÈÉ•±½¨‘”A]Hä½¹™¥ÕÉ…ÈY½±Ñ…”M…±”€Ä9QL‘•°A10€¨¼(€€€}}!1}I}A]I}1-}9	1 ¤ì(€€€€¼¼½¹™¥ÕÉ„•°É•Õ±…‘½È‘”Ù½±Ñ…©”Á…É„•°µ½‘¼‘”…±Ñ¼É•¹‘¥µ¥•¹Ñ¼€¡Y½±Ñ…”M…±”€Ä¤€(€€€€¼¼Á…É„Á•Éµ¥Ñ¥ÈÅÕ”•°µ¥É½½¹ÑÉ½±…‘½È™Õ¹¥½¹”„™É•Õ•¹¥…Ì·…Ì…±Ñ…Ì¸(€€€¥˜€¡!1}A]Iá}½¹ÑÉ½±Y½±Ñ…•M…±¥¹œ¡A]I}IU1Q=I}Y=1Q}M1Ä¤€„ô!1}=,¤ì(€€€€€€€ÉÉ½É}!…¹‘±•È ¤ì(€€€ô((€€€€¼¨€È¸!…‰¥±¥Ñ…È…•Í¼…°‘½µ¥¹¥¼‘”É•ÍÁ…±‘¼Á…É„Á½‘•È•¹•¹‘•È•°1M€(€€€€¨1½ÌÉ•¥ÍÑÉ½ÌÅÕ”½¹ÑÉ½±…¸•°IQä•°É¥ÍÑ…°•áÑ•É¹¼Ù¥Ù•¸•¸•°	…¬ÕÀ½µ…¥¸€(€€€€¨QÉ…ÌÕ¸É•¥¹¥¥¼°•°¡…É‘İ…É”‰±½ÅÕ•„±„•ÍÉ¥ÑÕÉ„•¸•ÍÑ½ÌÉ•¥ÍÑÉ½ÌÁ…É„•Ù¥Ñ…È™…±±½Ì¨¼(€€€!1}A]I}¹…‰±•	­UÁ•ÍÌ ¤ì((€€€€¼¨€Ì¸½¹™¥ÕÉ…È½Í¥±…‘½É•Ì!M$€ ÄØ5!è¤°1M€ ÌÈ¸ÜØà­!è¤äA10€ ÄÀÀ5!è¤€¨¼(€€€½Í¥±±…Ñ½È¹=Í¥±±…Ñ½ÉQåÁ”€ôI}=M%11Q=IQeA}!M$ğI}=M%11Q=IQeA}1Mì(€€€½Í¥±±…Ñ½È¹!M%MÑ…Ñ”€ôI}!M%}=8ì(€€€½Í¥±±…Ñ½È¹!M%…±¥‰É…Ñ¥½¹Y…±Õ”€ôI}!M%1%	IQ%=9}U1Pì(€€€½Í¥±±…Ñ½È¹1MMÑ…Ñ”€ôI}1M}=8ì((€€€½Í¥±±…Ñ½È¹A10¹A11MÑ…Ñ”€ôI}A11}=8ì(€€€½Í¥±±…Ñ½È¹A10¹A11M½ÕÉ”€ôI}A11M=UI}!M$ì(€€€½Í¥±±…Ñ½È¹A10¹A114€ô€ÄÙTì(€€€½Í¥±±…Ñ½È¹A10¹A118€ô€ÈÀÁTì(€€€½Í¥±±…Ñ½È¹A10¹A11@€ôI}A11A}%XÈì(€€€½Í¥±±…Ñ½È¹A10¹A11D€ô€ÑTì((€€€¥˜€¡!1}I}=Í½¹™¥œ ™½Í¥±±…Ñ½È¤€„ô!1}=,¤ì(€€€€€€€ÉÉ½É}!…¹‘±•È ¤ì(€€€ô((€€€€¼¨€Ğ¸½¹™¥ÕÉ…È‘¥Ù¥Í½É•Ì‘”‰ÕÍ•Ìä±…Ñ•¹¥„‘”±…Í €¨¼(€€€±½­Ì¹±½­QåÁ”€ôI}1=-QeA}MeM1,ğI}1=-QeA}!1,ğ(€€€€€€€€€€€€€€€€€€€€€€I}1=-QeA}A1,ÄğI}1=-QeA}A1,Èì(€€€±½­Ì¹MeM1-M½ÕÉ”€ôI}MeM1-M=UI}A111,ì(€€€±½­Ì¹!	1-¥Ù¥‘•È€ôI}MeM1-}%XÄì(€€€±½­Ì¹AÅ1-¥Ù¥‘•È€ôI}!1-}%XÈì€¼½1¥µ¥Ñ”€ÔÁ5!è(€€€±½­Ì¹AÉ1-¥Ù¥‘•È€ôI}!1-}%XÄì((€€€¥˜€¡!1}I}±½­½¹™¥œ ™±½­Ì°1M!}1Q9e|Ì¤€„ô!1}=,¤ì(€€€€€€€ÉÉ½É}!…¹‘±•È ¤ì(€€€ô)ô)Ù½¥ÉÉ½É}!…¹‘±•È¡Ù½¥¤)ì(€€€€¼¨•Í¡…‰¥±¥Ñ…µ½Ì¥¹Ñ•ÉÉÕÁ¥½¹•Ìä‘•©…µ½Ì•°ÁÉ½•Í…‘½È‘•Ñ•¹¥‘¼Á…É„‘•ÁÕÉ…È¸€¨¼(€€€}}‘¥Í…‰±•}¥ÉÄ ¤ì(€€€İ¡¥±”€ Ä¤ì(€€€€€€€€¼¨AÕ¹Ñ¼‘”Á…É…‘„¥¹Ñ•¹¥½¹…°…¹Ñ”Õ¸•ÉÉ½ÈËµÑ¥¼¸€¨¼(€€€ô)ô
+#include "system.h"
+#include "stm32f4xx_hal.h"
+
+/* Actualiza el reloj de HAL y atiende su interrupciÃ³n periÃ³dica de 1 ms. */
+void SysTick_Handler(void)
+{
+    HAL_IncTick(); //Inclementa el contador de milisegundos de HAL, permitiendo que funciones como hal_delay y hal_hetticked funcionen.
+    HAL_SYSTICK_IRQHandler(); // gestiona las interrupciones de SysTick, incluyendo la llamada a HAL_IncTick() y la ejecuciÃ³n de callbacks de temporizador.
+}
+//ConfiguraciÃ³n del reloj del sistema para el STM32F411, estableciendo la fuente de reloj, 
+// la velocidad del sistema y los divisores de bus.
+void SystemClock_Config(void)
+{
+     //Se declaran las estructuras de inicializaciÃ³n de oscilador y de configuraciÃ³n de reloj, 
+     // que se utilizan para configurar el sistema de reloj del microcontrolador.
+    RCC_OscInitTypeDef oscillator = {0};
+    RCC_ClkInitTypeDef clocks = {0};
+
+    /* 1. Habilitar reloj de PWR y configurar Voltage Scale 1 ANTES del PLL */
+    __HAL_RCC_PWR_CLK_ENABLE();
+    // Configura el regulador de voltaje para el modo de alto rendimiento (Voltage Scale 1) 
+    // para permitir que el microcontrolador funcione a frecuencias mÃ¡s altas.
+    if (HAL_PWREx_ControlVoltageScaling(PWR_REGULATOR_VOLTAGE_SCALE1) != HAL_OK) {
+        Error_Handler();
+    }
+
+    /* 2. Habilitar acceso al dominio de respaldo para poder encender el LSE 
+    * Los registros que controlan el RTC y el cristal externo viven en el Back up Domain 
+    * Tras un reinicio, el hardware bloquea la escritura en estos registros para evitar fallos*/
+    HAL_PWR_EnableBkUpAccess();
+
+    /* 3. Configurar osciladores HSI (16 MHz), LSE (32.768 kHz) y PLL (100 MHz) */
+    oscillator.OscillatorType = RCC_OSCILLATORTYPE_HSI | RCC_OSCILLATORTYPE_LSE;
+    oscillator.HSIState = RCC_HSI_ON;
+    oscillator.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
+    oscillator.LSEState = RCC_LSE_ON;
+
+    oscillator.PLL.PLLState = RCC_PLL_ON;
+    oscillator.PLL.PLLSource = RCC_PLLSOURCE_HSI;
+    oscillator.PLL.PLLM = 16U;
+    oscillator.PLL.PLLN = 200U;
+    oscillator.PLL.PLLP = RCC_PLLP_DIV2;
+    oscillator.PLL.PLLQ = 4U;
+
+    if (HAL_RCC_OscConfig(&oscillator) != HAL_OK) {
+        Error_Handler();
+    }
+
+    /* 4. Configurar divisores de buses y latencia de Flash */
+    clocks.ClockType = RCC_CLOCKTYPE_SYSCLK | RCC_CLOCKTYPE_HCLK |
+                       RCC_CLOCKTYPE_PCLK1 | RCC_CLOCKTYPE_PCLK2;
+    clocks.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+    clocks.AHBCLKDivider = RCC_SYSCLK_DIV1;
+    clocks.APB1CLKDivider = RCC_HCLK_DIV2; //Limite 50MHz
+    clocks.APB2CLKDivider = RCC_HCLK_DIV1;
+
+    if (HAL_RCC_ClockConfig(&clocks, FLASH_LATENCY_3) != HAL_OK) {
+        Error_Handler();
+    }
+}
+void Error_Handler(void)
+{
+    /* Deshabilitamos interrupciones y dejamos el procesador detenido para depurar. */
+    __disable_irq();
+    while (1) {
+        /* Punto de parada intencional ante un error crÃ­tico. */
+    }
+}

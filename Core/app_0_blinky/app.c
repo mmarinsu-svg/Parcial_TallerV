@@ -1,1 +1,14 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥¹±Õ‘”€‰…ÁÀ¹ ˆ((¼¼ÍÑ„…Á±¥…§Í¸‘”É•™•É•¹¥„¹¼¹••Í¥Ñ„³Í¥„…‘¥¥½¹…°¸(¼¼µ…¥¸¹Œ¥¹¥¥„•°¡•…ÉÑ‰•…Ğ½·é¸…¹Ñ•Ì‘”¥¹Ù½…ÈÕ…±ÅÕ¥•È…ÁÀ¸)Ù½¥…ÁÁ}¥¹¥Ğ¡Ù½¥¤)ì(€€€€¼¼°1‘”•ÍÑ…‘¼å„•ÍÓ„™Õ¹¥½¹…¹‘¼‘•Í‘”½É”½½µµ½¸½¡•…ÉÑ‰•…Ğ¹Œ¸)ô((¼¼µ…¥¸±±…µ„•ÍÑ„™Õ¹§Í¸É•Á•Ñ¥‘…µ•¹Ñ”ì•°Ñ¥µ•È½·é¸½¹µÕÑ„•°1•¸Á…É…±•±¼¸)Ù½¥…ÁÁ}±½½À¡Ù½¥¤)ì(€€€€¼¼9¼¡…”™…±Ñ„ÑÉ…‰…©¼…Ñ¥Ù¼Á…É„•°‰±¥¹­ä¸)ô(
+#include "app.h"
+
+// Esta aplicaciÃ³n de referencia no necesita lÃ³gica adicional.
+// main.c inicia el heartbeat comÃºn antes de invocar cualquier app.
+void app_init(void)
+{
+    // El LED de estado ya estÃ¡ funcionando desde Core/common/heartbeat.c.
+}
+
+// main llama esta funciÃ³n repetidamente; el timer comÃºn conmuta el LED en paralelo.
+void app_loop(void)
+{
+    // No hace falta trabajo activo para el blinky.
+}

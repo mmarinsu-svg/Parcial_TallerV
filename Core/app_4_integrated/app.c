@@ -1,1 +1,227 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¨½½É‘¥¹„½¹Í½±„5°5<°©½åÍÑ¥¬½=1äÑ¥É„]LÈàÄÉ•¸Õ¹„Í½±„…ÁÀ¸€¨¼(¥¹±Õ‘”€‰…ÁÀ¹ ˆ(¥¹±Õ‘”€‰½µµ…¹‘Ì¹ ˆ(¥¹±Õ‘”€‰¤É}‰ÕÌ¹ ˆ(¥¹±Õ‘”€‰©½åÍÑ¥­}…‘Œ¹ ˆ(¥¹±Õ‘”€‰µ¼¹ ˆ(¥¹±Õ‘”€‰½±•‘}ÍÍÄÌÀØ¹ ˆ(¥¹±Õ‘”€‰ÉÑ}ÍÌÀÜà¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ(¥¹±Õ‘”€‰İÌÈàÄÈ¹ ˆ((¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø((‘•™¥¹”UIQ}	U€€€€€€€€€€€€€ÄÄÔÈÀÁT€¼½Ù•±½¥‘…‘”±„½¹Í½±„Í•É¥…°(‘•™¥¹”UIQ}Ia}EUU}M%i€€€€ÄÈáT€¼¨A½Ñ•¹¥„‘”‘½ÌÁ…É„•¹Ù½±Ù•È•°ƒµ¹‘¥”½¸Õ¹„·…Í…É„¸€¨¼(‘•™¥¹”UIQ}1%9}M%i€€€€€€€€ØÑT€¼½•ÍÁ…¥¼µ…á¥µ¼‘”½µ…¹‘¼É•¥‰¥‘¼Á½È±„½¹Í½±„Í•É¥…°(‘•™¥¹”UIQ}Q%5=UQ}5L€€€€€€€ÄÀÁT€¼½Ñ¥•µÁ¼µ…á¥µ¼‘”•ÍÁ•É„Á…É„ÑÉ…¹Íµ¥Ñ¥ÈÕ¸‰åÑ”Á½È±„½¹Í½±„Í•É¥…°(‘•™¥¹”}UAQ}AI%=}5L€€ÔÁT€¼½¥¹Ñ•ÉÙ…±¼µ¥¹¥µ¼•¹ÑÉ”…ÑÕ…±¥é…¥½¹•Ì‘”±„Á½Í¥§Í¸‘•°©½åÍÑ¥¬°•¸µ¥±¥Í•Õ¹‘½Ì(‘•™¥¹”)=eMQ%-}M]%Q!}A%8€€A%=}A%9|Ğ€¼½Á¥¸Á„Ğ‘•°µ¥É½½¹ÑÉ½±…‘½È°½¹•Ñ…‘¼…°ÁÕ±Í…‘½È‘•°©½åÍÑ¥¬()ÍÑ…Ñ¥Œ5}!…¹‘±•QåÁ••˜Õ…ÉÑ}Éá}‘µ„ì€)ÍÑ…Ñ¥ŒUIQ}!…¹‘±•QåÁ••˜Õ…ÉĞÈì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÕ…ÉÑ}Éá}‰Õ™™•ÉmUIQ}Ia}EUU}M%itì€¼½é½¹„‘”€ÄÈà‰åÑ•ÌÁ…É„…±µ…•¹…È±½Ì‘…Ñ½ÌÉ•¥‰¥‘½ÌÁ½È±„½¹Í½±„Í•É¥…°µ•‘¥…¹Ñ”5)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}ĞÕ…ÉÑ}Éá}Ñ…¥°ì€¼½Á½Í¥¥½¸ÅÕ”±••É„½¹Ñ¥¹Õ…§Í¸‘•°‰Õ™™•È¥ÉÕ±…È‘”É••Á§Í¸‘”±„½¹Í½±„Í•É¥…°)ÍÑ…Ñ¥Œ¡…È½µµ…¹‘}±¥¹•mUIQ}1%9}M%itì€¼½…ÕµÕ±…‘½È‘”…É…Ñ•É•ÌÉ•¥‰¥‘½ÌÁ½È±„½¹Í½±„Í•É¥…°¡…ÍÑ„É•¥‰¥ÈÕ¸H¼1)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}Ğ½µµ…¹‘}±•¹Ñ ì€¼½±½¹¥ÑÕ‘•°½µ…¹‘¼É•¥‰¥‘¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ½µµ…¹‘}Ñ½½}±½¹œì€¼½¥¹‘¥„Í¤•°½µ…¹‘¼É•¥‰¥‘¼•Ì‘•µ…Í¥…‘¼±…É¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ¥¹½É•}±™}…™Ñ•É}Èì€¼½¥¹‘¥„Í¤Í”‘•‰”¥¹½É…È•°…Ë…Ñ•È1‘•ÍÁ×¥Ì‘”Õ¸H((¼¨M\¥Ì„½¹Ñ…ĞÑ¼9ìAĞÌÁÕ±°µÕÀµ…­•Ì„ÁÉ•ÍÌÉ•……Ìé•É¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}©½åÍÑ¥­}Íİ¥Ñ ¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì€¼½Ñ½‘½Ì±½Ì…µÁ½Ì•¸•É¼(€€€}}!1}I}A%=}1-}9	1 ¤ì€¼½É•±½œÁ¥¼(€€€Á¥¼¹A¥¸€ô)=eMQ%-}M]%Q!}A%8ì€¼½Í•±•¥½¹„•°Á¥¸AĞ(€€€Á¥¼¹5½‘”€ôA%=}5=}%9AUPì€¼½½¹™¥ÕÉ„•°Á¥¸½µ¼•¹ÑÉ…‘„(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì€¼½¡…‰¥±¥Ñ„±„É•Í¥ÍÑ•¹¥„‘”ÁÕ±°µÕÀ¥¹Ñ•É¹„Á…É„ÅÕ”•°Á¥¸±•„€ÄÕ…¹‘¼¹¼Í”ÁÉ•Í¥½¹„•°ÁÕ±Í…‘½È(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì€¼¼¥¹¥¥…±¥é„•°Á¥¸AĞ½¸±„½¹™¥ÕÉ…§Í¸‘•™¥¹¥‘„)ô((¼¨•‰½Õ¹•ÌM\™½È€ÌÀµÌ…¹É•Á½ÉÑÌ½¹”•Ù•¹Ğ½¸•… ÁÉ•ÍÌ°¹½ĞÉ•±•…Í”¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ©½åÍÑ¥­}Íİ¥Ñ¡}İ…Í}ÁÉ•ÍÍ•¡Ù½¥¤)ì(€€€ÍÑ…Ñ¥ŒA%=}A¥¹MÑ…Ñ”±…ÍÑ}É•…€ôA%=}A%9}MPì(€€€ÍÑ…Ñ¥ŒA%=}A¥¹MÑ…Ñ”ÍÑ…‰±•}ÍÑ…Ñ”€ôA%=}A%9}MPì(€€€ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ±…ÍÑ}¡…¹•}µÌì(€€€A%=}A¥¹MÑ…Ñ”É•…‘¥¹œ€ô!1}A%=}I•…‘A¥¸¡A%=°)=eMQ%-}M]%Q!}A%8¤ì(€€€Õ¥¹ĞÌÉ}Ğ¹½Ü€ô!1}•ÑQ¥¬ ¤ì(€€€¥˜€¡É•…‘¥¹œ€„ô±…ÍÑ}É•…¤ì(€€€€€€€±…ÍÑ}É•…€ôÉ•…‘¥¹œì(€€€€€€€±…ÍÑ}¡…¹•}µÌ€ô¹½Üì(€€€ô(€€€¥˜€  ¡¹½Ü€´±…ÍÑ}¡…¹•}µÌ¤€øô€ÌÁT¤€˜˜€¡ÍÑ…‰±•}ÍÑ…Ñ”€„ôÉ•…‘¥¹œ¤¤ì(€€€€€€€ÍÑ…‰±•}ÍÑ…Ñ”€ôÉ•…‘¥¹œì(€€€€€€€É•ÑÕÉ¸€¡Õ¥¹Ğá}Ğ¤¡ÍÑ…‰±•}ÍÑ…Ñ”€ôôA%=}A%9}IMP¤ì(€€€ô€¼½Í½±¼Í”…•ÁÑ„Õ¸¹Õ•Ù¼Ù…±½ÈÍ¤¡„Á…Í…‘¼…°µ•¹½Ì€ÌÀµÌ‘•Í‘”•°ƒé±Ñ¥µ¼…µ‰¥¼‘”±•ÑÕÉ„ä•°•ÍÑ…‘¼•ÍÑ…‰±”¡„…µ‰¥…‘¼(€€€É•ÑÕÉ¸€ÁTì)ô((¼¨¹Ûµ„•°Ñ•áÑ¼‘”É•ÍÁÕ•ÍÑ„Í¥¸¥¹±Õ¥È•°Ñ•Éµ¥¹…‘½È9U0‘”¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}Í•¹¡½¹ÍĞ¡…È€©Ñ•áĞ¤)ì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€¡Õ¥¹Ğá}Ğ€¨¥Ñ•áĞ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¥¹ĞÄÙ}Ğ¥ÍÑÉ±•¸¡Ñ•áĞ¤°UIQ}Q%5=UQ}5L¤ì)ô((¼©½¹™¥ÕÉ„5ÄMÑÉ•…´Ô½¡…¹¹•°ĞÁ…É„É•¥‰¥ÈUIP•¸µ½‘¼¥ÉÕ±…È¸€(¨5Á•Éµ¥Ñ”ÅÕ”±½Ì‰åÑ•ÌÉ•¥‰¥‘½ÌÍ”…±µ…•¹•¸•¸µ•µ½É¥„Í¥¸€)¹••Í¥‘…‘”¥¹Ñ•ÉÙ•¹§Í¸‘•°ÁÉ½•Í…‘½È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}Õ…ÉÑ}Éá}‘µ„¡Ù½¥¤)ì(€€€}}!1}I}5Å}1-}9	1 ¤ì€¼½!…‰¥±¥Ñ„•°É•±½¨‘•°½¹ÑÉ½±…‘½È5Ä(€€€Õ…ÉÑ}Éá}‘µ„¹%¹ÍÑ…¹”€ô5Å}MÑÉ•…´Ôì€¼¼M•±•¥½¹„•°MÑÉ•…´€Ô‘•°5ÄÁ…É„±„É••Á§Í¸‘”UIP(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹¡…¹¹•°€ô5}!991|Ğì€¼¼M•±•¥½¹„•°…¹…°€Ğ‘•°MÑÉ•…´€Ô°ÅÕ”•ÍÓ„…Í½¥…‘¼½¸±„É••Á§Í¸‘”‘…Ñ½Ì‘”UMIPÈ(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹¥É•Ñ¥½¸€ô5}AI%A!}Q=}55=Idì€¼¼½¹™¥ÕÉ„±„‘¥É•§Í¸‘”ÑÉ…¹Í™•É•¹¥„‘”‘…Ñ½Ì‘•Í‘”•°Á•É¥›¥É¥¼€¡UIP¤¡…¥„±„µ•µ½É¥„(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹A•É¥Á¡%¹Œ€ô5}A%9}%M	1ì€¼¼•Í¡…‰¥±¥Ñ„±„¥¹É•µ•¹Ñ…§Í¸‘”±„‘¥É•§Í¸‘•°Á•É¥›¥É¥¼°å„ÅÕ”Í¥•µÁÉ”Í”±••Ë„‘•Í‘”•°µ¥Íµ¼É•¥ÍÑÉ¼‘”‘…Ñ½Ì‘•°UIP(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹5•µ%¹Œ€ô5}5%9}9	1ì€¼¼!…‰¥±¥Ñ„±„¥¹É•µ•¹Ñ…§Í¸‘”±„‘¥É•§Í¸‘”µ•µ½É¥„°Á…É„ÅÕ”±½Ì‘…Ñ½ÌÉ•¥‰¥‘½ÌÍ”…±µ…•¹•¸•¸Á½Í¥¥½¹•Ì½¹Í•ÕÑ¥Ù…Ì‘•°‰Õ™™•È(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹A•É¥Á¡…Ñ…±¥¹µ•¹Ğ€ô5}AQ1%9}	eQì€(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹5•µ…Ñ…±¥¹µ•¹Ğ€ô5}5Q1%9}	eQì(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹5½‘”€ô5}%IU1Hì€¼¼½¹™¥ÕÉ„•°µ½‘¼¥ÉÕ±…È°±¼ÅÕ”Á•Éµ¥Ñ”ÅÕ”•°5½¹Ñ¥»é”•ÍÉ¥‰¥•¹‘¼•¸•°‰Õ™™•È‘•Í‘”•°ÁÉ¥¹¥Á¥¼Õ¹„Ù•èÅÕ”Í”±±•¹„°É•…¹‘¼Õ¸‰Õ™™•È¥ÉÕ±…È(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹AÉ¥½É¥Ñä€ô5}AI%=I%Qe}!% ì(€€€Õ…ÉÑ}Éá}‘µ„¹%¹¥Ğ¹%=5½‘”€ô5}%=5=}%M	1ì(€€€¥˜€¡!1}5}%¹¥Ğ ™Õ…ÉÑ}Éá}‘µ„¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì((€€€}}!1}1%9-5 ™Õ…ÉĞÈ°¡‘µ…Éà°Õ…ÉÑ}Éá}‘µ„¤ì(€€€€¼½¡…‰¥±¥Ñ…¥½¸‘”±„¥¹Ñ•ÉÉÕÁ¥½¸‘•°5ÄMÑÉ•…´Ô½¸ÁÉ¥½É¥‘…€ÔäÍÕ‰ÁÉ¥½É¥‘…€À(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡5Å}MÑÉ•…´Õ}%IE¸°€ÕT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡5Å}MÑÉ•…´Õ}%IE¸¤ì(€€€¥˜€¡!1}UIQ}I••¥Ù•}5 ™Õ…ÉĞÈ°Õ…ÉÑ}Éá}‰Õ™™•È°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¥é•½˜¡Õ…ÉÑ}Éá}‰Õ™™•È¤¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨%¹¥¥„UMIPÈÁ½ÈAÈ½AÌ„€ÄÄÔÈÀÀ€á8Ää½¹•Ñ„ÍÔÉ••Á§Í¸5¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}Õ…ÉĞ¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€}}!1}I}UMIPÉ}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|ÈğA%=}A%9|Ìì€¼½Í•±•¥½¹„±½ÌÁ¥¹•ÌAÈäAÌÁ…É„±„½¹™¥ÕÉ…§Í¸‘”±„UIP(€€€€¼½É•½É‘…ÈÅÕ”AÈ•ÌQ`äAÌ•ÌI`Á…É„UMIPÈ•¸•°MQ4ÌÉĞÄÄ°Á½È±¼ÅÕ”É•¥‰•¸äÑÉ…¹Íµ¥Ñ•¸µ•¹Í…©•Ì(€€€Á¥¼¹5½‘”€ôA%=}5=}}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}İ}UMIPÈì(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì€¼¼…Á±¥„±„½¹™¥ÕÉ…§Í¸‘”±½ÌÁ¥¹•ÌAÈäAÌÁ…É„±„UIP(€(€€€Õ…ÉĞÈ¹%¹ÍÑ…¹”€ôUMIPÈì€¼½É•ÁÉ•Í•¹Ñ„•°Á•É¥›¥É¥¼UMIPÈ‘•°µ¥É½½¹ÑÉ½±…‘½ÈMQ4ÌÉĞÄÄ(€€€Õ…ÉĞÈ¹%¹¥Ğ¹	…Õ‘I…Ñ”€ôUIQ}	Uì€¼½•ÍÑ…‰±•”±„Ù•±½¥‘…‘”ÑÉ…¹Íµ¥Í§Í¸‘”‘…Ñ½Ì„€ÄÄÔÈÀÀ‰…Õ‘¥½Ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹]½É‘1•¹Ñ €ôUIQ}]=I19Q!|áì€¼½•ÍÑ…‰±•”±„±½¹¥ÑÕ‘”Á…±…‰É„„€à‰¥ÑÌ°±¼ÅÕ”Í¥¹¥™¥„ÅÕ”…‘„…Ë…Ñ•ÈÑÉ…¹Íµ¥Ñ¥‘¼¼É•¥‰¥‘¼½¹ÍÑ…Ë„‘”€à‰¥ÑÌ‘”‘…Ñ½Ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹MÑ½Á	¥ÑÌ€ôUIQ}MQ=A	%QM|Äì€¼½•ÍÑ…‰±•”•°»éµ•É¼‘”‰¥ÑÌ‘”Á…É…‘„„€Ä(€€€Õ…ÉĞÈ¹%¹¥Ğ¹A…É¥Ñä€ôUIQ}AI%Qe}9=9ì€¼½•ÍÑ…‰±•”±„Á…É¥‘…„€‰¹¥¹Õ¹„ˆ°±¼ÅÕ”Í¥¹¥™¥„ÅÕ”¹¼Í”ÕÑ¥±¥é…Ë„Õ¸‰¥Ğ‘”Á…É¥‘…Á…É„±„‘•Ñ•§Í¸‘”•ÉÉ½É•Ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹5½‘”€ôUIQ}5=}Qa}I`ì€¼½•ÍÑ…‰±•”•°µ½‘¼‘”½Á•É…§Í¸„ÑÉ…¹Íµ¥Í§Í¸äÉ••Á§Í¸°±¼ÅÕ”Á•Éµ¥Ñ”•¹Ù¥…ÈäÉ•¥‰¥È‘…Ñ½Ì„ÑÉ…Û¥Ì‘”±„UIP(€€€Õ…ÉĞÈ¹%¹¥Ğ¹!İ±½İÑ°€ôUIQ}!]=9QI=1}9=9ì€¼½•ÍÑ…‰±•”•°½¹ÑÉ½°‘”™±Õ©¼‘”¡…É‘İ…É”„€‰¹¥¹Õ¹¼ˆ°±¼ÅÕ”Í¥¹¥™¥„ÅÕ”¹¼Í”ÕÑ¥±¥é…Ë…¸Í—Å…±•Ì‘”½¹ÑÉ½°‘”™±Õ©¼…‘¥¥½¹…±•ÌÁ…É„±„½µÕ¹¥…§Í¸UIP(€€€Õ…ÉĞÈ¹%¹¥Ğ¹=Ù•ÉM…µÁ±¥¹œ€ôUIQ}=YIM5A1%9|ÄØì€¼½•ÍÑ…‰±•”±„Í½‰É•µÕ•ÍÑÉ•¼„€ÄØ°±¼ÅÕ”Í¥¹¥™¥„ÅÕ”•°É••ÁÑ½È‘”±„UIPµÕ•ÍÑÉ•…Ë„…‘„‰¥Ğ€ÄØÙ••ÌÁ…É„µ•©½É…È±„ÁÉ•¥Í§Í¸‘”±„‘•Ñ•§Í¸‘”‰¥ÑÌ(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡UMIPÉ}%IE¸°€ÕT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡UMIPÉ}%IE¸¤ì(€€€¥˜€¡!1}UIQ}%¹¥Ğ ™Õ…ÉĞÈ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì(€€€½¹™¥ÕÉ•}Õ…ÉÑ}Éá}‘µ„ ¤ì)ô((¼¨ÕµÕ±„…É…Ñ•É•Ì½¸•¼ä•©•ÕÑ„±„½É‘•¸…°É•¥‰¥ÈH¼1¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ½•ÍÍ}Õ…ÉÑ}‰åÑ”¡Õ¥¹Ğá}ĞÙ…±Õ”¤)ì(€€€¥˜€ ¡Ù…±Õ”€ôô€q¸œ¤€˜˜€¡¥¹½É•}±™}…™Ñ•É}È€„ô€ÁT¤¤ì€¼¼%¹½É„1Í¤Ù¥¹¼¥¹µ•‘¥…Ñ…µ•¹Ñ”‘•ÍÁ×¥Ì‘”Õ¸H(€€€€€€€¥¹½É•}±™}…™Ñ•É}È€ô€ÁTì(€€€€€€€É•ÑÕÉ¸ì(€€€ô(€€€¥˜€ ¡Ù…±Õ”€ôô€qÈœ¤ñğ€¡Ù…±Õ”€ôô€q¸œ¤¤ì€¼¼©•ÕÑ„•°½µ…¹‘¼…°É•¥‰¥ÈH¼1°•Ì‘•¥È±¼¥¹Ñ•ÉÁÉ•Ñ„½µ¼•¹Ñ•È(€€€€€€€¥¹½É•}±™}…™Ñ•É}È€ô€¡Ù…±Õ”€ôô€qÈœ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰qÉq¸ˆ¤ì(€€€€€€€½µµ…¹‘}±¥¹•m½µµ…¹‘}±•¹Ñ¡t€ô€pÀœì(€€€€€€€¥˜€¡½µµ…¹‘}Ñ½½}±½¹œ€„ô€ÁT¤Õ…ÉÑ}Í•¹ ‰ÉÉ½Èè½µ…¹‘¼‘•µ…Í¥…‘¼±…É¼¹qÉq¸ˆ¤ì(€€€€€€€•±Í”½µµ…¹‘Í}•á•ÕÑ”¡½µµ…¹‘}±¥¹”°Õ…ÉÑ}Í•¹¤ì(€€€€€€€€¼½ÁÉ•Á…É„•°‰Õ™™•ÈÁ…É„É•¥‰¥ÈÕ¸¹Õ•Ù¼½µ…¹‘¼°É•¥¹¥¥…¹‘¼±„±½¹¥ÑÕä•°¥¹‘¥…‘½È‘”½µ…¹‘¼‘•µ…Í¥…‘¼±…É¼(€€€€€€€½µµ…¹‘}±•¹Ñ €ô€ÁTì(€€€€€€€½µµ…¹‘}Ñ½½}±½¹œ€ô€ÁTì(€€€€€€€½µµ…¹‘}±¥¹•lÁt€ô€pÀœì(€€€€€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô((€€€¥¹½É•}±™}…™Ñ•É}È€ô€ÁTì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€™Ù…±Õ”°€ÅT°UIQ}Q%5=UQ}5L¤ì€¼¨¼±½…°‘•°µ¥É¼¸€¨¼(€€€¥˜€¡½µµ…¹‘}±•¹Ñ €ğ€¡UIQ}1%9}M%i€´€ÅT¤¤ì(€€€€€€€½µµ…¹‘}±¥¹•m½µµ…¹‘}±•¹Ñ ¬­t€ô€¡¡…È¥Ù…±Õ”ì(€€€ô•±Í”ì(€€€€€€€½µµ…¹‘}Ñ½½}±½¹œ€ô€ÅTì(€€€ô)ô((¼¨!0‘•ÍÁ…¡„¥¹Ñ•ÉÉÕÁ¥½¹•Ì‘”UIPä5ì±½Ì‘…Ñ½Ì±½Ì½¹ÍÕµ”…ÁÁ}±½½À¸€¨¼)Ù½¥UMIPÉ}%IE!…¹‘±•È¡Ù½¥¤€¼½‘•±•„±„¥¹Ñ•ÉÉÕÁ§Í¸‘”±„UIP…°µ…¹•©…‘½È‘”!0°ÅÕ”„ÍÔÙ•è±±…µ„„!1}UIQ}IáÁ±Ñ…±±‰…¬ ¤Õ…¹‘¼Í”½µÁ±•Ñ„±„É••Á§Í¸‘”Õ¸‰åÑ”€)ì(€€€!1}UIQ}%IE!…¹‘±•È ™Õ…ÉĞÈ¤ì)ô()Ù½¥5Å}MÑÉ•…´Õ}%IE!…¹‘±•È¡Ù½¥¤€¼½‘•±•„±„¥¹Ñ•ÉÉÕÁ§Í¸‘•°5…°µ…¹•©…‘½È‘”!0°ÅÕ”„ÍÔÙ•è±±…µ„„!1}UIQ}IáÁ±Ñ…±±‰…¬ ¤Õ…¹‘¼Í”½µÁ±•Ñ„±„É••Á§Í¸‘”Õ¸‰åÑ”€€)ì(€€€!1}5}%IE!…¹‘±•È ™Õ…ÉÑ}Éá}‘µ„¤ì)ô()Ù½¥!1}UIQ}ÉÉ½É…±±‰…¬¡UIQ}!…¹‘±•QåÁ••˜€©¡…¹‘±”¤€¼½¡…°±±…µ„„•ÍÑ„™Õ¹§Í¸Õ…¹‘¼½ÕÉÉ”Õ¸•ÉÉ½È•¸±„UIP°½µ¼Õ¸•ÉÉ½È‘”Á…É¥‘…¼‘”™É…µ¥¹œ)ì(€€€¥˜€ ¡¡…¹‘±”´ù%¹ÍÑ…¹”€ôôUMIPÈ¤€˜˜€¡¡…¹‘±”´ùIáMÑ…Ñ”€ôô!1}UIQ}MQQ}Id¤¤ì(€€€€€€€€¡Ù½¥¥!1}UIQ}I••¥Ù•}5¡¡…¹‘±”°Õ…ÉÑ}Éá}‰Õ™™•È°Í¥é•½˜¡Õ…ÉÑ}Éá}‰Õ™™•È¤¤ì(€€€ô)ô((¼¨%¹¥¥…±¥é„Ñ½‘½Ì±½Ì·Í‘Õ±½ÌäµÕ•ÍÑÉ„…åÕ‘„½•ÍÑ…‘¼•¸±„½¹Í½±„Í•É¥…°¸€¨¼)Ù½¥…ÁÁ}¥¹¥Ğ¡Ù½¥¤)ì(€€€½¹™¥ÕÉ•}Õ…ÉĞ ¤ì(€€€µ½}¥¹¥Ğ ¤ì(€€€¤É}‰ÕÍ}¥¹¥Ğ ¤ì(€€€©½åÍÑ¥­}…‘}¥¹¥Ğ ¤ì(€€€½¹™¥ÕÉ•}©½åÍÑ¥­}Íİ¥Ñ  ¤ì(€€€İÌÈàÄÉ}¥¹¥Ğ ¤ì(€€€½µµ…¹‘Í}¥¹¥Ğ ¤ì((€€€Õ…ÉÑ}Í•¹ ‰Á±¥…¥½¸¥¹Ñ•É…‘„è5<€¬IQ€¬©½åÍÑ¥¬½=1€¬]LÈàÄÉ¹qÉq¸ˆ¤ì(€€€¥˜€¡ÉÑ}ÍÌÀÜá}¥¹¥Ğ ¤¤Õ…ÉÑ}Í•¹ ‰IQMÌÀÜà‘•Ñ•Ñ…‘¼•¸‘¥É•¥½¸$É€ÁàÌÈ¹qÉq¸ˆ¤ì(€€€•±Í”Õ…ÉÑ}Í•¹ ‰IQMÌÀÜà¹¼É•ÍÁ½¹‘”•¸€ÁàÌÈìÉ•Ù¥Í„¡¥À°Yä‰ÕÌ$É¹qÉq¸ˆ¤ì(€€€¥˜€¡½±•‘}ÍÍÄÌÀÙ}¥¹¥Ğ ¤¤Õ…ÉÑ}Í•¹ ‰=1MMÄÌÀØ‘•Ñ•Ñ…‘„•¸$É€¡Aà½Aä¤¹qÉq¸ˆ¤ì(€€€•±Í”Õ…ÉÑ}Í•¹ ‰=1¹¼É•ÍÁ½¹‘”•¸€ÁàÍ¼ÁàÍìÉ•Ù¥Í„Y½9½M0½M¹qÉq¸ˆ¤ì((€€€Õ¥¹ĞÄÙ}Ğà°äì€¼½Ù…É¥…‰±•ÌÁ…É„…±µ…•¹…È±…Ì½½É‘•¹…‘…Ì‘•°©½åÍÑ¥¬(€€€©½åÍÑ¥­}…‘}É•… ™à°€™ä¤ì€¼½±•”±…Ì½½É‘•¹…‘…Ì‘•°©½åÍÑ¥¬ä±…Ì…±µ…•¹„•¸±…ÌÙ…É¥…‰±•Ìà”ä(€€€½µµ…¹‘Í}ÕÁ‘…Ñ•}©½åÍÑ¥¬¡à°ä¤ì€¼½…ÑÕ…±¥é„±„Á½Í¥§Í¸‘•°©½åÍÑ¥¬•¸±„…Á±¥…§Í¸‘”½µ…¹‘½Ì°Á…É„ÅÕ”±„¥¹Ñ•É™…è‘”ÕÍÕ…É¥¼É•™±•©”±„Á½Í¥§Í¸…ÑÕ…°‘•°©½åÍÑ¥¬(€€€½µµ…¹‘Í}ÁÉ¥¹Ñ}¡•±À¡Õ…ÉÑ}Í•¹¤ì(€€€½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Õ…ÉÑ}Í•¹¤ì(€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì€¼½…ÑÕ…±¥é„±„Á…¹Ñ…±±„=1½¸±„¥¹™½Éµ…§Í¸·…ÌÉ•¥•¹Ñ”°½µ¼±„Á½Í¥§Í¸‘•°©½åÍÑ¥¬ä•°•ÍÑ…‘¼‘”±½Ì1Ì]LÈàÄÉ(€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì)ô((¼¨Ñ¥•¹‘”‰åÑ•ÌÉ•¥‰¥‘½Ì°É•™É•Í„•°©½åÍÑ¥¬äÑÉ…¹Íµ¥Ñ”•°1Í¤…µ‰§Ì¸€¨¼)Ù½¥…ÁÁ}±½½À¡Ù½¥¤)ì(€€€ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ±…ÍÑ}…‘}ÕÁ‘…Ñ”ì(€€€Õ¥¹ĞÄÙ}ĞİÉ¥Ñ•}¥¹‘•à€ô€¡Õ¥¹ĞÄÙ}Ğ¤¡UIQ}Ia}EUU}M%i€´(€€€€€€€€€€€€€€€€€€€€€€€€€€}}!1}5}Q}=U9QH¡Õ…ÉĞÈ¹¡‘µ…Éà¤¤ì(€€€İÉ¥Ñ•}¥¹‘•à€˜ôUIQ}Ia}EUU}M%i€´€ÅTì(€€€İ¡¥±”€¡Õ…ÉÑ}Éá}Ñ…¥°€„ôİÉ¥Ñ•}¥¹‘•à¤ì€¼½µ¥•¹ÑÉ…Ì•°ƒµ¹‘¥”‘”±•ÑÕÉ„‘•°‰Õ™™•È¥ÉÕ±…È‘”É••Á§Í¸‘”±„½¹Í½±„Í•É¥…°€¡Õ…ÉÑ}Éá}Ñ…¥°¤Í•„‘¥™•É•¹Ñ”‘•°ƒµ¹‘¥”‘”•ÍÉ¥ÑÕÉ„€¡İÉ¥Ñ•}¥¹‘•à¤°Í¥¹¥™¥„ÅÕ”¡…ä‘…Ñ½Ì¹Õ•Ù½ÌÁ…É„ÁÉ½•Í…È€€€€(€€€€€€€Õ¥¹Ğá}ĞÙ…±Õ”€ôÕ…ÉÑ}Éá}‰Õ™™•ÉmÕ…ÉÑ}Éá}Ñ…¥±tì€¼½½‰Ñ¥•¹”•°‰åÑ”‘”±•ÑÕÉ„…ÑÕ…°(€€€€€€€Õ…ÉÑ}Éá}Ñ…¥°€ô€¡Õ¥¹ĞÄÙ}Ğ¤ ¡Õ…ÉÑ}Éá}Ñ…¥°€¬€ÅT¤€˜€¡UIQ}Ia}EUU}M%i€´€ÅT¤¤ì€¼½…Ù…¹é„±„Á½Í¥§Í¸‘”±•ÑÕÉ„(€€€€€€€ÁÉ½•ÍÍ}Õ…ÉÑ}‰åÑ”¡Ù…±Õ”¤ì€¼½•¹ÑÉ•„•°‰åÑ”É•¥‰¥‘¼„±„™Õ¹§Í¸ÅÕ”ÁÉ½•Í„±½Ì‰åÑ•ÌÉ•¥‰¥‘½ÌÁ½È±„½¹Í½±„Í•É¥…°°…ÕµÕ±…¹‘¼…É…Ñ•É•Ì¡…ÍÑ„É•¥‰¥ÈÕ¸H¼1ä•©•ÕÑ…¹‘¼•°½µ…¹‘¼½ÉÉ•ÍÁ½¹‘¥•¹Ñ”(€€€ô((€€€¥˜€¡©½åÍÑ¥­}…‘}…ÁÑÕÉ•}Í•ÉÙ¥” ¤¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰…ÁÑÕÉ„½µÁ±•Ñ„è€ÔÄÈµÕ•ÍÑÉ…ÌÁ½È…¹…°ìÕÍ„…‘Œ‘…Ñ„¹qÉq¸ˆ¤ì(€€€ô(€€€¥˜€¡©½åÍÑ¥­}Íİ¥Ñ¡}İ…Í}ÁÉ•ÍÍ• ¤¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰5½‘¼è€ˆ¤ì(€€€€€€€Õ…ÉÑ}Í•¹¡½µµ…¹‘Í}å±•}µ½‘” ¤¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰qÉq¸ˆ¤ì(€€€ô((€€€¥˜€ ¡©½åÍÑ¥­}…‘}…ÁÑÕÉ•}¥Í}ÉÕ¹¹¥¹œ ¤€ôô€ÁT¤€˜˜(€€€€€€€€ ¡!1}•ÑQ¥¬ ¤€´±…ÍÑ}…‘}ÕÁ‘…Ñ”¤€øô}UAQ}AI%=}5L¤¤ì(€€€€€€€Õ¥¹ĞÄÙ}Ğà°äì(€€€€€€€±…ÍÑ}…‘}ÕÁ‘…Ñ”€ô!1}•ÑQ¥¬ ¤ì(€€€€€€€©½åÍÑ¥­}…‘}É•… ™à°€™ä¤ì(€€€€€€€½µµ…¹‘Í}ÕÁ‘…Ñ•}©½åÍÑ¥¬¡à°ä¤ì(€€€ô(€€€½µµ…¹‘Í}Á•É¥½‘¥}ÕÁ‘…Ñ” ¤ì(€€€İÌÈàÄÉ}ÕÁ‘…Ñ” ¤ì)ô(
+/* Coordina consola DMA, MCO, joystick/OLED y tira WS2812B en una sola app. */
+#include "app.h"
+#include "commands.h"
+#include "i2c_bus.h"
+#include "joystick_adc.h"
+#include "mco.h"
+#include "oled_ssd1306.h"
+#include "rtc_sd3078.h"
+#include "stm32f4xx_hal.h"
+#include "system.h"
+#include "ws2812.h"
+
+#include <string.h>
+
+#define UART_BAUD             115200U //velocidad de la consola serial
+#define UART_RX_QUEUE_SIZE    128U /* Potencia de dos para envolver el Ã­ndice con una mÃ¡scara. */
+#define UART_LINE_SIZE        64U //espacio maximo de comando recibido por la consola serial
+#define UART_TIMEOUT_MS       100U //tiempo maximo de espera para transmitir un byte por la consola serial
+#define ADC_UPDATE_PERIOD_MS  50U //intervalo minimo entre actualizaciones de la posiciÃ³n del joystick, en milisegundos
+#define JOYSTICK_SWITCH_PIN   GPIO_PIN_4 //pin pa4 del microcontrolador, conectado al pulsador del joystick
+
+static DMA_HandleTypeDef uart_rx_dma; 
+static UART_HandleTypeDef uart2;
+static uint8_t uart_rx_buffer[UART_RX_QUEUE_SIZE]; //zona de 128 bytes para almacenar los datos recibidos por la consola serial mediante DMA
+static uint16_t uart_rx_tail; //posicion que leera continuaciÃ³n del buffer circular de recepciÃ³n de la consola serial
+static char command_line[UART_LINE_SIZE]; //acumulador de caracteres recibidos por la consola serial hasta recibir un CR o LF
+static uint16_t command_length; //longitud del comando recibido
+static uint8_t command_too_long; //indica si el comando recibido es demasiado largo
+static uint8_t ignore_lf_after_cr; //indica si se debe ignorar el carÃ¡cter LF despuÃ©s de un CR
+
+/* SW is a contact to GND; PA4's pull-up makes a press read as zero. */
+static void configure_joystick_switch(void)
+{
+    GPIO_InitTypeDef gpio = {0}; //todos los campos en cero
+    __HAL_RCC_GPIOA_CLK_ENABLE(); //relog gpio A
+    gpio.Pin = JOYSTICK_SWITCH_PIN; //selecciona el pin PA4
+    gpio.Mode = GPIO_MODE_INPUT; //configura el pin como entrada
+    gpio.Pull = GPIO_PULLUP; //habilita la resistencia de pull-up interna para que el pin lea 1 cuando no se presiona el pulsador
+    HAL_GPIO_Init(GPIOA, &gpio); // inicializa el pin PA4 con la configuraciÃ³n definida
+}
+
+/* Debounces SW for 30 ms and reports one event on each press, not release. */
+static uint8_t joystick_switch_was_pressed(void)
+{
+    static GPIO_PinState last_read = GPIO_PIN_SET;
+    static GPIO_PinState stable_state = GPIO_PIN_SET;
+    static uint32_t last_change_ms;
+    GPIO_PinState reading = HAL_GPIO_ReadPin(GPIOA, JOYSTICK_SWITCH_PIN);
+    uint32_t now = HAL_GetTick();
+    if (reading != last_read) {
+        last_read = reading;
+        last_change_ms = now;
+    }
+    if (((now - last_change_ms) >= 30U) && (stable_state != reading)) {
+        stable_state = reading;
+        return (uint8_t)(stable_state == GPIO_PIN_RESET);
+    } //solo se acepta un nuevo valor si ha pasado al menos 30 ms desde el Ãºltimo cambio de lectura y el estado estable ha cambiado
+    return 0U;
+}
+
+/* EnvÃ­a el texto de respuesta sin incluir el terminador NUL de C. */
+static void uart_send(const char *text)
+{
+    (void)HAL_UART_Transmit(&uart2, (uint8_t *)text,
+                            (uint16_t)strlen(text), UART_TIMEOUT_MS);
+}
+
+/*Configura DMA1 Stream5/Channel4 para recibir UART en modo circular. 
+* DMA permite que los bytes recibidos se almacenen en memoria sin 
+necesidad de intervenciÃ³n del procesador. */
+static void configure_uart_rx_dma(void)
+{
+    __HAL_RCC_DMA1_CLK_ENABLE(); //Habilita el reloj del controlador DMA1
+    uart_rx_dma.Instance = DMA1_Stream5; // Selecciona el Stream 5 del DMA1 para la recepciÃ³n de UART
+    uart_rx_dma.Init.Channel = DMA_CHANNEL_4; // Selecciona el canal 4 del Stream 5, que estÃ¡ asociado con la recepciÃ³n de datos de USART2
+    uart_rx_dma.Init.Direction = DMA_PERIPH_TO_MEMORY; // Configura la direcciÃ³n de transferencia de datos desde el perifÃ©rico (UART) hacia la memoria
+    uart_rx_dma.Init.PeriphInc = DMA_PINC_DISABLE; // Deshabilita la incrementaciÃ³n de la direcciÃ³n del perifÃ©rico, ya que siempre se leerÃ¡ desde el mismo registro de datos del UART
+    uart_rx_dma.Init.MemInc = DMA_MINC_ENABLE; // Habilita la incrementaciÃ³n de la direcciÃ³n de memoria, para que los datos recibidos se almacenen en posiciones consecutivas del buffer
+    uart_rx_dma.Init.PeriphDataAlignment = DMA_PDATAALIGN_BYTE; 
+    uart_rx_dma.Init.MemDataAlignment = DMA_MDATAALIGN_BYTE;
+    uart_rx_dma.Init.Mode = DMA_CIRCULAR; // Configura el modo circular, lo que permite que el DMA continÃºe escribiendo en el buffer desde el principio una vez que se llena, creando un buffer circular
+    uart_rx_dma.Init.Priority = DMA_PRIORITY_HIGH;
+    uart_rx_dma.Init.FIFOMode = DMA_FIFOMODE_DISABLE;
+    if (HAL_DMA_Init(&uart_rx_dma) != HAL_OK) Error_Handler();
+
+    __HAL_LINKDMA(&uart2, hdmarx, uart_rx_dma);
+    //habilitacion de la interrupcion del DMA1 Stream5 con prioridad 5 y subprioridad 0
+    HAL_NVIC_SetPriority(DMA1_Stream5_IRQn, 5U, 0U);
+    HAL_NVIC_EnableIRQ(DMA1_Stream5_IRQn);
+    if (HAL_UART_Receive_DMA(&uart2, uart_rx_buffer,
+                             sizeof(uart_rx_buffer)) != HAL_OK) Error_Handler();
+}
+
+/* Inicia USART2 por PA2/PA3 a 115200 8N1 y conecta su recepciÃ³n DMA. */
+static void configure_uart(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    __HAL_RCC_USART2_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_2 | GPIO_PIN_3; //selecciona los pines PA2 y PA3 para la configuraciÃ³n de la UART
+    //recordar que PA2 es TX y PA3 es RX para USART2 en el STM32F411, por lo que reciben y transmiten mensajes
+    gpio.Mode = GPIO_MODE_AF_PP;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF7_USART2;
+    HAL_GPIO_Init(GPIOA, &gpio); // aplica la configuraciÃ³n de los pines PA2 y PA3 para la UART
+ 
+    uart2.Instance = USART2; //representa el perifÃ©rico USART2 del microcontrolador STM32F411
+    uart2.Init.BaudRate = UART_BAUD; //establece la velocidad de transmisiÃ³n de datos a 115200 baudios
+    uart2.Init.WordLength = UART_WORDLENGTH_8B; //establece la longitud de palabra a 8 bits, lo que significa que cada carÃ¡cter transmitido o recibido constarÃ¡ de 8 bits de datos
+    uart2.Init.StopBits = UART_STOPBITS_1; //establece el nÃºmero de bits de parada a 1
+    uart2.Init.Parity = UART_PARITY_NONE; //establece la paridad a "ninguna", lo que significa que no se utilizarÃ¡ un bit de paridad para la detecciÃ³n de errores
+    uart2.Init.Mode = UART_MODE_TX_RX; //establece el modo de operaciÃ³n a transmisiÃ³n y recepciÃ³n, lo que permite enviar y recibir datos a travÃ©s de la UART
+    uart2.Init.HwFlowCtl = UART_HWCONTROL_NONE; //establece el control de flujo de hardware a "ninguno", lo que significa que no se utilizarÃ¡n seÃ±ales de control de flujo adicionales para la comunicaciÃ³n UART
+    uart2.Init.OverSampling = UART_OVERSAMPLING_16; //establece la sobremuestreo a 16, lo que significa que el receptor de la UART muestrearÃ¡ cada bit 16 veces para mejorar la precisiÃ³n de la detecciÃ³n de bits
+    HAL_NVIC_SetPriority(USART2_IRQn, 5U, 0U);
+    HAL_NVIC_EnableIRQ(USART2_IRQn);
+    if (HAL_UART_Init(&uart2) != HAL_OK) Error_Handler();
+    configure_uart_rx_dma();
+}
+
+/* Acumula caracteres con eco y ejecuta la orden al recibir CR o LF. */
+static void process_uart_byte(uint8_t value)
+{
+    if ((value == '\n') && (ignore_lf_after_cr != 0U)) { // Ignora LF si vino inmediatamente despuÃ©s de un CR
+        ignore_lf_after_cr = 0U;
+        return;
+    }
+    if ((value == '\r') || (value == '\n')) { // Ejecuta el comando al recibir CR o LF, es decir lo interpreta como enter
+        ignore_lf_after_cr = (value == '\r');
+        uart_send("\r\n");
+        command_line[command_length] = '\0';
+        if (command_too_long != 0U) uart_send("Error: comando demasiado largo.\r\n");
+        else commands_execute(command_line, uart_send);
+        //prepara el buffer para recibir un nuevo comando, reiniciando la longitud y el indicador de comando demasiado largo
+        command_length = 0U;
+        command_too_long = 0U;
+        command_line[0] = '\0';
+        uart_send("> ");
+        return;
+    }
+
+    ignore_lf_after_cr = 0U;
+    (void)HAL_UART_Transmit(&uart2, &value, 1U, UART_TIMEOUT_MS); /* Eco local del micro. */
+    if (command_length < (UART_LINE_SIZE - 1U)) {
+        command_line[command_length++] = (char)value;
+    } else {
+        command_too_long = 1U;
+    }
+}
+
+/* HAL despacha interrupciones de UART y DMA; los datos los consume app_loop. */
+void USART2_IRQHandler(void) //delega la interrupciÃ³n de la UART al manejador de HAL, que a su vez llama a HAL_UART_RxCpltCallback() cuando se completa la recepciÃ³n de un byte 
+{
+    HAL_UART_IRQHandler(&uart2);
+}
+
+void DMA1_Stream5_IRQHandler(void) //delega la interrupciÃ³n del DMA al manejador de HAL, que a su vez llama a HAL_UART_RxCpltCallback() cuando se completa la recepciÃ³n de un byte  
+{
+    HAL_DMA_IRQHandler(&uart_rx_dma);
+}
+
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *handle) //hal llama a esta funciÃ³n cuando ocurre un error en la UART, como un error de paridad o de framing
+{
+    if ((handle->Instance == USART2) && (handle->RxState == HAL_UART_STATE_READY)) {
+        (void)HAL_UART_Receive_DMA(handle, uart_rx_buffer, sizeof(uart_rx_buffer));
+    }
+}
+
+/* Inicializa todos los mÃ³dulos y muestra ayuda/estado en la consola serial. */
+void app_init(void)
+{
+    configure_uart();
+    mco_init();
+    i2c_bus_init();
+    joystick_adc_init();
+    configure_joystick_switch();
+    ws2812_init();
+    commands_init();
+
+    uart_send("Aplicacion integrada: MCO + RTC + joystick/OLED + WS2812B.\r\n");
+    if (rtc_sd3078_init()) uart_send("RTC SD3078 detectado en direccion I2C 0x32.\r\n");
+    else uart_send("RTC SD3078 no responde en 0x32; revisa chip, VCC y bus I2C.\r\n");
+    if (oled_ssd1306_init()) uart_send("OLED SSD1306 detectada en I2C (PB8/PB9).\r\n");
+    else uart_send("OLED no responde en 0x3C/0x3D; revisa VCC/GND/SCL/SDA.\r\n");
+
+    uint16_t x, y; //variables para almacenar las coordenadas del joystick
+    joystick_adc_read(&x, &y); //lee las coordenadas del joystick y las almacena en las variables x e y
+    commands_update_joystick(x, y); //actualiza la posiciÃ³n del joystick en la aplicaciÃ³n de comandos, para que la interfaz de usuario refleje la posiciÃ³n actual del joystick
+    commands_print_help(uart_send);
+    commands_print_status(uart_send);
+    commands_refresh_display(); //actualiza la pantalla OLED con la informaciÃ³n mÃ¡s reciente, como la posiciÃ³n del joystick y el estado de los LEDs WS2812B
+    uart_send("> ");
+}
+
+/* Atiende bytes recibidos, refresca el joystick y transmite el LED si cambiÃ³. */
+void app_loop(void)
+{
+    static uint32_t last_adc_update;
+    uint16_t write_index = (uint16_t)(UART_RX_QUEUE_SIZE -
+                           __HAL_DMA_GET_COUNTER(uart2.hdmarx));
+    write_index &= UART_RX_QUEUE_SIZE - 1U;
+    while (uart_rx_tail != write_index) { //mientras el Ã­ndice de lectura del buffer circular de recepciÃ³n de la consola serial (uart_rx_tail) sea diferente del Ã­ndice de escritura (write_index), significa que hay datos nuevos para procesar    
+        uint8_t value = uart_rx_buffer[uart_rx_tail]; //obtiene el byte de lectura actual
+        uart_rx_tail = (uint16_t)((uart_rx_tail + 1U) & (UART_RX_QUEUE_SIZE - 1U)); //avanza la posiciÃ³n de lectura
+        process_uart_byte(value); //entrega el byte recibido a la funciÃ³n que procesa los bytes recibidos por la consola serial, acumulando caracteres hasta recibir un CR o LF y ejecutando el comando correspondiente
+    }
+
+    if (joystick_adc_capture_service()) {
+        uart_send("Captura ADC completa: 512 muestras por canal; usa adc data.\r\n");
+    }
+    if (joystick_switch_was_pressed()) {
+        uart_send("Modo: ");
+        uart_send(commands_cycle_mode());
+        uart_send("\r\n");
+    }
+
+    if ((joystick_adc_capture_is_running() == 0U) &&
+        ((HAL_GetTick() - last_adc_update) >= ADC_UPDATE_PERIOD_MS)) {
+        uint16_t x, y;
+        last_adc_update = HAL_GetTick();
+        joystick_adc_read(&x, &y);
+        commands_update_joystick(x, y);
+    }
+    commands_periodic_update();
+    ws2812_update();
+}

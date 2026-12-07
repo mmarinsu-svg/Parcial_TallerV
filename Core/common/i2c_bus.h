@@ -1,1 +1,12 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜$É}	UM} (‘•™¥¹”$É}	UM} ((¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((¼¨%¹¥¥„$ÉÄ½µÁ…ÉÑ¥‘¼Á½ÈIQä=1„€ÄÀÀ­!è•¸Aà½Aä¸€¨¼)Ù½¥¤É}‰ÕÍ}¥¹¥Ğ¡Ù½¥¤ì((¼¨•ÙÕ•±Ù”•°µ¥Íµ¼¡…¹‘±”Á…É„ÅÕ”Ñ½‘½Ì±½Ì‘¥ÍÁ½Í¥Ñ¥Ù½Ì½µÁ…ÉÑ…¸$ÉÄ¸€¨¼)$É}!…¹‘±•QåÁ••˜€©¤É}‰ÕÍ}¡…¹‘±”¡Ù½¥¤ì((•¹‘¥˜
+#ifndef I2C_BUS_H
+#define I2C_BUS_H
+
+#include "stm32f4xx_hal.h"
+
+/* Inicia I2C1 compartido por RTC y OLED a 100 kHz en PB8/PB9. */
+void i2c_bus_init(void);
+
+/* Devuelve el mismo handle para que todos los dispositivos compartan I2C1. */
+I2C_HandleTypeDef *i2c_bus_handle(void);
+
+#endif

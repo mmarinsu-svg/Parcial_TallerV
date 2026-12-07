@@ -1,1 +1,34 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜IQ}MÌÀÜá} (‘•™¥¹”IQ}MÌÀÜá} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø()ÑåÁ•‘•˜ÍÑÉÕĞì(€€€Õ¥¹ĞÄÙ}Ğå•…Èì(€€€Õ¥¹Ğá}Ğµ½¹Ñ ì(€€€Õ¥¹Ğá}Ğ‘…äì(€€€Õ¥¹Ğá}Ğİ••­‘…äì€¼¨€Àõ‘½µ¥¹¼€¸¸¸€ØõÏ…‰…‘¼°½µ¼±¼‘•™¥¹”MÌÀÜà¸€¨¼(€€€Õ¥¹Ğá}Ğ¡½ÕÈì(€€€Õ¥¹Ğá}Ğµ¥¹ÕÑ”ì(€€€Õ¥¹Ğá}ĞÍ•½¹ì)ôÉÑ}‘…Ñ•Ñ¥µ•}Ğì()ÑåÁ•‘•˜ÍÑÉÕĞì(€€€Õ¥¹Ğá}Ğ½Í¥±±…Ñ½É}É•…‘äì€€€€€€¼¨=M}Idè•°½Í¥±…‘½È¥¹¥§Ìä•ÍÓ„±¥ÍÑ¼¸€¨¼(€€€Õ¥¹Ğá}Ğ½Í¥±±…Ñ½É}ÍÑ½Á}™±…œì€€¼¨=MèÍ”‘•Ñ•ÓÌÕ¹„‘•Ñ•¹§Í¸ÁÉ•Ù¥„¸€¨¼(€€€Õ¥¹Ğá}Ğ‰…ÑÑ•Éå}±½Üì€€€€€€€€€€€¼¨	1è‰…Ñ•Ëµ„‘”É•ÍÁ…±‘¼Á½È‘•‰…©¼‘•°Õµ‰É…°¸€¨¼(€€€Õ¥¹Ğá}ĞÁ½İ•É}½¹}É•Í•Ğì€€€€€€€€¼¨IQèÍ”Á•É‘¥•É½¸Ñ½‘…Ì±…Ì™Õ•¹Ñ•Ì‘”•¹•ÉŸµ„¸€¨¼)ôÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}Ğì((¼¨½µÁÉÕ•‰„Í¤Õ¸MÌÀÜàÉ•ÍÁ½¹‘”•¸±„‘¥É•§Í¸$É€ÁàÌÈ¸€¨¼)Õ¥¹Ğá}ĞÉÑ}ÍÌÀÜá}¥¹¥Ğ¡Ù½¥¤ì((¼¨1•”™•¡„½¡½É„ä±½Ì¥¹‘¥…‘½É•Ì‘”•ÍÑ…‘¼‘•°MÌÀÜà¸€¨¼)Õ¥¹Ğá}ĞÉÑ}ÍÌÀÜá}É•…¡ÉÑ}‘…Ñ•Ñ¥µ•}Ğ€©‘…Ñ•}Ñ¥µ”°ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}Ğ€©ÍÑ…ÑÕÌ¤ì)Õ¥¹Ğá}ĞÉÑ}ÍÌÀÜá}É•…‘}ÍÑ…ÑÕÌ¡ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}Ğ€©ÍÑ…ÑÕÌ¤ì((¼¨©ÕÍÑ„±„™•¡„½¡½É„½µÁ±•Ñ„ä…±Õ±„•°“µ„‘”±„Í•µ…¹„¸€¨¼)Õ¥¹Ğá}ĞÉÑ}ÍÌÀÜá}Í•Ğ¡½¹ÍĞÉÑ}‘…Ñ•Ñ¥µ•}Ğ€©‘…Ñ•}Ñ¥µ”¤ì)Õ¥¹Ğá}ĞÉÑ}ÍÌÀÜá}‘…Ñ•Ñ¥µ•}¥Í}Ù…±¥¡½¹ÍĞÉÑ}‘…Ñ•Ñ¥µ•}Ğ€©‘…Ñ•}Ñ¥µ”¤ì((•¹‘¥˜
+#ifndef RTC_SD3078_H
+#define RTC_SD3078_H
+
+#include <stdint.h>
+
+typedef struct {
+    uint16_t year;
+    uint8_t month;
+    uint8_t day;
+    uint8_t weekday; /* 0=domingo ... 6=sÃ¡bado, como lo define SD3078. */
+    uint8_t hour;
+    uint8_t minute;
+    uint8_t second;
+} rtc_datetime_t;
+
+typedef struct {
+    uint8_t oscillator_ready;      /* OSC_RDY: el oscilador iniciÃ³ y estÃ¡ listo. */
+    uint8_t oscillator_stop_flag;  /* OSF: se detectÃ³ una detenciÃ³n previa. */
+    uint8_t battery_low;           /* BLF: baterÃ­a de respaldo por debajo del umbral. */
+    uint8_t power_on_reset;        /* RTCF: se perdieron todas las fuentes de energÃ­a. */
+} rtc_sd3078_status_t;
+
+/* Comprueba si un SD3078 responde en la direcciÃ³n I2C 0x32. */
+uint8_t rtc_sd3078_init(void);
+
+/* Lee fecha/hora y los indicadores de estado del SD3078. */
+uint8_t rtc_sd3078_read(rtc_datetime_t *date_time, rtc_sd3078_status_t *status);
+uint8_t rtc_sd3078_read_status(rtc_sd3078_status_t *status);
+
+/* Ajusta la fecha/hora completa y calcula el dÃ­a de la semana. */
+uint8_t rtc_sd3078_set(const rtc_datetime_t *date_time);
+uint8_t rtc_sd3078_datetime_is_valid(const rtc_datetime_t *date_time);
+
+#endif

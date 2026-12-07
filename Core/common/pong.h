@@ -1,1 +1,10 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜A=9} (‘•™¥¹”A=9} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø()Ù½¥Á½¹}ÍÑ…ÉĞ¡Ù½¥¤ì)Ù½¥Á½¹}Í•Ñ}Á…‘‘±•}™É½µ}…‘Œ¡Õ¥¹ĞÄÙ}ĞÙ•ÉÑ¥…±}…á¥Ì¤ì)Ù½¥Á½¹}ÕÁ‘…Ñ”¡Ù½¥¤ì((•¹‘¥˜
+#ifndef PONG_H
+#define PONG_H
+
+#include <stdint.h>
+
+void pong_start(void);
+void pong_set_paddle_from_adc(uint16_t vertical_axis);
+void pong_update(void);
+
+#endif

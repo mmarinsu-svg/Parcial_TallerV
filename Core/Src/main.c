@@ -1,1 +1,21 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥¹±Õ‘”€‰…ÁÀ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰¡•…ÉÑ‰•…Ğ¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ()¥¹Ğµ…¥¸¡Ù½¥¤)ì(€€€€¼¼!0ÁÉ•Á…É„¥¹Ñ•ÉÉÕÁ¥½¹•Ìä±„‰…Í”‘”Ñ¥•µÁ¼¥¹¥¥…°‘•°µ¥É½½¹ÑÉ½±…‘½È¸(€€€!1}%¹¥Ğ ¤ì(€€€€¼¼Q½‘…Ì±…Ì…ÁÁÌÁ…ÉÑ•¸‘•°µ¥Íµ¼MeM1,‘”€ÄÀÀ5!èä½¸!M$½1M½A10…Ñ¥Ù½Ì¸(€€€MåÍÑ•µ±½­}½¹™¥œ ¤ì(€€€€¼¼°¡•…ÉÑ‰•…Ğ½·é¸…ÉÉ…¹„…¹Ñ•Ì‘”±„…ÁÀä½¹µÕÑ„•°1‘•Í‘”Q%4ÄÄ¸(€€€¡•…ÉÑ‰•…Ñ}¥¹¥Ğ ÈÔÁT¤ì(€€€€¼¼°Í•±•Ñ½È‘”5…­”‘•Ñ•Éµ¥¹„×…°…Á±¥…§Í¸•ÍÁ•µ™¥„Í”¥¹¥¥„¸(€€€…ÁÁ}¥¹¥Ğ ¤ì((€€€İ¡¥±”€ Ä¤ì(€€€€€€€€¼¼1„…Á±¥…§Í¸Í•±•¥½¹…‘„…Ñ¥•¹‘”ÍÕÌÑ…É•…Ì•¸•°‰Õ±”ÁÉ¥¹¥Á…°¸(€€€€€€€…ÁÁ}±½½À ¤ì(€€€ô)ô(
+#include "app.h"
+#include "stm32f4xx_hal.h"
+#include "heartbeat.h"
+#include "system.h"
+
+int main(void)
+{
+    // HAL prepara interrupciones y la base de tiempo inicial del microcontrolador.
+    HAL_Init();
+    // Todas las apps parten del mismo SYSCLK de 100 MHz y con HSI/LSE/PLL activos.
+    SystemClock_Config();
+    // El heartbeat comÃºn arranca antes de la app y conmuta el LED desde TIM11.
+    heartbeat_init(250U);
+    // El selector de CMake determina cuÃ¡l aplicaciÃ³n especÃ­fica se inicia.
+    app_init();
+
+    while (1) {
+        // La aplicaciÃ³n seleccionada atiende sus tareas en el bucle principal.
+        app_loop();
+    }
+}

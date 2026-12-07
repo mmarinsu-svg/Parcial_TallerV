@@ -1,1 +1,118 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¥¹±Õ‘”€‰ÝÌÈàÄÈ¹ ˆ((¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((‘•™¥¹”]LÈàÄÉ}1}=U9P€€ÑT(‘•™¥¹”]LÈàÄÉ}Q}A%8€€A%=}A%9|ÄÈ(‘•™¥¹”]LÈàÄÉ}PÁ!}e1L€ÌÕT(‘•™¥¹”]LÈàÄÉ}PÅ!}e1L€ÜÁT(‘•™¥¹”]LÈàÄÉ}	%Q}e1L€ÄÌÁT()ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÕÉÉ•¹Ñ}É•ì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÕÉÉ•¹Ñ}É••¸ì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÕÉÉ•¹Ñ}‰±Õ”ì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌ€ô€ÌÉTì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}Ð™É…µ•}Á•¹‘¥¹œ€ô€ÅTì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÍ½É•}Á¥á•±Ìì((¼¨ÍÁ•É„•°¥±¼]P¥¹‘¥…‘¼Á…É„•¹•É…ÈÁÕ±Í½Ì‘•°…¹¡¼É•ÅÕ•É¥‘¼¸€¨¼)ÍÑ…Ñ¥Œ¥¹±¥¹”}}…ÑÑÉ¥‰ÕÑ•}| ¡…±Ý…åÍ}¥¹±¥¹”°½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤)Ù½¥Ý…¥Ñ}Õ¹Ñ¥±}å±”¡Õ¥¹ÐÌÉ}Ð‘•…‘±¥¹”¤)ì(€€€Ý¡¥±”€ ¡¥¹ÐÌÉ}Ð¤¡]P´ùe9P€´‘•…‘±¥¹”¤€ð€À¤ìô)ô((¼¨U¸‰¥Ð]LÈàÄÈ•µÁ¥•é„…±Ñ¼ìÍÔ…¹¡¼‘•Ñ•Éµ¥¹„Í¤É•ÁÉ•Í•¹Ñ„€À¼€Ä¸€¨¼)ÍÑ…Ñ¥Œ¥¹±¥¹”}}…ÑÑÉ¥‰ÕÑ•}| ¡…±Ý…åÍ}¥¹±¥¹”°½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤)Ù½¥Í•¹‘}‰¥Ð¡Õ¥¹Ðá}Ð½¹”¤)ì(€€€A%=´ù	MIH€ô]LÈàÄÉ}Q}A%8ì(€€€Õ¥¹ÐÌÉ}ÐÍÑ…ÉÐ€ô]P´ùe9Pì(€€€Ý…¥Ñ}Õ¹Ñ¥±}å±”¡ÍÑ…ÉÐ€¬€¡½¹”€ü]LÈàÄÉ}PÅ!}e1L€è]LÈàÄÉ}PÁ!}e1L¤¤ì(€€€A%=´ù	MIH€ô€¡Õ¥¹ÐÌÉ}Ð¥]LÈàÄÉ}Q}A%8€ðð€ÄÙTì(€€€Ý…¥Ñ}Õ¹Ñ¥±}å±”¡ÍÑ…ÉÐ€¬]LÈàÄÉ}	%Q}e1L¤ì)ô((¼¨°ÁÉ½Ñ½½±¼•¹Ûµ„…‘„‰åÑ”‘”µ…å½È„µ•¹½È‰¥Ð¸€¨¼)ÍÑ…Ñ¥Œ}}…ÑÑÉ¥‰ÕÑ•}| ¡½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤Ù½¥Í•¹‘}‰åÑ”¡Õ¥¹Ðá}ÐÙ…±Õ”¤)ì(€€€™½È€¡¥¹Ðá}Ð‰¥Ð€ô€Üì‰¥Ð€øô€Àì€´µ‰¥Ð¤ì(€€€€€€€Í•¹‘}‰¥Ð ¡Õ¥¹Ðá}Ð¤ ¡Ù…±Õ”€øø‰¥Ð¤€˜€ÅT¤¤ì(€€€ô)ô()Ù½¥ÝÌÈàÄÉ}¥¹¥Ð¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=	}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ô]LÈàÄÉ}Q}A%8ì(€€€Á¥¼¹5½‘”€ôA%=}5=}=UQAUQ}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}9=AU10ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€!1}A%=}%¹¥Ð¡A%=°€™Á¥¼¤ì(€€€!1}A%=}]É¥Ñ•A¥¸¡A%=°]LÈàÄÉ}Q}A%8°A%=}A%9}IMP¤ì((€€€½É••‰Õœ´ù5Hðô½É••‰Õ}5I}QI9}5Í¬ì(€€€]P´ùe9P€ô€ÁTì(€€€]P´ùQI0ðô]Q}QI1}e9Q9}5Í¬ì)ô()Ù½¥ÝÌÈàÄÉ}Í•Ñ}Éˆ¡Õ¥¹Ðá}ÐÉ•°Õ¥¹Ðá}ÐÉ••¸°Õ¥¹Ðá}Ð‰±Õ”¤)ì(€€€ÕÉÉ•¹Ñ}É•€ôÉ•ì(€€€ÕÉÉ•¹Ñ}É••¸€ôÉ••¸ì(€€€ÕÉÉ•¹Ñ}‰±Õ”€ô‰±Õ”ì(€€€Í½É•}Á¥á•±Ì€ô€ÁTì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÅTì)ô()Ù½¥ÝÌÈàÄÉ}Í•Ñ}‰É¥¡Ñ¹•ÍÌ¡Õ¥¹Ðá}Ð‰É¥¡Ñ¹•ÍÌ¤)ì(€€€ÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌ€ô‰É¥¡Ñ¹•ÍÌì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÅTì)ô()Ù½¥ÝÌÈàÄÉ}ÑÕÉ¹}½™˜¡Ù½¥¤)ì(€€€ÝÌÈàÄÉ}Í•Ñ}Éˆ ÁT°€ÁT°€ÁT¤ì)ô()Ù½¥ÝÌÈàÄÉ}Í•Ñ}Í½É”¡Õ¥¹Ðá}ÐÍ½É”¤)ì(€€€Í½É•}Á¥á•±Ì€ô€¡Í½É”€ø]LÈàÄÉ}1}=U9P¤€ü]LÈàÄÉ}1}=U9P€èÍ½É”ì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÅTì)ô()Ù½¥ÝÌÈàÄÉ}ÕÁ‘…Ñ”¡Ù½¥¤)ì(€€€¥˜€¡™É…µ•}Á•¹‘¥¹œ€ôô€ÁT¤É•ÑÕÉ¸ì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÁTì((€€€€¼¨1½ÌÁÕ±Í½Ì‘ÕÉ…¸Õ¹½Ì€ÄÈÔÕÌìÍ”¥µÁ¥‘”ÅÕ”Õ¹„%MH…±Ñ•É”ÍÕÌÑ¥•µÁ½Ì¸€¨¼(€€€}}‘¥Í…‰±•}¥ÉÄ ¤ì(€€€™½È€¡Õ¥¹Ðá}ÐÁ¥á•°€ô€ÁTìÁ¥á•°€ð]LÈàÄÉ}1}=U9Pì€¬­Á¥á•°¤ì(€€€€€€€Õ¥¹Ðá}ÐÉ•€ôÕÉÉ•¹Ñ}É•ì(€€€€€€€Õ¥¹Ðá}ÐÉ••¸€ôÕÉÉ•¹Ñ}É••¸ì(€€€€€€€Õ¥¹Ðá}Ð‰±Õ”€ôÕÉÉ•¹Ñ}‰±Õ”ì(€€€€€€€¥˜€¡Í½É•}Á¥á•±Ì€„ô€ÁT¤ì(€€€€€€€€€€€É•€ô€ÁTì(€€€€€€€€€€€É••¸€ô€¡Á¥á•°€ðÍ½É•}Á¥á•±Ì¤€ü€ÈÔÕT€è€ÁTì(€€€€€€€€€€€‰±Õ”€ô€ÁTì(€€€€€€€ô(€€€€€€€€¼¨°‰É¥±±¼•Í…±„…‘„…¹…°…¹Ñ•Ì‘”™½Éµ…È±½Ì‰åÑ•ÌÑÉ…¹Íµ¥Ñ¥‘½Ì¸€¨¼(€€€€€€€É•€ô€¡Õ¥¹Ðá}Ð¤  ¡Õ¥¹ÐÄÙ}Ð¥É•€¨ÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì(€€€€€€€É••¸€ô€¡Õ¥¹Ðá}Ð¤  ¡Õ¥¹ÐÄÙ}Ð¥É••¸€¨ÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì(€€€€€€€‰±Õ”€ô€¡Õ¥¹Ðá}Ð¤  ¡Õ¥¹ÐÄÙ}Ð¥‰±Õ”€¨ÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì(€€€€€€€Í•¹‘}‰åÑ”¡É••¸¤ì€¼¨]LÈàÄÈÉ•¥‰”±½Ì…¹…±•Ì•¸½É‘•¸I¸€¨¼(€€€€€€€Í•¹‘}‰åÑ”¡É•¤ì(€€€€€€€Í•¹‘}‰åÑ”¡‰±Õ”¤ì(€€€ô(€€€A%=´ù	MIH€ô€¡Õ¥¹ÐÌÉ}Ð¥]LÈàÄÉ}Q}A%8€ðð€ÄÙTì(€€€}}•¹…‰±•}¥ÉÄ ¤ì(€€€!1}•±…ä ÅT¤ì€¼¨Q‰…©¼·…Ì‘”€ÈàÀÕÌÁ…É„•¹±…Ù…È±½ÌÕ…ÑÉ¼Ãµá•±•Ì¸€¨¼)ô()Õ¥¹Ðá}ÐÝÌÈàÄÉ}É•¡Ù½¥¤ìÉ•ÑÕÉ¸ÕÉÉ•¹Ñ}É•ìô)Õ¥¹Ðá}ÐÝÌÈàÄÉ}É••¸¡Ù½¥¤ìÉ•ÑÕÉ¸ÕÉÉ•¹Ñ}É••¸ìô)Õ¥¹Ðá}ÐÝÌÈàÄÉ}‰±Õ”¡Ù½¥¤ìÉ•ÑÕÉ¸ÕÉÉ•¹Ñ}‰±Õ”ìô)Õ¥¹Ðá}ÐÝÌÈàÄÉ}‰É¥¡Ñ¹•ÍÌ¡Ù½¥¤ìÉ•ÑÕÉ¸ÕÉÉ•¹Ñ}‰É¥¡Ñ¹•ÍÌìô(
+#include "ws2812.h"
+
+#include "stm32f4xx_hal.h"
+
+#define WS2812_LED_COUNT  4U
+#define WS2812_DATA_PIN   GPIO_PIN_12
+#define WS2812_T0H_CYCLES 35U
+#define WS2812_T1H_CYCLES 70U
+#define WS2812_BIT_CYCLES 130U
+
+static uint8_t current_red;
+static uint8_t current_green;
+static uint8_t current_blue;
+static uint8_t current_brightness = 32U;
+static uint8_t frame_pending = 1U;
+static uint8_t score_pixels;
+
+/* Espera el ciclo DWT indicado para generar pulsos del ancho requerido. */
+static inline __attribute__((always_inline, optimize("O2")))
+void wait_until_cycle(uint32_t deadline)
+{
+    while ((int32_t)(DWT->CYCCNT - deadline) < 0) { }
+}
+
+/* Un bit WS2812 empieza alto; su ancho determina si representa 0 o 1. */
+static inline __attribute__((always_inline, optimize("O2")))
+void send_bit(uint8_t one)
+{
+    GPIOB->BSRR = WS2812_DATA_PIN;
+    uint32_t start = DWT->CYCCNT;
+    wait_until_cycle(start + (one ? WS2812_T1H_CYCLES : WS2812_T0H_CYCLES));
+    GPIOB->BSRR = (uint32_t)WS2812_DATA_PIN << 16U;
+    wait_until_cycle(start + WS2812_BIT_CYCLES);
+}
+
+/* El protocolo envÃ­a cada byte de mayor a menor bit. */
+static __attribute__((optimize("O2"))) void send_byte(uint8_t value)
+{
+    for (int8_t bit = 7; bit >= 0; --bit) {
+        send_bit((uint8_t)((value >> bit) & 1U));
+    }
+}
+
+void ws2812_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    gpio.Pin = WS2812_DATA_PIN;
+    gpio.Mode = GPIO_MODE_OUTPUT_PP;
+    gpio.Pull = GPIO_NOPULL;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    HAL_GPIO_Init(GPIOB, &gpio);
+    HAL_GPIO_WritePin(GPIOB, WS2812_DATA_PIN, GPIO_PIN_RESET);
+
+    CoreDebug->DEMCR |= CoreDebug_DEMCR_TRCENA_Msk;
+    DWT->CYCCNT = 0U;
+    DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;
+}
+
+void ws2812_set_rgb(uint8_t red, uint8_t green, uint8_t blue)
+{
+    current_red = red;
+    current_green = green;
+    current_blue = blue;
+    score_pixels = 0U;
+    frame_pending = 1U;
+}
+
+void ws2812_set_brightness(uint8_t brightness)
+{
+    current_brightness = brightness;
+    frame_pending = 1U;
+}
+
+void ws2812_turn_off(void)
+{
+    ws2812_set_rgb(0U, 0U, 0U);
+}
+
+void ws2812_set_score(uint8_t score)
+{
+    score_pixels = (score > WS2812_LED_COUNT) ? WS2812_LED_COUNT : score;
+    frame_pending = 1U;
+}
+
+void ws2812_update(void)
+{
+    if (frame_pending == 0U) return;
+    frame_pending = 0U;
+
+    /* Los pulsos duran unos 125 us; se impide que una ISR altere sus tiempos. */
+    __disable_irq();
+    for (uint8_t pixel = 0U; pixel < WS2812_LED_COUNT; ++pixel) {
+        uint8_t red = current_red;
+        uint8_t green = current_green;
+        uint8_t blue = current_blue;
+        if (score_pixels != 0U) {
+            red = 0U;
+            green = (pixel < score_pixels) ? 255U : 0U;
+            blue = 0U;
+        }
+        /* El brillo escala cada canal antes de formar los bytes transmitidos. */
+        red = (uint8_t)(((uint16_t)red * current_brightness) / 255U);
+        green = (uint8_t)(((uint16_t)green * current_brightness) / 255U);
+        blue = (uint8_t)(((uint16_t)blue * current_brightness) / 255U);
+        send_byte(green); /* WS2812 recibe los canales en orden GRB. */
+        send_byte(red);
+        send_byte(blue);
+    }
+    GPIOB->BSRR = (uint32_t)WS2812_DATA_PIN << 16U;
+    __enable_irq();
+    HAL_Delay(1U); /* DATA bajo mÃ¡s de 280 us para enclavar los cuatro pÃ­xeles. */
+}
+
+uint8_t ws2812_red(void) { return current_red; }
+uint8_t ws2812_green(void) { return current_green; }
+uint8_t ws2812_blue(void) { return current_blue; }
+uint8_t ws2812_brightness(void) { return current_brightness; }

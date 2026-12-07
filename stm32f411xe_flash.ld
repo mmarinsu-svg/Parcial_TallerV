@@ -1,1 +1,220 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¼¨4(¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨4(¨¨4(¨¨‰É¥•˜€€€€€€€è1¥¹­•ÈÍÉ¥ÁÐ™½ÈMQ4ÌÉÐÄÅá‘•Ù¥•Ì™É½´MQ4ÌÉÐÍ•É¥•Ì4(¨¨€€€€€€€€€€€€€€€€€€€€€€ÔÄÉ-	åÑ•Ì1M 4(¨¨€€€€€€€€€€€€€€€€€€€€€€ÄÈá-	åÑ•ÌI44(¨¨4(¨¨€€€€€€€€€€€€€€€M•Ð¡•…ÀÍ¥é”°ÍÑ…¬Í¥é”…¹ÍÑ…¬±½…Ñ¥½¸…½É‘¥¹œ4(¨¨€€€€€€€€€€€€€€€Ñ¼…ÁÁ±¥…Ñ¥½¸É•ÅÕ¥É•µ•¹ÑÌ¸4(¨¨4(¨¨€€€€€€€€€€€€€€€M•Ðµ•µ½Éä‰…¹¬…É•„…¹Í¥é”¥˜•áÑ•É¹…°µ•µ½Éä¥ÌÕÍ•4(¨¨4(¨¨€Q…É•Ð€€€€€€èMQ5¥É½•±•ÑÉ½¹¥ÌMQ4ÌÈ4(¨¨4(¨¨€¥ÍÑÉ¥‰ÕÑ¥½¸èQ¡”™¥±”¥Ì‘¥ÍÑÉ¥‰ÕÑ•…Ì¥Ì°Ý¥Ñ¡½ÕÐ…¹äÝ…ÉÉ…¹Ñä4(¨¨€€€€€€€€€€€€€€€½˜…¹ä­¥¹¸4(¨¨4(¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨4(¨¨…ÑÑ•¹Ñ¥½¸4(¨¨4(¨¨½ÁåÉ¥¡Ð€¡Œ¤€ÈÀÈØMQ5¥É½•±•ÑÉ½¹¥Ì¸4(¨¨±°É¥¡ÑÌÉ•Í•ÉÙ•¸4(¨¨4(¨¨Q¡¥ÌÍ½™ÑÝ…É”¥Ì±¥•¹Í•Õ¹‘•ÈÑ•ÉµÌÑ¡…Ð…¸‰”™½Õ¹¥¸Ñ¡”1%9M™¥±”4(¨¨¥¸Ñ¡”É½½Ð‘¥É•Ñ½Éä½˜Ñ¡¥ÌÍ½™ÑÝ…É”½µÁ½¹•¹Ð¸4(¨¨%˜¹¼1%9M™¥±”½µ•ÌÝ¥Ñ Ñ¡¥ÌÍ½™ÑÝ…É”°¥Ð¥ÌÁÉ½Ù¥‘•Lµ%L¸4(¨¨4(¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨4(¨¼4(4(¼¨5•µ½É¥•Ì‘•™¥¹¥Ñ¥½¸€¨¼4)55=Id4)ì4(€I4€€€€¡áÉÜ¤€€€€è=I%%8€ô€ÁàÈÀÀÀÀÀÀÀ°€€19Q €ô€ÄÈá,4(€1M €€€€¡Éà¤€€€€è=I%%8€ô€ÁààÀÀÀÀÀÀ°€€19Q €ô€ÔÄÉ,4)ô4(4(¼¨¹ÑÉäA½¥¹Ð€¨¼4)9QId¡I•Í•Ñ}!…¹‘±•È¤4(4(¼¨!¥¡•ÍÐ…‘‘É•ÍÌ½˜Ñ¡”ÕÍ•Èµ½‘”ÍÑ…¬€¨¼4)}•ÍÑ…¬€ô=I%%8¡I4¤€¬19Q ¡I4¤ì€¼¨•¹½˜€‰I4ˆI…´ÑåÁ”µ•µ½Éä€¨¼4(4)}5¥¹}!•…Á}M¥é”€ô€ÁàÈÀÀì€¼¨É•ÅÕ¥É•…µ½Õ¹Ð½˜¡•…À€¨¼4)}5¥¹}MÑ…­}M¥é”€ô€ÁàÐÀÀì€¼¨É•ÅÕ¥É•…µ½Õ¹Ð½˜ÍÑ…¬€¨¼4(4(¼¨M•Ñ¥½¹Ì€¨¼4)MQ%=9L4)ì4(4(€€¼¨Q¡”ÍÑ…ÉÑÕÀ½‘”¥¹Ñ¼€‰1M ˆI½´ÑåÁ”µ•µ½Éä€¨¼4(€€¹¥ÍÉ}Ù•Ñ½È€è4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€-@ ¨ ¹¥ÍÉ}Ù•Ñ½È¤¤€¼¨MÑ…ÉÑÕÀ½‘”€¨¼4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¼¨Q¡”ÁÉ½É…´½‘”…¹½Ñ¡•È‘…Ñ„¥¹Ñ¼€‰1M ˆI½´ÑåÁ”µ•µ½Éä€¨¼4(€€¹Ñ•áÐ€è4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€€¨ ¹Ñ•áÐ¤€€€€€€€€€€€¼¨€¹Ñ•áÐÍ•Ñ¥½¹Ì€¡½‘”¤€¨¼4(€€€€¨ ¹Ñ•áÐ¨¤€€€€€€€€€€¼¨€¹Ñ•áÐ¨Í•Ñ¥½¹Ì€¡½‘”¤€¨¼4(€€€€¨ ¹±Õ•|Ü¤€€€€€€€€€¼¨±Õ”…É´Ñ¼Ñ¡Õµˆ½‘”€¨¼4(€€€€¨ ¹±Õ•|ÝÐ¤€€€€€€€€¼¨±Õ”Ñ¡ÕµˆÑ¼…É´½‘”€¨¼4(€€€€¨ ¹•¡}™É…µ”¤4(€€€-@€ ¨ ¹¥¹¥Ð¤¤4(€€€-@€ ¨ ¹™¥¹¤¤¤4(€€€€¸€ô1%8 Ð¤ì4(€€€}•Ñ•áÐ€ô€¸ì€€€€€€€€¼¨‘•™¥¹”„±½‰…°Íåµ‰½±Ì…Ð•¹½˜½‘”€¨¼4(€ô€ù1M 4(4(€€¼¨½¹ÍÑ…¹Ð‘…Ñ„¥¹Ñ¼€‰1M ˆI½´ÑåÁ”µ•µ½Éä€¨¼4(€€¹É½‘…Ñ„€è4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€€¨ ¹É½‘…Ñ„¤€€€€€€€€€¼¨€¹É½‘…Ñ„Í•Ñ¥½¹Ì€¡½¹ÍÑ…¹ÑÌ°ÍÑÉ¥¹Ì°•ÑŒ¸¤€¨¼4(€€€€¨ ¹É½‘…Ñ„¨¤€€€€€€€€¼¨€¹É½‘…Ñ„¨Í•Ñ¥½¹Ì€¡½¹ÍÑ…¹ÑÌ°ÍÑÉ¥¹Ì°•ÑŒ¸¤€¨¼4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¹I4¹•áÑ…ˆ€¡I=91d¤€è€¼¨Q¡”€‰I=91dˆ­•åÝ½É¥Ì½¹±äÍÕÁÁ½ÉÑ•¥¸ÄÄ…¹±…Ñ•È°É•µ½Ù”¥Ð¥˜ÕÍ¥¹œÄÀ½È•…É±¥•È¸€¨¼4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€€¨ ¹I4¹•áÑ…ˆ¨€¹¹Ô¹±¥¹­½¹”¹…Éµ•áÑ…ˆ¸¨¤4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¹I4€¡I=91d¤€è€¼¨Q¡”€‰I=91dˆ­•åÝ½É¥Ì½¹±äÍÕÁÁ½ÉÑ•¥¸ÄÄ…¹±…Ñ•È°É•µ½Ù”¥Ð¥˜ÕÍ¥¹œÄÀ½È•…É±¥•È¸€¨¼4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€}}•á¥‘á}ÍÑ…ÉÐ€ô€¸ì4(€€€€¨ ¹I4¹•á¥‘à¨¤4(€€€}}•á¥‘á}•¹€ô€¸ì4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¹ÁÉ•¥¹¥Ñ}…ÉÉ…ä€¡I=91d¤€è€¼¨Q¡”€‰I=91dˆ­•åÝ½É¥Ì½¹±äÍÕÁÁ½ÉÑ•¥¸ÄÄ…¹±…Ñ•È°É•µ½Ù”¥Ð¥˜ÕÍ¥¹œÄÀ½È•…É±¥•È¸€¨¼4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€AI=Y%}!%8€¡}}ÁÉ•¥¹¥Ñ}…ÉÉ…å}ÍÑ…ÉÐ€ô€¸¤ì4(€€€-@€ ¨ ¹ÁÉ•¥¹¥Ñ}…ÉÉ…ä¨¤¤4(€€€AI=Y%}!%8€¡}}ÁÉ•¥¹¥Ñ}…ÉÉ…å}•¹€ô€¸¤ì4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¹¥¹¥Ñ}…ÉÉ…ä€¡I=91d¤€è€¼¨Q¡”€‰I=91dˆ­•åÝ½É¥Ì½¹±äÍÕÁÁ½ÉÑ•¥¸ÄÄ…¹±…Ñ•È°É•µ½Ù”¥Ð¥˜ÕÍ¥¹œÄÀ½È•…É±¥•È¸€¨¼4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€AI=Y%}!%8€¡}}¥¹¥Ñ}…ÉÉ…å}ÍÑ…ÉÐ€ô€¸¤ì4(€€€-@€ ¨¡M=IP ¹¥¹¥Ñ}…ÉÉ…ä¸¨¤¤¤4(€€€-@€ ¨ ¹¥¹¥Ñ}…ÉÉ…ä¨¤¤4(€€€AI=Y%}!%8€¡}}¥¹¥Ñ}…ÉÉ…å}•¹€ô€¸¤ì4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¹™¥¹¥}…ÉÉ…ä€¡I=91d¤€è€¼¨Q¡”€‰I=91dˆ­•åÝ½É¥Ì½¹±äÍÕÁÁ½ÉÑ•¥¸ÄÄ…¹±…Ñ•È°É•µ½Ù”¥Ð¥˜ÕÍ¥¹œÄÀ½È•…É±¥•È¸€¨¼4(€ì4(€€€€¸€ô1%8 Ð¤ì4(€€€AI=Y%}!%8€¡}}™¥¹¥}…ÉÉ…å}ÍÑ…ÉÐ€ô€¸¤ì4(€€€-@€ ¨¡M=IP ¹™¥¹¥}…ÉÉ…ä¸¨¤¤¤4(€€€-@€ ¨ ¹™¥¹¥}…ÉÉ…ä¨¤¤4(€€€AI=Y%}!%8€¡}}™¥¹¥}…ÉÉ…å}•¹€ô€¸¤ì4(€€€€¸€ô1%8 Ð¤ì4(€ô€ù1M 4(4(€€¼¨UÍ•‰äÑ¡”ÍÑ…ÉÑÕÀÑ¼¥¹¥Ñ¥…±¥é”‘…Ñ„€¨¼4(€}Í¥‘…Ñ„€ô1=H ¹‘…Ñ„¤ì4(4(€€¼¨%¹¥Ñ¥…±¥é•‘…Ñ„Í•Ñ¥½¸€¨¼4(€€¹‘…Ñ„€è1%8 Ð¤4(€ì4(€€€}Í‘…Ñ„€ô€¸ì€€€€€€€€¼¨É•…Ñ”„±½‰…°Íåµ‰½°…Ð‘…Ñ„ÍÑ…ÉÐ€¨¼4(€€€€¨ ¹‘…Ñ„¤€€€€€€€€€€€¼¨€¹‘…Ñ„Í•Ñ¥½¹Ì€¨¼4(€€€€¨ ¹‘…Ñ„¨¤€€€€€€€€€€¼¨€¹‘…Ñ„¨Í•Ñ¥½¹Ì€¨¼4(€€€€¨ ¹I…µÕ¹Œ¤€€€€€€€€¼¨€¹I…µÕ¹ŒÍ•Ñ¥½¹Ì€¨¼4(€€€€¨ ¹I…µÕ¹Œ¨¤€€€€€€€¼¨€¹I…µÕ¹Œ¨Í•Ñ¥½¹Ì€¨¼4(€€€€¸€ô1%8 Ð¤ì4(€ô€ùI4Pø1M 4(4(€€¹Ñ‘…Ñ„€è1%8 Ð¤4(€ì4(€€€€¨ ¹Ñ‘…Ñ„€¹Ñ‘…Ñ„¸¨€¹¹Ô¹±¥¹­½¹”¹Ñ¸¨¤4(€€€€¸€ô1%8 Ð¤ì4(€€€}•‘…Ñ„€ô€¸ì€€€€€€€€¼¨‘•™¥¹”„±½‰…°Íåµ‰½°…Ð‘…Ñ„•¹€¨¼4(€€€AI=Y%¡}}‘…Ñ…}•¹€ô€¸¤ì4(€€€AI=Y%¡}}Ñ‘…Ñ…}•¹€ô€¸¤ì4(€ô€ùI4Pø1M 4(€AI=Y% }}Ñ‘…Ñ…}ÍÑ…ÉÐ€ôH ¹Ñ‘…Ñ„¤€¤ì4(€AI=Y% }}Ñ‘…Ñ…}Í¥é”€ô}}Ñ‘…Ñ…}•¹€´}}Ñ‘…Ñ…}ÍÑ…ÉÐ€¤ì4(4(€AI=Y% }}‘…Ñ…}ÍÑ…ÉÐ€ôH ¹‘…Ñ„¤€¤ì4(€AI=Y% }}‘…Ñ…}Í¥é”€ô}}‘…Ñ…}•¹€´}}‘…Ñ…}ÍÑ…ÉÐ€¤ì4(4(€AI=Y% }}Ñ‘…Ñ…}Í½ÕÉ”€ô1=H ¹Ñ‘…Ñ„¤€¤ì4(€AI=Y% }}Ñ‘…Ñ…}Í½ÕÉ•}•¹€ô1=H ¹Ñ‘…Ñ„¤€¬M%i= ¹Ñ‘…Ñ„¤€¤ì4(€AI=Y% }}Ñ‘…Ñ…}Í½ÕÉ•}Í¥é”€ô}}Ñ‘…Ñ…}Í½ÕÉ•}•¹€´}}Ñ‘…Ñ…}Í½ÕÉ”€¤ì4(4(€AI=Y% }}‘…Ñ…}Í½ÕÉ”€ô1=H ¹‘…Ñ„¤€¤ì4(€AI=Y% }}‘…Ñ…}Í½ÕÉ•}•¹€ô}}Ñ‘…Ñ…}Í½ÕÉ•}•¹€¤ì4(€AI=Y% }}‘…Ñ…}Í½ÕÉ•}Í¥é”€ô}}‘…Ñ…}Í½ÕÉ•}•¹€´}}‘…Ñ…}Í½ÕÉ”€¤ì4(4(€€¼¨U¹¥¹¥Ñ¥…±¥é•‘…Ñ„Í•Ñ¥½¸€¨¼4(€€¹Ñ‰ÍÌ€¡9=1=¤€è1%8 Ð¤4(€ì4(€€€€¼¨Q¡¥Ì¥ÌÕÍ•‰äÑ¡”ÍÑ…ÉÑÕÀ¥¸½É‘•ÈÑ¼¥¹¥Ñ¥…±¥é”Ñ¡”€¹‰ÍÌ…¹€¹Ñ‰ÍÌÍ•Ñ¥½¹Ì€¨¼4(€€€}Í‰ÍÌ€ô€¸ì€€€€€€€€€¼¨‘•™¥¹”„±½‰…°Íåµ‰½°…Ð‰ÍÌÍÑ…ÉÐ€¨¼4(€€€}}‰ÍÍ}ÍÑ…ÉÑ}|€ô}Í‰ÍÌì4(€€€AI=Y% }}‰ÍÍ}ÍÑ…ÉÐ€ô€¸€¤ì4(€€€€¨ ¹Ñ‰ÍÌ€¹Ñ‰ÍÌ¸¨¤4(€€€€¸€ô1%8 Ð¤ì4(€€€AI=Y% }}Ñ‰ÍÍ}•¹€ô€¸€¤ì4(€ô€ùI44(€AI=Y% }}Ñ‰ÍÍ}ÍÑ…ÉÐ€ôH ¹Ñ‰ÍÌ¤€¤ì4(€AI=Y% }}Ñ‰ÍÍ}Í¥é”€ô}}Ñ‰ÍÍ}•¹€´}}Ñ‰ÍÍ}ÍÑ…ÉÐ€¤ì4(€AI=Y% }}Ñ‰ÍÍ}½™™Í•Ð€ôH ¹Ñ‰ÍÌ¤€´H ¹Ñ‘…Ñ„¤€¤ì4(4(€AI=Y% }}Ñ±Í}‰…Í”€ô}}Ñ‘…Ñ…}ÍÑ…ÉÐ€¤ì4(€AI=Y% }}Ñ±Í}•¹€ô}}Ñ‰ÍÍ}•¹€¤ì4(€AI=Y% }}Ñ±Í}Í¥é”€ô}}Ñ±Í}•¹€´}}Ñ±Í}‰…Í”€¤ì4(€AI=Y% }}Ñ±Í}…±¥¸€ô5`¡1%9= ¹Ñ‘…Ñ„¤°1%9= ¹Ñ‰ÍÌ¤¤€¤ì4(€AI=Y% }}Ñ±Í}Í¥é•}…±¥¸€ô€¡}}Ñ±Í}Í¥é”€¬}}Ñ±Í}…±¥¸€´€Ä¤€˜ø¡}}Ñ±Í}…±¥¸€´€Ä¤€¤ì4(€AI=Y% }}…É´ÌÉ}Ñ±Í}Ñ‰}½™™Í•Ð€ô5` à°}}Ñ±Í}…±¥¸¤€¤ì4(€AI=Y% }}…É´ØÑ}Ñ±Í}Ñ‰}½™™Í•Ð€ô5` ÄØ°}}Ñ±Í}…±¥¸¤€¤ì4(4(€€¹‰ÍÌ€¡9=1=¤€è1%8 Ð¤4(€ì4(€€€€¨ ¹‰ÍÌ¤4(€€€€¨ ¹‰ÍÌ¨¤4(€€€€¨¡=55=8¤4(€€€€¸€ô1%8 Ð¤ì4(€€€}•‰ÍÌ€ô€¸ì€€€€€€€€€¼¨‘•™¥¹”„±½‰…°Íåµ‰½°…Ð‰ÍÌ•¹€¨¼4(€€€}}‰ÍÍ}•¹‘}|€ô}•‰ÍÌì4(€€€AI=Y% }}‰ÍÍ}•¹€ô€¸€¤ì4(€ô€ùI44(€AI=Y% }}‰ÍÍ}Í¥é”€ô}}‰ÍÍ}•¹€´}}‰ÍÍ}ÍÑ…ÉÐ€¤ì4(€AI=Y% }}¹½¹}Ñ±Í}‰ÍÍ}ÍÑ…ÉÐ€ôH ¹‰ÍÌ¤€¤ì4(4(€€¼¨UÍ•É}¡•…Á}ÍÑ…¬Í•Ñ¥½¸°ÕÍ•Ñ¼¡•¬Ñ¡…ÐÑ¡•É”¥Ì•¹½Õ €‰I4ˆI…´€ÑåÁ”µ•µ½Éä±•™Ð€¨¼4(€€¹}ÕÍ•É}¡•…Á}ÍÑ…¬€¡9=1=¤€è4(€ì4(€€€€¸€ô1%8 à¤ì4(€€€AI=Y%€ •¹€ô€¸€¤ì4(€€€AI=Y%€ }•¹€ô€¸€¤ì4(€€€€¸€ô€¸€¬}5¥¹}!•…Á}M¥é”ì4(€€€€¸€ô€¸€¬}5¥¹}MÑ…­}M¥é”ì4(€€€€¸€ô1%8 à¤ì4(€ô€ùI44(4(€€¼¨I•µ½Ù”¥¹™½Éµ…Ñ¥½¸™É½´Ñ¡”½µÁ¥±•È±¥‰É…É¥•Ì€¨¼4(€€½%MI¼€è4(€ì4(€€€±¥‰Œ¹„è¨€ €¨€¤4(€€€±¥‰´¹„è¨€ €¨€¤4(€€€±¥‰Œ¹„è¨€ €¨€¤4(€ô4(4(€€¹I4¹…ÑÑÉ¥‰ÕÑ•Ì€À€èì€¨ ¹I4¹…ÑÑÉ¥‰ÕÑ•Ì¤ô4)ô4(
+/*
+******************************************************************************
+**
+** @brief       : Linker script for STM32F411xE devices from STM32F4 series
+**                      512KBytes FLASH
+**                      128KBytes RAM
+**
+**                Set heap size, stack size and stack location according
+**                to application requirements.
+**
+**                Set memory bank area and size if external memory is used
+**
+**  Target      : STMicroelectronics STM32
+**
+**  Distribution: The file is distributed as is, without any warranty
+**                of any kind.
+**
+******************************************************************************
+** @attention
+**
+** Copyright (c) 2026 STMicroelectronics.
+** All rights reserved.
+**
+** This software is licensed under terms that can be found in the LICENSE file
+** in the root directory of this software component.
+** If no LICENSE file comes with this software, it is provided AS-IS.
+**
+******************************************************************************
+*/
+
+/* Memories definition */
+MEMORY
+{
+  RAM    (xrw)    : ORIGIN = 0x20000000,   LENGTH = 128K
+  FLASH    (rx)    : ORIGIN = 0x8000000,   LENGTH = 512K
+}
+
+/* Entry Point */
+ENTRY(Reset_Handler)
+
+/* Highest address of the user mode stack */
+_estack = ORIGIN(RAM) + LENGTH(RAM); /* end of "RAM" Ram type memory */
+
+_Min_Heap_Size = 0x200; /* required amount of heap */
+_Min_Stack_Size = 0x400; /* required amount of stack */
+
+/* Sections */
+SECTIONS
+{
+
+  /* The startup code into "FLASH" Rom type memory */
+  .isr_vector :
+  {
+    . = ALIGN(4);
+    KEEP(*(.isr_vector)) /* Startup code */
+    . = ALIGN(4);
+  } >FLASH
+
+  /* The program code and other data into "FLASH" Rom type memory */
+  .text :
+  {
+    . = ALIGN(4);
+    *(.text)           /* .text sections (code) */
+    *(.text*)          /* .text* sections (code) */
+    *(.glue_7)         /* glue arm to thumb code */
+    *(.glue_7t)        /* glue thumb to arm code */
+    *(.eh_frame)
+    KEEP (*(.init))
+    KEEP (*(.fini))
+    . = ALIGN(4);
+    _etext = .;        /* define a global symbols at end of code */
+  } >FLASH
+
+  /* Constant data into "FLASH" Rom type memory */
+  .rodata :
+  {
+    . = ALIGN(4);
+    *(.rodata)         /* .rodata sections (constants, strings, etc.) */
+    *(.rodata*)        /* .rodata* sections (constants, strings, etc.) */
+    . = ALIGN(4);
+  } >FLASH
+
+  .ARM.extab (READONLY) : /* The "READONLY" keyword is only supported in GCC11 and later, remove it if using GCC10 or earlier. */
+  {
+    . = ALIGN(4);
+    *(.ARM.extab* .gnu.linkonce.armextab.*)
+    . = ALIGN(4);
+  } >FLASH
+
+  .ARM (READONLY) : /* The "READONLY" keyword is only supported in GCC11 and later, remove it if using GCC10 or earlier. */
+  {
+    . = ALIGN(4);
+    __exidx_start = .;
+    *(.ARM.exidx*)
+    __exidx_end = .;
+    . = ALIGN(4);
+  } >FLASH
+
+  .preinit_array (READONLY) : /* The "READONLY" keyword is only supported in GCC11 and later, remove it if using GCC10 or earlier. */
+  {
+    . = ALIGN(4);
+    PROVIDE_HIDDEN (__preinit_array_start = .);
+    KEEP (*(.preinit_array*))
+    PROVIDE_HIDDEN (__preinit_array_end = .);
+    . = ALIGN(4);
+  } >FLASH
+
+  .init_array (READONLY) : /* The "READONLY" keyword is only supported in GCC11 and later, remove it if using GCC10 or earlier. */
+  {
+    . = ALIGN(4);
+    PROVIDE_HIDDEN (__init_array_start = .);
+    KEEP (*(SORT(.init_array.*)))
+    KEEP (*(.init_array*))
+    PROVIDE_HIDDEN (__init_array_end = .);
+    . = ALIGN(4);
+  } >FLASH
+
+  .fini_array (READONLY) : /* The "READONLY" keyword is only supported in GCC11 and later, remove it if using GCC10 or earlier. */
+  {
+    . = ALIGN(4);
+    PROVIDE_HIDDEN (__fini_array_start = .);
+    KEEP (*(SORT(.fini_array.*)))
+    KEEP (*(.fini_array*))
+    PROVIDE_HIDDEN (__fini_array_end = .);
+    . = ALIGN(4);
+  } >FLASH
+
+  /* Used by the startup to initialize data */
+  _sidata = LOADADDR(.data);
+
+  /* Initialized data section */
+  .data : ALIGN(4)
+  {
+    _sdata = .;        /* create a global symbol at data start */
+    *(.data)           /* .data sections */
+    *(.data*)          /* .data* sections */
+    *(.RamFunc)        /* .RamFunc sections */
+    *(.RamFunc*)       /* .RamFunc* sections */
+    . = ALIGN(4);
+  } >RAM AT> FLASH
+
+  .tdata : ALIGN(4)
+  {
+    *(.tdata .tdata.* .gnu.linkonce.td.*)
+    . = ALIGN(4);
+    _edata = .;        /* define a global symbol at data end */
+    PROVIDE(__data_end = .);
+    PROVIDE(__tdata_end = .);
+  } >RAM AT> FLASH
+  PROVIDE( __tdata_start = ADDR(.tdata) );
+  PROVIDE( __tdata_size = __tdata_end - __tdata_start );
+
+  PROVIDE( __data_start = ADDR(.data) );
+  PROVIDE( __data_size = __data_end - __data_start );
+
+  PROVIDE( __tdata_source = LOADADDR(.tdata) );
+  PROVIDE( __tdata_source_end = LOADADDR(.tdata) + SIZEOF(.tdata) );
+  PROVIDE( __tdata_source_size = __tdata_source_end - __tdata_source );
+
+  PROVIDE( __data_source = LOADADDR(.data) );
+  PROVIDE( __data_source_end = __tdata_source_end );
+  PROVIDE( __data_source_size = __data_source_end - __data_source );
+
+  /* Uninitialized data section */
+  .tbss (NOLOAD) : ALIGN(4)
+  {
+    /* This is used by the startup in order to initialize the .bss and .tbss sections */
+    _sbss = .;         /* define a global symbol at bss start */
+    __bss_start__ = _sbss;
+    PROVIDE( __bss_start = . );
+    *(.tbss .tbss.*)
+    . = ALIGN(4);
+    PROVIDE( __tbss_end = . );
+  } >RAM
+  PROVIDE( __tbss_start = ADDR(.tbss) );
+  PROVIDE( __tbss_size = __tbss_end - __tbss_start );
+  PROVIDE( __tbss_offset = ADDR(.tbss) - ADDR(.tdata) );
+
+  PROVIDE( __tls_base = __tdata_start );
+  PROVIDE( __tls_end = __tbss_end );
+  PROVIDE( __tls_size = __tls_end - __tls_base );
+  PROVIDE( __tls_align = MAX(ALIGNOF(.tdata), ALIGNOF(.tbss)) );
+  PROVIDE( __tls_size_align = (__tls_size + __tls_align - 1) & ~(__tls_align - 1) );
+  PROVIDE( __arm32_tls_tcb_offset = MAX(8, __tls_align) );
+  PROVIDE( __arm64_tls_tcb_offset = MAX(16, __tls_align) );
+
+  .bss (NOLOAD) : ALIGN(4)
+  {
+    *(.bss)
+    *(.bss*)
+    *(COMMON)
+    . = ALIGN(4);
+    _ebss = .;         /* define a global symbol at bss end */
+    __bss_end__ = _ebss;
+    PROVIDE( __bss_end = . );
+  } >RAM
+  PROVIDE( __bss_size = __bss_end - __bss_start );
+  PROVIDE( __non_tls_bss_start = ADDR(.bss) );
+
+  /* User_heap_stack section, used to check that there is enough "RAM" Ram  type memory left */
+  ._user_heap_stack (NOLOAD) :
+  {
+    . = ALIGN(8);
+    PROVIDE ( end = . );
+    PROVIDE ( _end = . );
+    . = . + _Min_Heap_Size;
+    . = . + _Min_Stack_Size;
+    . = ALIGN(8);
+  } >RAM
+
+  /* Remove information from the compiler libraries */
+  /DISCARD/ :
+  {
+    libc.a:* ( * )
+    libm.a:* ( * )
+    libgcc.a:* ( * )
+  }
+
+  .ARM.attributes 0 : { *(.ARM.attributes) }
+}

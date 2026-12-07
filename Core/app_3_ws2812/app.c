@@ -1,1 +1,449 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¨AÉÕ•‰„¥¹‘•Á•¹‘¥•¹Ñ”‘”Õ¹„Ñ¥É„]LÈàÄÉ‘”Õ…ÑÉ¼Ãµá•±•Ì¸€¨¼(¥¹±Õ‘”€‰…ÁÀ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ((¥¹±Õ‘”€ñÍÑ‘¥¼¹ ø(¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø((‘•™¥¹”UIQ}	U€€€€€€€€€€€€€ÄÄÔÈÀÁT(‘•™¥¹”UIQ}Ia}EUU}M%i€€€€ÄÈáT(‘•™¥¹”UIQ}1%9}M%i€€€€€€€€ØÑT(‘•™¥¹”UIQ}Q%5=UQ}5L€€€€€€€ÄÀÁT(‘•™¥¹”=1}]%Q €€€€€€€€€€€€ÄÈáT(‘•™¥¹”=1}!%!P€€€€€€€€€€€ØÑT(‘•™¥¹”=1}	eQL€€€€€€€€€€€€¡=1}]%Q €¨=1}!%!P€¼€áT¤((‘•™¥¹”]LÈàÄÉ}1}=U9P€€€€€€ÑT(‘•™¥¹”]LÈàÄÉ}	%QM}AI}1€€€ÈÑT(‘•™¥¹”]LÈàÄÉ}Q}A%8€€€€€€A%=}A%9|ÄÈ(‘•™¥¹”]LÈàÄÉ}PÁ!}e1L€€€€€ÌÕT(‘•™¥¹”]LÈàÄÉ}PÅ!}e1L€€€€€ÜÁT(‘•™¥¹”]LÈàÄÉ}	%Q}e1L€€€€€ÄÌÁT((¼¨UMIPÈÉ•¥‰”Á½È5ìAÄÈÑÉ…¹Íµ¥Ñ”±½ÌÁÕ±Í½ÌÑ•µÁ½É¥é…‘½Ì‘•°]LÈàÄÉ¸€¨¼)ÍÑ…Ñ¥Œ5}!…¹‘±•QåÁ••˜Õ…ÉÑ}‘µ„ì)ÍÑ…Ñ¥ŒUIQ}!…¹‘±•QåÁ••˜Õ…ÉĞÈì)ÍÑ…Ñ¥Œ$É}!…¹‘±•QåÁ••˜¤ÉŒÄì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ½±•‘}…‘‘É•ÍÌì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ½±•‘}™É…µ•‰Õ™™•Ém=1}	eQMtì((¼¨1½ÌÙ…±½É•ÌÍ”Õ…É‘…¸½µ¼Iì±„Ñ¥É„É•¥‰”±½Ì‰åÑ•Ì•¸½É‘•¸I¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÉ•€ô€ÁTì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÉ••¸€ô€ÁTì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ‰±Õ”€ô€ÁTì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ‰É¥¡Ñ¹•ÍÌ€ô€ÌÉTì€¼¨%¹¥¥¼Ñ•¹Õ”Á…É„±¥µ¥Ñ…È±„½ÉÉ¥•¹Ñ”‘”ÁÉÕ•‰„¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ™É…µ•}Á•¹‘¥¹œ€ô€ÅTì((¼¨5É•¥‰”•¸Õ¸…¹¥±±¼ì…ÁÁ}±½½À±•”±½Ì‰åÑ•ÌÍ¥¸™É•¹…ÈUMIPÈ¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÕ…ÉÑ}Éá}‰Õ™™•ÉmUIQ}Ia}EUU}M%itì)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}ĞÕ…ÉÑ}Éá}Ñ…¥°ì)ÍÑ…Ñ¥Œ¡…È½µµ…¹‘}±¥¹•mUIQ}1%9}M%itì)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}Ğ½µµ…¹‘}±•¹Ñ ì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ½µµ…¹‘}Ñ½½}±½¹œì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ¥¹½É•}±™}…™Ñ•É}Èì((¼¨1„™Õ¹§Í¸Í”‘•™¥¹”‘•ÍÁ×¥Ì‘”±½Ì¡•±Á•ÉÌË…™¥½Ì‘•°MMÄÌÀØ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}Í¡½İ}½±½È¡Ù½¥¤ì((¼¨¹Ûµ„Ñ•áÑ¼„Á¥½½´¼…°µ½¹¥Ñ½ÈÍ•É¥…°°Í¥¸•¹Ù¥…È•°9U0™¥¹…°¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}Í•¹¡½¹ÍĞ¡…È€©Ñ•áĞ¤)ì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€¡Õ¥¹Ğá}Ğ€¨¥Ñ•áĞ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¥¹ĞÄÙ}Ğ¥ÍÑÉ±•¸¡Ñ•áĞ¤°UIQ}Q%5=UQ}5L¤ì)ô((¼¨ÍÁ•É„¡…ÍÑ„Õ¸¥±¼]Pì•Ù¥Ñ„ÅÕ”Õ¹„¥¹Ñ•ÉÉÕÁ§Í¸…±…ÉÕ”Õ¸ÁÕ±Í¼¸€¨¼)ÍÑ…Ñ¥Œ¥¹±¥¹”}}…ÑÑÉ¥‰ÕÑ•}| ¡…±İ…åÍ}¥¹±¥¹”°½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤)Ù½¥İ…¥Ñ}Õ¹Ñ¥±}å±”¡Õ¥¹ĞÌÉ}Ğ‘•…‘±¥¹”¤)ì(€€€İ¡¥±”€ ¡¥¹ĞÌÉ}Ğ¤¡]P´ùe9P€´‘•…‘±¥¹”¤€ğ€À¤ìô)ô((¼¨µ¥Ñ”Õ¸‰¥Ğ]LÈàÄÉ½¸Ñ¥•µÁ½Ìµ•‘¥‘½Ì•¸¥±½Ì‘•°»é±•¼‘”€ÄÀÀ5!è¸€¨¼)ÍÑ…Ñ¥Œ¥¹±¥¹”}}…ÑÑÉ¥‰ÕÑ•}| ¡…±İ…åÍ}¥¹±¥¹”°½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤)Ù½¥Í•¹‘}İÌÈàÄÉ}‰¥Ğ¡Õ¥¹Ğá}Ğ½¹”¤)ì(€€€A%=´ù	MIH€ô]LÈàÄÉ}Q}A%8ì€¼¨±…¹¼…Í•¹‘•¹Ñ”è•µÁ¥•é„•°‰¥Ğ¸€¨¼(€€€Õ¥¹ĞÌÉ}ĞÍÑ…ÉĞ€ô]P´ùe9Pì(€€€Õ¥¹ĞÌÉ}Ğ¡¥¡}å±•Ì€ô½¹”€ü]LÈàÄÉ}PÅ!}e1L€è]LÈàÄÉ}PÁ!}e1Lì(€€€İ…¥Ñ}Õ¹Ñ¥±}å±”¡ÍÑ…ÉĞ€¬¡¥¡}å±•Ì¤ì(€€€A%=´ù	MIH€ô€¡Õ¥¹ĞÌÉ}Ğ¥]LÈàÄÉ}Q}A%8€ğğ€ÄÙTì€¼¨¥¸‘•°ÁÕ±Í¼…±Ñ¼¸€¨¼(€€€İ…¥Ñ}Õ¹Ñ¥±}å±”¡ÍÑ…ÉĞ€¬]LÈàÄÉ}	%Q}e1L¤ì)ô((¼¨¹Ûµ„Õ¸‰åÑ”‘”µ…å½È„µ•¹½È‰¥Ğ°½µ¼É•ÅÕ¥•É”•°ÁÉ½Ñ½½±¼‘”±„Ñ¥É„¸€¨¼)ÍÑ…Ñ¥Œ}}…ÑÑÉ¥‰ÕÑ•}| ¡½ÁÑ¥µ¥é” ‰<Èˆ¤¤¤Ù½¥Í•¹‘}İÌÈàÄÉ}‰åÑ”¡Õ¥¹Ğá}ĞÙ…±Õ”¤)ì(€€€™½È€¡¥¹Ğá}Ğ‰¥Ğ€ô€Üì‰¥Ğ€øô€Àì€´µ‰¥Ğ¤ì(€€€€€€€Í•¹‘}İÌÈàÄÉ}‰¥Ğ ¡Õ¥¹Ğá}Ğ¤ ¡Ù…±Õ”€øø‰¥Ğ¤€˜€ÅT¤¤ì(€€€ô)ô((¼¨½¹™¥ÕÉ„AÄÈ½µ¼A%<ä…Ñ¥Ù„•°½¹Ñ…‘½È‘”¥±½Ì]PÁ…É„±½ÌÁÕ±Í½Ì¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}±•‘}‘…Ñ…}Á¥¸¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=	}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ô]LÈàÄÉ}Q}A%8ì(€€€Á¥¼¹5½‘”€ôA%=}5=}=UQAUQ}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}9=AU10ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì(€€€!1}A%=}]É¥Ñ•A¥¸¡A%=°]LÈàÄÉ}Q}A%8°A%=}A%9}IMP¤ì((€€€½É••‰Õœ´ù5Hğô½É••‰Õ}5I}QI9}5Í¬ì(€€€]P´ùe9P€ô€ÁTì(€€€]P´ùQI0ğô]Q}QI1}e9Q9}5Í¬ì)ô((¼¨¹Ûµ„±½ÌÕ…ÑÉ¼½±½É•Ìä‘•©„Q‰…©¼€øÈàÀÕÌÁ…É„•¹±…Ù…È•°™É…µ”¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Í•¹‘}İÌÈàÄÉ}™É…µ”¡Ù½¥¤)ì(€€€¥˜€¡™É…µ•}Á•¹‘¥¹œ€ôô€ÁT¤É•ÑÕÉ¸ì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÁTì(€€€Õ¥¹Ğá}ĞÍ…±•‘}É•€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÄÙ}Ğ¥É•€¨‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì(€€€Õ¥¹Ğá}ĞÍ…±•‘}É••¸€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÄÙ}Ğ¥É••¸€¨‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì(€€€Õ¥¹Ğá}ĞÍ…±•‘}‰±Õ”€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÄÙ}Ğ¥‰±Õ”€¨‰É¥¡Ñ¹•ÍÌ¤€¼€ÈÔÕT¤ì((€€€€¼¨€äØ‰¥ÑÌ‘ÕÉ…¸Õ¹½Ì€ÄÈÔÕÌìÍ”•Ù¥Ñ…¸¥¹Ñ•ÉÉÕÁ¥½¹•Ì‘ÕÉ…¹Ñ”ÍÕÌÁÕ±Í½Ì¸€¨¼(€€€}}‘¥Í…‰±•}¥ÉÄ ¤ì(€€€™½È€¡Õ¥¹Ğá}ĞÁ¥á•°€ô€ÁTìÁ¥á•°€ğ]LÈàÄÉ}1}=U9Pì€¬­Á¥á•°¤ì(€€€€€€€Í•¹‘}İÌÈàÄÉ}‰åÑ”¡Í…±•‘}É••¸¤ì€¼¨1„Ñ¥É„•ÍÁ•É„•°½É‘•¸I¸€¨¼(€€€€€€€Í•¹‘}İÌÈàÄÉ}‰åÑ”¡Í…±•‘}É•¤ì(€€€€€€€Í•¹‘}İÌÈàÄÉ}‰åÑ”¡Í…±•‘}‰±Õ”¤ì(€€€ô(€€€A%=´ù	MIH€ô€¡Õ¥¹ĞÌÉ}Ğ¥]LÈàÄÉ}Q}A%8€ğğ€ÄÙTì€¼¨5…¹Ñ¥•¹”±„³µ¹•„•¸‰…©¼¸€¨¼(€€€}}•¹…‰±•}¥ÉÄ ¤ì((€€€!1}•±…ä ÅT¤ì€¼¨€øÈàÀÕÌ‘”‰…©¼Á…É„ÅÕ”]LÈàÄÉ½Á¥”•°¹Õ•Ù¼½±½È¸€¨¼(€€€¥˜€¡½±•‘}…‘‘É•ÍÌ€„ô€ÁT¤½±•‘}Í¡½İ}½±½È ¤ì)ô((¼¨½¹™¥ÕÉ„$ÉÄ•¸Aà½AäÁ…É„±„Á…¹Ñ…±±„MMÄÌÀØ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}½±•‘}¤ÉŒ¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=	}1-}9	1 ¤ì(€€€}}!1}I}$ÉÅ}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|àğA%=}A%9|äì(€€€Á¥¼¹5½‘”€ôA%=}5=}}=ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}Ñ}$ÉÄì(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì((€€€¤ÉŒÄ¹%¹ÍÑ…¹”€ô$ÉÄì(€€€¤ÉŒÄ¹%¹¥Ğ¹±½­MÁ••€ô€ĞÀÀÀÀÁTì(€€€¤ÉŒÄ¹%¹¥Ğ¹ÕÑåå±”€ô$É}UQee1|Èì(€€€¤ÉŒÄ¹%¹¥Ğ¹=İ¹‘‘É•ÍÌÄ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ğ¹‘‘É•ÍÍ¥¹5½‘”€ô$É}IMM%95=|İ	%Pì(€€€¤ÉŒÄ¹%¹¥Ğ¹Õ…±‘‘É•ÍÍ5½‘”€ô$É}U1IMM}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ğ¹=İ¹‘‘É•ÍÌÈ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ğ¹•¹•É…±…±±5½‘”€ô$É}9I111}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ğ¹9½MÑÉ•Ñ¡5½‘”€ô$É}9=MQIQ!}%M	1ì(€€€¥˜€¡!1}$É}%¹¥Ğ ™¤ÉŒÄ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨°ÁÉ•™¥©¼€ÁàÀÀ¥¹‘¥„MMÄÌÀØè•°‰åÑ”ÅÕ”Í¥Õ”•ÌÕ¸½µ…¹‘¼¸€¨¼)ÍÑ…Ñ¥Œ!1}MÑ…ÑÕÍQåÁ••˜½±•‘}Í•¹‘}½µµ…¹¡Õ¥¹Ğá}Ğ½µµ…¹¤)ì(€€€Õ¥¹Ğá}ĞÁ…­•ÑlÉt€ôìÁàÀÁT°½µµ…¹‘ôì(€€€É•ÑÕÉ¸!1}$É}5…ÍÑ•É}QÉ…¹Íµ¥Ğ ™¤ÉŒÄ°½±•‘}…‘‘É•ÍÌ°Á…­•Ğ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¥é•½˜¡Á…­•Ğ¤°UIQ}Q%5=UQ}5L¤ì)ô((¼¨	ÕÍ„±„=1•¸ÍÕÌ‘½Ì‘¥É•¥½¹•ÌÕÍÕ…±•Ìä½¹™¥ÕÉ„€ÄÈàà€ØĞÃµá•±•Ì¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ½±•‘}¥¹¥Ğ¡Ù½¥¤)ì(€€€€¼¨…‘„Á…È•Ì½µ…¹‘¼½Á…Ë…µ•ÑÉ¼ì€ÁàÈÀ°ÁàÀÈÍ•±•¥½¹„µ•µ½É¥„Á½ÈÃ…¥¹…Ì¸€¨¼(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ½µµ…¹‘Ímt€ôì(€€€€€€€€Áá°€ÁáÔ°€ÁààÀ°€Ááà°€ÁàÍ°€ÁáÌ°€ÁàÀÀ°€ÁàĞÀ°€Áàá°€ÁàÄĞ°(€€€€€€€€ÁàÈÀ°€ÁàÀÈ°€ÁáÄ°€Ááà°€Áá°€ÁàÄÈ°€ÁààÄ°€Áàİ°€Ááä°€ÁáÄ°(€€€€€€€€Áá°€ÁàĞÀ°€ÁáĞ°€ÁáØ°€Áá(€€€ôì(€€€½¹ÍĞÕ¥¹Ğá}Ğ…‘‘É•ÍÍ•Ímt€ôìÁàÍT€ğğ€Ä°€ÁàÍT€ğğ€Åôì(€€€½±•‘}…‘‘É•ÍÌ€ô€ÁTì(€€€™½È€¡Õ¥¹Ğá}Ğ¤€ô€ÁTì¤€ğ€ÉTì€¬­¤¤ì(€€€€€€€¥˜€¡!1}$É}%Í•Ù¥•I•…‘ä ™¤ÉŒÄ°…‘‘É•ÍÍ•Ím¥t°€ÉT°€ÈÁT¤€ôô!1}=,¤ì(€€€€€€€€€€€½±•‘}…‘‘É•ÍÌ€ô…‘‘É•ÍÍ•Ím¥tì(€€€€€€€€€€€‰É•…¬ì(€€€€€€€ô(€€€ô(€€€¥˜€¡½±•‘}…‘‘É•ÍÌ€ôô€ÁT¤É•ÑÕÉ¸€ÁTì(€€€™½È€¡Õ¥¹Ğá}Ğ¤€ô€ÁTì¤€ğÍ¥é•½˜¡½µµ…¹‘Ì¤ì€¬­¤¤ì(€€€€€€€¥˜€¡½±•‘}Í•¹‘}½µµ…¹¡½µµ…¹‘Ím¥t¤€„ô!1}=,¤ì(€€€€€€€€€€€½±•‘}…‘‘É•ÍÌ€ô€ÁTì(€€€€€€€€€€€É•ÑÕÉ¸€ÁTì(€€€€€€€ô(€€€ô(€€€É•ÑÕÉ¸€ÅTì)ô((¼¨¥‰Õ©„±½Ì“µ¥Ñ½Ìä•Ñ¥ÅÕ•Ñ…ÌI½0ÅÕ”ÕÍ…µ½ÌÁ…É„•ÍÑ…‘¼ä‰É¥±±¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}±åÁ ¡¡…È¡…É…Ñ•È°Õ¥¹Ğá}Ğ€©½±Õµ¹Ì¤)ì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ‘¥¥ÑÍlÄÁulÕt€ôì(€€€€€€€ìÁàÍ°ÁàÔÄ°ÁàĞä°ÁàĞÔ°ÁàÍô°ìÁàÀÀ°ÁàĞÈ°Áàİ°ÁàĞÀ°ÁàÀÁô°(€€€€€€€ìÁàĞÈ°ÁàØÄ°ÁàÔÄ°ÁàĞä°ÁàĞÙô°ìÁàÈÄ°ÁàĞÄ°ÁàĞÔ°ÁàÑ°ÁàÌÅô°(€€€€€€€ìÁàÄà°ÁàÄĞ°ÁàÄÈ°Áàİ°ÁàÄÁô°ìÁàÈÜ°ÁàĞÔ°ÁàĞÔ°ÁàĞÔ°ÁàÌåô°(€€€€€€€ìÁàÍ°ÁàÑ°ÁàĞä°ÁàĞä°ÁàÌÁô°ìÁàÀÄ°ÁàÜÄ°ÁàÀä°ÁàÀÔ°ÁàÀÍô°(€€€€€€€ìÁàÌØ°ÁàĞä°ÁàĞä°ÁàĞä°ÁàÌÙô°ìÁàÀØ°ÁàĞä°ÁàĞä°ÁàÈä°ÁàÅô(€€€ôì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}ĞÉ}±•ÑÑ•ÉlÕt€ôìÁàİ°ÁàÀä°ÁàÄä°ÁàÈä°ÁàĞÙôì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ}±•ÑÑ•ÉlÕt€ôìÁàÍ°ÁàĞÄ°ÁàĞä°ÁàĞä°Áàİôì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ‰}±•ÑÑ•ÉlÕt€ôìÁàİ°ÁàĞä°ÁàĞä°ÁàĞä°ÁàÌÙôì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ±}±•ÑÑ•ÉlÕt€ôìÁàİ°ÁàĞÀ°ÁàĞÀ°ÁàĞÀ°ÁàĞÁôì(€€€ÍÑ…Ñ¥Œ½¹ÍĞÕ¥¹Ğá}Ğ½±½¹lÕt€ôìÁàÀÀ°ÁàÌØ°ÁàÌØ°ÁàÀÀ°ÁàÀÁôì(€€€µ•µÍ•Ğ¡½±Õµ¹Ì°€À°€ÕT¤ì€¼¨ÍÁ…¥¼Ô½ÑÉ¼…Ë…Ñ•Èè¥¹¼½±Õµ¹…Ì…Á……‘…Ì¸€¨¼(€€€¥˜€¡¡…É…Ñ•È€øô€œÀœ€˜˜¡…É…Ñ•È€ğô€œäœ¤ì(€€€€€€€µ•µÁä¡½±Õµ¹Ì°‘¥¥ÑÍm¡…É…Ñ•È€´€œÀt°€ÕT¤ì(€€€ô•±Í”¥˜€¡¡…É…Ñ•È€ôô€Hœ¤µ•µÁä¡½±Õµ¹Ì°É}±•ÑÑ•È°€ÕT¤ì(€€€•±Í”¥˜€¡¡…É…Ñ•È€ôô€œ¤µ•µÁä¡½±Õµ¹Ì°}±•ÑÑ•È°€ÕT¤ì(€€€•±Í”¥˜€¡¡…É…Ñ•È€ôô€œ¤µ•µÁä¡½±Õµ¹Ì°‰}±•ÑÑ•È°€ÕT¤ì(€€€•±Í”¥˜€¡¡…É…Ñ•È€ôô€0œ¤µ•µÁä¡½±Õµ¹Ì°±}±•ÑÑ•È°€ÕT¤ì(€€€•±Í”¥˜€¡¡…É…Ñ•È€ôô€œèœ¤µ•µÁä¡½±Õµ¹Ì°½±½¸°€ÕT¤ì)ô((¼¨A¥¹Ñ„Õ¹„³µ¹•„‘”Ñ•áÑ¼€ÕàÜì…‘„‰¥ĞÉ•ÁÉ•Í•¹Ñ„Õ¸Ãµá•°•¹•¹‘¥‘¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}‘É…İ}Ñ•áĞ¡Õ¥¹Ğá}Ğà°Õ¥¹Ğá}Ğä°½¹ÍĞ¡…È€©Ñ•áĞ¤)ì(€€€İ¡¥±”€ ©Ñ•áĞ€„ô€pÀœ€˜˜à€ğô=1}]%Q €´€ÙT¤ì(€€€€€€€Õ¥¹Ğá}Ğ½±Õµ¹ÍlÕtì(€€€€€€€½±•‘}±åÁ  ©Ñ•áĞ¬¬°½±Õµ¹Ì¤ì(€€€€€€€™½È€¡Õ¥¹Ğá}Ğ½±Õµ¸€ô€ÁTì½±Õµ¸€ğ€ÕTì€¬­½±Õµ¸¤ì(€€€€€€€€€€€™½È€¡Õ¥¹Ğá}ĞÉ½Ü€ô€ÁTìÉ½Ü€ğ€İTì€¬­É½Ü¤ì(€€€€€€€€€€€€€€€¥˜€ ¡½±Õµ¹Ím½±Õµ¹t€˜€ ÅT€ğğÉ½Ü¤¤€„ô€ÁT¤ì(€€€€€€€€€€€€€€€€€€€Õ¥¹Ğá}ĞÁ¥á•±}ä€ô€¡Õ¥¹Ğá}Ğ¤¡ä€¬É½Ü¤ì(€€€€€€€€€€€€€€€€€€€Õ¥¹ĞÄÙ}Ğ¥¹‘•à€ô€¡Õ¥¹ĞÄÙ}Ğ¤¡Á¥á•±}ä€¼€áT¤€¨=1}]%Q €¬à€¬½±Õµ¸ì(€€€€€€€€€€€€€€€€€€€½±•‘}™É…µ•‰Õ™™•Ém¥¹‘•átğô€¡Õ¥¹Ğá}Ğ¤ ÅT€ğğ€¡Á¥á•±}ä€”€áT¤¤ì(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€ô(€€€€€€€à€¬ô€ÙTì(€€€ô)ô((¼¨¹Ûµ„±…Ì½¡¼Ã…¥¹…Ì‘”€ÄÈà‰åÑ•ÌÅÕ”™½Éµ…¸±„¥µ…•¸€ÄÈàà€ØĞ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}™±ÕÍ ¡Ù½¥¤)ì(€€€Õ¥¹Ğá}ĞÁ…­•Ñm=1}]%Q €¬€ÅUtì(€€€Á…­•ÑlÁt€ô€ÁàĞÁTì€¼¨ÍÑ”€ÁàĞÀ•Ì½¹ÑÉ½°$É‘”‘…Ñ½Ì°¹¼½µ…¹‘¼MMÄÌÀØ¸€¨¼(€€€™½È€¡Õ¥¹Ğá}ĞÁ…”€ô€ÁTìÁ…”€ğ€áTì€¬­Á…”¤ì(€€€€€€€¥˜€¡½±•‘}Í•¹‘}½µµ…¹ ¡Õ¥¹Ğá}Ğ¤ ÁáÁTğÁ…”¤¤€„ô!1}=,ñğ(€€€€€€€€€€€½±•‘}Í•¹‘}½µµ…¹ ÁàÀÁT¤€„ô!1}=,ñğ(€€€€€€€€€€€½±•‘}Í•¹‘}½µµ…¹ ÁàÄÁT¤€„ô!1}=,¤É•ÑÕÉ¸ì(€€€€€€€µ•µÁä ™Á…­•ÑlÅt°€™½±•‘}™É…µ•‰Õ™™•Él¡Õ¥¹ĞÄÙ}Ğ¥Á…”€¨=1}]%Q!t°=1}]%Q ¤ì(€€€€€€€¥˜€¡!1}$É}5…ÍÑ•É}QÉ…¹Íµ¥Ğ ™¤ÉŒÄ°½±•‘}…‘‘É•ÍÌ°Á…­•Ğ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¥é•½˜¡Á…­•Ğ¤°UIQ}Q%5=UQ}5L¤€„ô!1}=,¤É•ÑÕÉ¸ì(€€€ô)ô((¼¨5Õ•ÍÑÉ„±…ÌÕ…ÑÉ¼Í…±¥‘…ÌIä•°‰É¥±±¼…ÑÕ…°•¸±„=1¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}Í¡½İ}½±½È¡Ù½¥¤)ì(€€€¡…È±¥¹•látì(€€€µ•µÍ•Ğ¡½±•‘}™É…µ•‰Õ™™•È°€À°Í¥é•½˜¡½±•‘}™É…µ•‰Õ™™•È¤¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰Hè”ÍÔˆ°É•¤ì(€€€½±•‘}‘É…İ}Ñ•áĞ áT°€ÁT°±¥¹”¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰è”ÍÔˆ°É••¸¤ì(€€€½±•‘}‘É…İ}Ñ•áĞ áT°€ÄÙT°±¥¹”¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰è”ÍÔˆ°‰±Õ”¤ì(€€€½±•‘}‘É…İ}Ñ•áĞ áT°€ÌÉT°±¥¹”¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰0è”ÍÔˆ°‰É¥¡Ñ¹•ÍÌ¤ì(€€€½±•‘}‘É…İ}Ñ•áĞ áT°€ĞáT°±¥¹”¤ì(€€€½±•‘}™±ÕÍ  ¤ì)ô((¼¨½¹™¥ÕÉ„5ÄMÑÉ•…´Ô½¡…¹¹•°Ğ½µ¼É••ÁÑ½È¥ÉÕ±…È‘”UMIPÈ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}Õ…ÉÑ}‘µ„¡Ù½¥¤)ì(€€€}}!1}I}5Å}1-}9	1 ¤ì(€€€Õ…ÉÑ}‘µ„¹%¹ÍÑ…¹”€ô5Å}MÑÉ•…´Ôì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹¡…¹¹•°€ô5}!991|Ğì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹¥É•Ñ¥½¸€ô5}AI%A!}Q=}55=Idì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹A•É¥Á¡%¹Œ€ô5}A%9}%M	1ì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹5•µ%¹Œ€ô5}5%9}9	1ì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹A•É¥Á¡…Ñ…±¥¹µ•¹Ğ€ô5}AQ1%9}	eQì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹5•µ…Ñ…±¥¹µ•¹Ğ€ô5}5Q1%9}	eQì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹5½‘”€ô5}%IU1Hì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹AÉ¥½É¥Ñä€ô5}AI%=I%Qe}!% ì(€€€Õ…ÉÑ}‘µ„¹%¹¥Ğ¹%=5½‘”€ô5}%=5=}%M	1ì(€€€¥˜€¡!1}5}%¹¥Ğ ™Õ…ÉÑ}‘µ„¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì((€€€€¼¨Í½¥„•ÍÑ”5…°…¹…°‘”É••Á§Í¸‘”UMIPÈ¸€¨¼(€€€}}!1}1%9-5 ™Õ…ÉĞÈ°¡‘µ…Éà°Õ…ÉÑ}‘µ„¤ì(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡5Å}MÑÉ•…´Õ}%IE¸°€ÕT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡5Å}MÑÉ•…´Õ}%IE¸¤ì(€€€¥˜€¡!1}UIQ}I••¥Ù•}5 ™Õ…ÉĞÈ°Õ…ÉÑ}Éá}‰Õ™™•È°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¥é•½˜¡Õ…ÉÑ}Éá}‰Õ™™•È¤¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨Ñ¥Ù„UMIPÈQ`½I`Á½ÈAÈ½AÌÁ…É„…•ÁÑ…È½µ…¹‘½ÌÑ•Éµ¥¹…‘½Ì•¸¹Ñ•È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½¹™¥ÕÉ•}Õ…ÉĞ¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€}}!1}I}UMIPÉ}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|ÈğA%=}A%9|Ìì(€€€Á¥¼¹5½‘”€ôA%=}5=}}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}İ}UMIPÈì(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì((€€€Õ…ÉĞÈ¹%¹ÍÑ…¹”€ôUMIPÈì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹	…Õ‘I…Ñ”€ôUIQ}	Uì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹]½É‘1•¹Ñ €ôUIQ}]=I19Q!|áì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹MÑ½Á	¥ÑÌ€ôUIQ}MQ=A	%QM|Äì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹A…É¥Ñä€ôUIQ}AI%Qe}9=9ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹5½‘”€ôUIQ}5=}Qa}I`ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹!İ±½İÑ°€ôUIQ}!]=9QI=1}9=9ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹=Ù•ÉM…µÁ±¥¹œ€ôUIQ}=YIM5A1%9|ÄØì(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡UMIPÉ}%IE¸°€ÕT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡UMIPÉ}%IE¸¤ì(€€€¥˜€¡!1}UIQ}%¹¥Ğ ™Õ…ÉĞÈ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì(€€€½¹™¥ÕÉ•}Õ…ÉÑ}‘µ„ ¤ì)ô((¼¨1¥ÍÑ„±½Ì½µ…¹‘½Ì‘¥ÍÁ½¹¥‰±•ÌÁ…É„½¹ÑÉ½±…È±½ÌÕ…ÑÉ¼1‘¥É•¥½¹…‰±•Ì¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ¥¹Ñ}¡•±À¡Ù½¥¤)ì(€€€Õ…ÉÑ}Í•¹ ‰½µ…¹‘½Ì€¡¹Ñ•È•©•ÕÑ„¤éqÉq¸ˆ(€€€€€€€€€€€€€€ˆ€ÉˆH€€€€€€•™¥¹”½±½È‰…Í”€¡…‘„Ù…±½È€À¸¸ÈÔÔ¤¹qÉq¸ˆ(€€€€€€€€€€€€€€ˆ€‰É¥¡Ñ¹•ÍÌ8€€€©ÕÍÑ„‰É¥±±¼±½‰…°€ À¸¸ÈÔÔ¤¹qÉq¸ˆ(€€€€€€€€€€€€€€ˆ€½™˜€€€€€€€€€€€€Á…„±½ÌÕ…ÑÉ¼Á¥á•±•Ì¹qÉq¸ˆ(€€€€€€€€€€€€€€ˆ€ÍÑ…ÑÕÌ€€€€€€€€€5Õ•ÍÑÉ„½±½È°‰É¥±±¼ä…¹Ñ¥‘…‘”Á¥á•±•Ì¹qÉq¸ˆ(€€€€€€€€€€€€€€ˆ€¡•±À€€€€€€€€€€€5Õ•ÍÑÉ„•ÍÑ„…åÕ‘„¹qÉq¸ˆ¤ì)ô((¼¨%¹™½Éµ„•°½±½ÈIÁ•‘¥‘¼ì…°…‰±”Í”ÑÉ…¹Íµ¥Ñ”•¸½É‘•¸I¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Ù½¥¤)ì(€€€¡…Èµ•ÍÍ…•läÙtì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€‰]LÈàÄÉè1Ìô•ÔIô •Ô°•Ô°•Ô¤‰É¥±±¼ô•Ô¼ÈÔÔAÄÈõ%9qÉq¸ˆ°(€€€€€€€€€€€€€€€€€€]LÈàÄÉ}1}=U9P°É•°É••¸°‰±Õ”°‰É¥¡Ñ¹•ÍÌ¤ì(€€€Õ…ÉÑ}Í•¹¡µ•ÍÍ…”¤ì)ô((¼¨5…É„ÅÕ”¡…äÕ¹„¥µ…•¸¹Õ•Ù„Á…É„ÑÉ…¹Íµ¥Ñ¥È…°Ñ•Éµ¥¹…È•°5…Ñ¥Ù¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥É•ÅÕ•ÍÑ}™É…µ•}ÕÁ‘…Ñ”¡Ù½¥¤)ì(€€€™É…µ•}Á•¹‘¥¹œ€ô€ÅTì)ô((¼¨%¹Ñ•ÉÁÉ•Ñ„¡•±À½ÍÑ…ÑÕÌ½Éˆ½‰É¥¡Ñ¹•ÍÌ½½™˜äÙ…±¥‘„±½Ì³µµ¥Ñ•Ì‘”…‘„½±½È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥•á•ÕÑ•}½µµ…¹¡Ù½¥¤)ì(€€€Õ¹Í¥¹•¥¹ĞÈ°œ°ˆ°Ù…±Õ”ì(€€€¡…È•áÑÉ„ì((€€€¥˜€¡½µµ…¹‘}Ñ½½}±½¹œ€„ô€ÁT¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰ÉÉ½Èè½µ…¹‘¼‘•µ…Í¥…‘¼±…É¼¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡½µµ…¹‘}±•¹Ñ €ôô€ÁT¤ì(€€€€€€€€¼¨U¹„³µ¹•„Ù…µ„Í½±¼ÁÉ•Í•¹Ñ„‘”¹Õ•Ù¼•°ÁÉ½µÁĞ¸€¨¼(€€€ô•±Í”¥˜€ ¡ÍÑÉµÀ¡½µµ…¹‘}±¥¹”°€‰¡•±Àˆ¤€ôô€À¤ñğ(€€€€€€€€€€€€€€€¡ÍÑÉµÀ¡½µµ…¹‘}±¥¹”°€ˆüˆ¤€ôô€À¤¤ì(€€€€€€€ÁÉ¥¹Ñ}¡•±À ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡½µµ…¹‘}±¥¹”°€‰ÍÑ…ÑÕÌˆ¤€ôô€À¤ì(€€€€€€€ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡½µµ…¹‘}±¥¹”°€‰½™˜ˆ¤€ôô€À¤ì(€€€€€€€É•€ôÉ••¸€ô‰±Õ”€ô€ÁTì(€€€€€€€É•ÅÕ•ÍÑ}™É…µ•}ÕÁ‘…Ñ” ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰½¬èÁ¥á•±•Ì…Á……‘½ÍqÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡½µµ…¹‘}±¥¹”°€‰Éˆ€•Ô€•Ô€•Ô€•Œˆ°€™È°€™œ°€™ˆ°€™•áÑÉ„¤€ôô€Ì¤€˜˜(€€€€€€€€€€€€€€€¡È€ğô€ÈÔÕT¤€˜˜€¡œ€ğô€ÈÔÕT¤€˜˜€¡ˆ€ğô€ÈÔÕT¤¤ì(€€€€€€€É•€ô€¡Õ¥¹Ğá}Ğ¥Èì(€€€€€€€É••¸€ô€¡Õ¥¹Ğá}Ğ¥œì(€€€€€€€‰±Õ”€ô€¡Õ¥¹Ğá}Ğ¥ˆì(€€€€€€€É•ÅÕ•ÍÑ}™É…µ•}ÕÁ‘…Ñ” ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰½¬è½±½ÈI…Á±¥…‘½qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡½µµ…¹‘}±¥¹”°€‰‰É¥¡Ñ¹•ÍÌ€•Ô€•Œˆ°€™Ù…±Õ”°€™•áÑÉ„¤€ôô€Ä¤€˜˜(€€€€€€€€€€€€€€€¡Ù…±Õ”€ğô€ÈÔÕT¤¤ì(€€€€€€€‰É¥¡Ñ¹•ÍÌ€ô€¡Õ¥¹Ğá}Ğ¥Ù…±Õ”ì(€€€€€€€É•ÅÕ•ÍÑ}™É…µ•}ÕÁ‘…Ñ” ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰½¬è‰É¥±±¼…ÑÕ…±¥é…‘½qÉq¸ˆ¤ì(€€€ô•±Í”ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰½µ…¹‘¼¥¹Ù…±¥‘¼ì•ÍÉ¥‰”¡•±À¹qÉq¸ˆ¤ì(€€€ô((€€€½µµ…¹‘}±•¹Ñ €ô€ÁTì(€€€½µµ…¹‘}Ñ½½}±½¹œ€ô€ÁTì(€€€½µµ…¹‘}±¥¹•lÁt€ô€pÀœì(€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì)ô((¼¨!…”•¼±½…°ä™½Éµ„Õ¹„½É‘•¸Õ…¹‘¼Á¥½½´•¹Ûµ„¹Ñ•È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ½•ÍÍ}Õ…ÉÑ}‰åÑ”¡Õ¥¹Ğá}ĞÙ…±Õ”¤)ì(€€€¥˜€ ¡Ù…±Õ”€ôô€q¸œ¤€˜˜€¡¥¹½É•}±™}…™Ñ•É}È€„ô€ÁT¤¤ì(€€€€€€€¥¹½É•}±™}…™Ñ•É}È€ô€ÁTì(€€€€€€€É•ÑÕÉ¸ì(€€€ô(€€€¥˜€ ¡Ù…±Õ”€ôô€qÈœ¤ñğ€¡Ù…±Õ”€ôô€q¸œ¤¤ì(€€€€€€€¥¹½É•}±™}…™Ñ•É}È€ô€¡Ù…±Õ”€ôô€qÈœ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰qÉq¸ˆ¤ì(€€€€€€€½µµ…¹‘}±¥¹•m½µµ…¹‘}±•¹Ñ¡t€ô€pÀœì(€€€€€€€•á•ÕÑ•}½µµ…¹ ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô((€€€¥¹½É•}±™}…™Ñ•É}È€ô€ÁTì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€™Ù…±Õ”°€ÅT°UIQ}Q%5=UQ}5L¤ì(€€€¥˜€¡½µµ…¹‘}±•¹Ñ €ğUIQ}1%9}M%i€´€ÅT¤ì(€€€€€€€½µµ…¹‘}±¥¹•m½µµ…¹‘}±•¹Ñ ¬­t€ô€¡¡…È¥Ù…±Õ”ì(€€€ô•±Í”ì(€€€€€€€½µµ…¹‘}Ñ½½}±½¹œ€ô€ÅTì(€€€ô)ô((¼¨UMIPÈ%ID‘•©„ÅÕ”!0…Ñ¥•¹‘„•ÉÉ½É•Ì‘•°Á•É¥›¥É¥¼¸€¨¼)Ù½¥UMIPÉ}%IE!…¹‘±•È¡Ù½¥¤)ì(€€€!1}UIQ}%IE!…¹‘±•È ™Õ…ÉĞÈ¤ì)ô((¼¨°5¥ÉÕ±…È…ÑÕ…±¥é„9QHì!0…Ñ¥•¹‘”ÍÕÌ%ID‘”µ¥Ñ…ä™¥¸¸€¨¼)Ù½¥5Å}MÑÉ•…´Õ}%IE!…¹‘±•È¡Ù½¥¤)ì(€€€!1}5}%IE!…¹‘±•È ™Õ…ÉÑ}‘µ„¤ì)ô((¼¨M¤!0…‰½ÉÑ„±„É••Á§Í¸Á½È•ÉÉ½È°¥¹Ñ•¹Ñ„¥¹¥¥…È‘”¹Õ•Ù¼•°…¹¥±±¼¸€¨¼)Ù½¥!1}UIQ}ÉÉ½É…±±‰…¬¡UIQ}!…¹‘±•QåÁ••˜€©¡…¹‘±”¤)ì(€€€¥˜€ ¡¡…¹‘±”´ù%¹ÍÑ…¹”€ôôUMIPÈ¤€˜˜€¡¡…¹‘±”´ùIáMÑ…Ñ”€ôô!1}UIQ}MQQ}Id¤¤ì(€€€€€€€€¡Ù½¥¥!1}UIQ}I••¥Ù•}5¡¡…¹‘±”°Õ…ÉÑ}Éá}‰Õ™™•È°Í¥é•½˜¡Õ…ÉÑ}Éá}‰Õ™™•È¤¤ì(€€€ô)ô((¼¨%¹¥¥…±¥é„UIP°AÄÈäMMÄÌÀØì¥¹™½Éµ„Í¤±„Á…¹Ñ…±±„¹¼É•ÍÁ½¹‘”¸€¨¼)Ù½¥…ÁÁ}¥¹¥Ğ¡Ù½¥¤)ì(€€€½¹™¥ÕÉ•}Õ…ÉĞ ¤ì(€€€½¹™¥ÕÉ•}±•‘}‘…Ñ…}Á¥¸ ¤ì(€€€½¹™¥ÕÉ•}½±•‘}¤ÉŒ ¤ì((€€€Õ…ÉÑ}Í•¹ ‰AÉÕ•‰„]LÈàÄÉèAÄÈ€´ø%8°Õ…ÑÉ¼Á¥á•±•Ì°‰É¥±±¼¥¹¥¥…°€ÌÈ¼ÈÔÔ¹qÉq¸ˆ¤ì(€€€¥˜€¡½±•‘}¥¹¥Ğ ¤¤Õ…ÉÑ}Í•¹ ‰=1MMÄÌÀØ‘•Ñ•Ñ…‘„•¸$É€¡Aà½Aä¤¹qÉq¸ˆ¤ì(€€€•±Í”Õ…ÉÑ}Í•¹ ‰=1¹¼É•ÍÁ½¹‘”•¸€ÁàÍ¼ÁàÍìÉ•Ù¥Í„Y½9½M0½M¹qÉq¸ˆ¤ì(€€€ÁÉ¥¹Ñ}¡•±À ¤ì(€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì)ô((¼¨Ñ¥•¹‘”‰åÑ•ÌÉ•¥‰¥‘½ÌÁ½È5ä•¹Ûµ„±½Ì¹Õ•Ù½Ì½±½É•ÌÁ½ÈAÄÈ¸€¨¼)Ù½¥…ÁÁ}±½½À¡Ù½¥¤)ì(€€€€¼¨9QH¥¹‘¥„×…¹Ñ½Ì‰åÑ•Ì™…±Ñ…¸ì…Ï´Í”…±Õ±„•°ƒµ¹‘¥”•ÍÉ¥Ñ¼Á½È5¸€¨¼(€€€Õ¥¹ĞÄÙ}ĞİÉ¥Ñ•}¥¹‘•à€ô€¡Õ¥¹ĞÄÙ}Ğ¤¡UIQ}Ia}EUU}M%i€´(€€€€€€€€€€€€€€€€€€€€€€€€€}}!1}5}Q}=U9QH¡Õ…ÉĞÈ¹¡‘µ…Éà¤¤ì(€€€İÉ¥Ñ•}¥¹‘•à€˜ô€¡UIQ}Ia}EUU}M%i€´€ÅT¤ì(€€€İ¡¥±”€¡Õ…ÉÑ}Éá}Ñ…¥°€„ôİÉ¥Ñ•}¥¹‘•à¤ì(€€€€€€€Õ¥¹Ğá}ĞÙ…±Õ”€ôÕ…ÉÑ}Éá}‰Õ™™•ÉmÕ…ÉÑ}Éá}Ñ…¥±tì(€€€€€€€Õ…ÉÑ}Éá}Ñ…¥°€ô€¡Õ¥¹ĞÄÙ}Ğ¤ ¡Õ…ÉÑ}Éá}Ñ…¥°€¬€ÅT¤€˜(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡UIQ}Ia}EUU}M%i€´€ÅT¤¤ì(€€€€€€€ÁÉ½•ÍÍ}Õ…ÉÑ}‰åÑ”¡Ù…±Õ”¤ì(€€€ô(€€€Í•¹‘}İÌÈàÄÉ}™É…µ” ¤ì)ô
+/* Prueba independiente de una tira WS2812B de cuatro pÃ­xeles. */
+#include "app.h"
+#include "stm32f4xx_hal.h"
+#include "system.h"
+
+#include <stdio.h>
+#include <string.h>
+
+#define UART_BAUD             115200U
+#define UART_RX_QUEUE_SIZE    128U
+#define UART_LINE_SIZE        64U
+#define UART_TIMEOUT_MS       100U
+#define OLED_WIDTH            128U
+#define OLED_HEIGHT           64U
+#define OLED_BYTES            (OLED_WIDTH * OLED_HEIGHT / 8U)
+
+#define WS2812_LED_COUNT      4U
+#define WS2812_BITS_PER_LED   24U
+#define WS2812_DATA_PIN       GPIO_PIN_12
+#define WS2812_T0H_CYCLES     35U
+#define WS2812_T1H_CYCLES     70U
+#define WS2812_BIT_CYCLES     130U
+
+/* USART2 recibe por DMA; PB12 transmite los pulsos temporizados del WS2812B. */
+static DMA_HandleTypeDef uart_dma;
+static UART_HandleTypeDef uart2;
+static I2C_HandleTypeDef i2c1;
+static uint8_t oled_address;
+static uint8_t oled_framebuffer[OLED_BYTES];
+
+/* Los valores se guardan como RGB; la tira recibe los bytes en orden GRB. */
+static uint8_t red = 0U;
+static uint8_t green = 0U;
+static uint8_t blue = 0U;
+static uint8_t brightness = 32U; /* Inicio tenue para limitar la corriente de prueba. */
+static uint8_t frame_pending = 1U;
+
+/* DMA recibe en un anillo; app_loop lee los bytes sin frenar USART2. */
+static uint8_t uart_rx_buffer[UART_RX_QUEUE_SIZE];
+static uint16_t uart_rx_tail;
+static char command_line[UART_LINE_SIZE];
+static uint16_t command_length;
+static uint8_t command_too_long;
+static uint8_t ignore_lf_after_cr;
+
+/* La funciÃ³n se define despuÃ©s de los helpers grÃ¡ficos del SSD1306. */
+static void oled_show_color(void);
+
+/* EnvÃ­a texto a picocom o al monitor serial, sin enviar el NUL final. */
+static void uart_send(const char *text)
+{
+    (void)HAL_UART_Transmit(&uart2, (uint8_t *)text,
+                            (uint16_t)strlen(text), UART_TIMEOUT_MS);
+}
+
+/* Espera hasta un ciclo DWT; evita que una interrupciÃ³n alargue un pulso. */
+static inline __attribute__((always_inline, optimize("O2")))
+void wait_until_cycle(uint32_t deadline)
+{
+    while ((int32_t)(DWT->CYCCNT - deadline) < 0) { }
+}
+
+/* Emite un bit WS2812B con tiempos medidos en ciclos del nÃºcleo de 100 MHz. */
+static inline __attribute__((always_inline, optimize("O2")))
+void send_ws2812_bit(uint8_t one)
+{
+    GPIOB->BSRR = WS2812_DATA_PIN; /* Flanco ascendente: empieza el bit. */
+    uint32_t start = DWT->CYCCNT;
+    uint32_t high_cycles = one ? WS2812_T1H_CYCLES : WS2812_T0H_CYCLES;
+    wait_until_cycle(start + high_cycles);
+    GPIOB->BSRR = (uint32_t)WS2812_DATA_PIN << 16U; /* Fin del pulso alto. */
+    wait_until_cycle(start + WS2812_BIT_CYCLES);
+}
+
+/* EnvÃ­a un byte de mayor a menor bit, como requiere el protocolo de la tira. */
+static __attribute__((optimize("O2"))) void send_ws2812_byte(uint8_t value)
+{
+    for (int8_t bit = 7; bit >= 0; --bit) {
+        send_ws2812_bit((uint8_t)((value >> bit) & 1U));
+    }
+}
+
+/* Configura PB12 como GPIO y activa el contador de ciclos DWT para los pulsos. */
+static void configure_led_data_pin(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    gpio.Pin = WS2812_DATA_PIN;
+    gpio.Mode = GPIO_MODE_OUTPUT_PP;
+    gpio.Pull = GPIO_NOPULL;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    HAL_GPIO_Init(GPIOB, &gpio);
+    HAL_GPIO_WritePin(GPIOB, WS2812_DATA_PIN, GPIO_PIN_RESET);
+
+    CoreDebug->DEMCR |= CoreDebug_DEMCR_TRCENA_Msk;
+    DWT->CYCCNT = 0U;
+    DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;
+}
+
+/* EnvÃ­a los cuatro colores y deja DATA bajo >280 us para enclavar el frame. */
+static void send_ws2812_frame(void)
+{
+    if (frame_pending == 0U) return;
+    frame_pending = 0U;
+    uint8_t scaled_red = (uint8_t)(((uint16_t)red * brightness) / 255U);
+    uint8_t scaled_green = (uint8_t)(((uint16_t)green * brightness) / 255U);
+    uint8_t scaled_blue = (uint8_t)(((uint16_t)blue * brightness) / 255U);
+
+    /* 96 bits duran unos 125 us; se evitan interrupciones durante sus pulsos. */
+    __disable_irq();
+    for (uint8_t pixel = 0U; pixel < WS2812_LED_COUNT; ++pixel) {
+        send_ws2812_byte(scaled_green); /* La tira espera el orden GRB. */
+        send_ws2812_byte(scaled_red);
+        send_ws2812_byte(scaled_blue);
+    }
+    GPIOB->BSRR = (uint32_t)WS2812_DATA_PIN << 16U; /* Mantiene la lÃ­nea en bajo. */
+    __enable_irq();
+
+    HAL_Delay(1U); /* >280 us de bajo para que WS2812B copie el nuevo color. */
+    if (oled_address != 0U) oled_show_color();
+}
+
+/* Configura I2C1 en PB8/PB9 para la pantalla SSD1306. */
+static void configure_oled_i2c(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    __HAL_RCC_I2C1_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_8 | GPIO_PIN_9;
+    gpio.Mode = GPIO_MODE_AF_OD;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF4_I2C1;
+    HAL_GPIO_Init(GPIOB, &gpio);
+
+    i2c1.Instance = I2C1;
+    i2c1.Init.ClockSpeed = 400000U;
+    i2c1.Init.DutyCycle = I2C_DUTYCYCLE_2;
+    i2c1.Init.OwnAddress1 = 0U;
+    i2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+    i2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+    i2c1.Init.OwnAddress2 = 0U;
+    i2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+    i2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+    if (HAL_I2C_Init(&i2c1) != HAL_OK) Error_Handler();
+}
+
+/* El prefijo 0x00 indica SSD1306: el byte que sigue es un comando. */
+static HAL_StatusTypeDef oled_send_command(uint8_t command)
+{
+    uint8_t packet[2] = {0x00U, command};
+    return HAL_I2C_Master_Transmit(&i2c1, oled_address, packet,
+                                   sizeof(packet), UART_TIMEOUT_MS);
+}
+
+/* Busca la OLED en sus dos direcciones usuales y configura 128 x 64 pÃ­xeles. */
+static uint8_t oled_init(void)
+{
+    /* Cada par es comando/parÃ¡metro; 0x20,0x02 selecciona memoria por pÃ¡ginas. */
+    static const uint8_t commands[] = {
+        0xAE, 0xD5, 0x80, 0xA8, 0x3F, 0xD3, 0x00, 0x40, 0x8D, 0x14,
+        0x20, 0x02, 0xA1, 0xC8, 0xDA, 0x12, 0x81, 0x7F, 0xD9, 0xF1,
+        0xDB, 0x40, 0xA4, 0xA6, 0xAF
+    };
+    const uint8_t addresses[] = {0x3CU << 1, 0x3DU << 1};
+    oled_address = 0U;
+    for (uint8_t i = 0U; i < 2U; ++i) {
+        if (HAL_I2C_IsDeviceReady(&i2c1, addresses[i], 2U, 20U) == HAL_OK) {
+            oled_address = addresses[i];
+            break;
+        }
+    }
+    if (oled_address == 0U) return 0U;
+    for (uint8_t i = 0U; i < sizeof(commands); ++i) {
+        if (oled_send_command(commands[i]) != HAL_OK) {
+            oled_address = 0U;
+            return 0U;
+        }
+    }
+    return 1U;
+}
+
+/* Dibuja los dÃ­gitos y etiquetas RGB/L que usamos para estado y brillo. */
+static void oled_glyph(char character, uint8_t *columns)
+{
+    static const uint8_t digits[10][5] = {
+        {0x3E,0x51,0x49,0x45,0x3E}, {0x00,0x42,0x7F,0x40,0x00},
+        {0x42,0x61,0x51,0x49,0x46}, {0x21,0x41,0x45,0x4B,0x31},
+        {0x18,0x14,0x12,0x7F,0x10}, {0x27,0x45,0x45,0x45,0x39},
+        {0x3C,0x4A,0x49,0x49,0x30}, {0x01,0x71,0x09,0x05,0x03},
+        {0x36,0x49,0x49,0x49,0x36}, {0x06,0x49,0x49,0x29,0x1E}
+    };
+    static const uint8_t r_letter[5] = {0x7F,0x09,0x19,0x29,0x46};
+    static const uint8_t g_letter[5] = {0x3E,0x41,0x49,0x49,0x7A};
+    static const uint8_t b_letter[5] = {0x7F,0x49,0x49,0x49,0x36};
+    static const uint8_t l_letter[5] = {0x7F,0x40,0x40,0x40,0x40};
+    static const uint8_t colon[5] = {0x00,0x36,0x36,0x00,0x00};
+    memset(columns, 0, 5U); /* Espacio u otro carÃ¡cter: cinco columnas apagadas. */
+    if (character >= '0' && character <= '9') {
+        memcpy(columns, digits[character - '0'], 5U);
+    } else if (character == 'R') memcpy(columns, r_letter, 5U);
+    else if (character == 'G') memcpy(columns, g_letter, 5U);
+    else if (character == 'B') memcpy(columns, b_letter, 5U);
+    else if (character == 'L') memcpy(columns, l_letter, 5U);
+    else if (character == ':') memcpy(columns, colon, 5U);
+}
+
+/* Pinta una lÃ­nea de texto 5x7; cada bit representa un pÃ­xel encendido. */
+static void oled_draw_text(uint8_t x, uint8_t y, const char *text)
+{
+    while (*text != '\0' && x <= OLED_WIDTH - 6U) {
+        uint8_t columns[5];
+        oled_glyph(*text++, columns);
+        for (uint8_t column = 0U; column < 5U; ++column) {
+            for (uint8_t row = 0U; row < 7U; ++row) {
+                if ((columns[column] & (1U << row)) != 0U) {
+                    uint8_t pixel_y = (uint8_t)(y + row);
+                    uint16_t index = (uint16_t)(pixel_y / 8U) * OLED_WIDTH + x + column;
+                    oled_framebuffer[index] |= (uint8_t)(1U << (pixel_y % 8U));
+                }
+            }
+        }
+        x += 6U;
+    }
+}
+
+/* EnvÃ­a las ocho pÃ¡ginas de 128 bytes que forman la imagen 128 x 64. */
+static void oled_flush(void)
+{
+    uint8_t packet[OLED_WIDTH + 1U];
+    packet[0] = 0x40U; /* Este 0x40 es control I2C de datos, no comando SSD1306. */
+    for (uint8_t page = 0U; page < 8U; ++page) {
+        if (oled_send_command((uint8_t)(0xB0U | page)) != HAL_OK ||
+            oled_send_command(0x00U) != HAL_OK ||
+            oled_send_command(0x10U) != HAL_OK) return;
+        memcpy(&packet[1], &oled_framebuffer[(uint16_t)page * OLED_WIDTH], OLED_WIDTH);
+        if (HAL_I2C_Master_Transmit(&i2c1, oled_address, packet,
+                                    sizeof(packet), UART_TIMEOUT_MS) != HAL_OK) return;
+    }
+}
+
+/* Muestra las cuatro salidas RGB y el brillo actual en la OLED. */
+static void oled_show_color(void)
+{
+    char line[8];
+    memset(oled_framebuffer, 0, sizeof(oled_framebuffer));
+    (void)snprintf(line, sizeof(line), "R:%3u", red);
+    oled_draw_text(8U, 0U, line);
+    (void)snprintf(line, sizeof(line), "G:%3u", green);
+    oled_draw_text(8U, 16U, line);
+    (void)snprintf(line, sizeof(line), "B:%3u", blue);
+    oled_draw_text(8U, 32U, line);
+    (void)snprintf(line, sizeof(line), "L:%3u", brightness);
+    oled_draw_text(8U, 48U, line);
+    oled_flush();
+}
+
+/* Configura DMA1 Stream5/Channel4 como receptor circular de USART2. */
+static void configure_uart_dma(void)
+{
+    __HAL_RCC_DMA1_CLK_ENABLE();
+    uart_dma.Instance = DMA1_Stream5;
+    uart_dma.Init.Channel = DMA_CHANNEL_4;
+    uart_dma.Init.Direction = DMA_PERIPH_TO_MEMORY;
+    uart_dma.Init.PeriphInc = DMA_PINC_DISABLE;
+    uart_dma.Init.MemInc = DMA_MINC_ENABLE;
+    uart_dma.Init.PeriphDataAlignment = DMA_PDATAALIGN_BYTE;
+    uart_dma.Init.MemDataAlignment = DMA_MDATAALIGN_BYTE;
+    uart_dma.Init.Mode = DMA_CIRCULAR;
+    uart_dma.Init.Priority = DMA_PRIORITY_HIGH;
+    uart_dma.Init.FIFOMode = DMA_FIFOMODE_DISABLE;
+    if (HAL_DMA_Init(&uart_dma) != HAL_OK) Error_Handler();
+
+    /* Asocia este DMA al canal de recepciÃ³n de USART2. */
+    __HAL_LINKDMA(&uart2, hdmarx, uart_dma);
+    HAL_NVIC_SetPriority(DMA1_Stream5_IRQn, 5U, 0U);
+    HAL_NVIC_EnableIRQ(DMA1_Stream5_IRQn);
+    if (HAL_UART_Receive_DMA(&uart2, uart_rx_buffer,
+                             sizeof(uart_rx_buffer)) != HAL_OK) Error_Handler();
+}
+
+/* Activa USART2 TX/RX por PA2/PA3 para aceptar comandos terminados en Enter. */
+static void configure_uart(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    __HAL_RCC_USART2_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_2 | GPIO_PIN_3;
+    gpio.Mode = GPIO_MODE_AF_PP;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF7_USART2;
+    HAL_GPIO_Init(GPIOA, &gpio);
+
+    uart2.Instance = USART2;
+    uart2.Init.BaudRate = UART_BAUD;
+    uart2.Init.WordLength = UART_WORDLENGTH_8B;
+    uart2.Init.StopBits = UART_STOPBITS_1;
+    uart2.Init.Parity = UART_PARITY_NONE;
+    uart2.Init.Mode = UART_MODE_TX_RX;
+    uart2.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+    uart2.Init.OverSampling = UART_OVERSAMPLING_16;
+    HAL_NVIC_SetPriority(USART2_IRQn, 5U, 0U);
+    HAL_NVIC_EnableIRQ(USART2_IRQn);
+    if (HAL_UART_Init(&uart2) != HAL_OK) Error_Handler();
+    configure_uart_dma();
+}
+
+/* Lista los comandos disponibles para controlar los cuatro LED direccionables. */
+static void print_help(void)
+{
+    uart_send("Comandos (Enter ejecuta):\r\n"
+              "  rgb R G B       Define color base (cada valor 0..255).\r\n"
+              "  brightness N    Ajusta brillo global (0..255).\r\n"
+              "  off             Apaga los cuatro pixeles.\r\n"
+              "  status          Muestra color, brillo y cantidad de pixeles.\r\n"
+              "  help            Muestra esta ayuda.\r\n");
+}
+
+/* Informa el color RGB pedido; al cable se transmite en orden GRB. */
+static void print_status(void)
+{
+    char message[96];
+    (void)snprintf(message, sizeof(message),
+                   "WS2812B: LEDs=%u RGB=(%u,%u,%u) brillo=%u/255 PB12=DIN\r\n",
+                   WS2812_LED_COUNT, red, green, blue, brightness);
+    uart_send(message);
+}
+
+/* Marca que hay una imagen nueva para transmitir al terminar el DMA activo. */
+static void request_frame_update(void)
+{
+    frame_pending = 1U;
+}
+
+/* Interpreta help/status/rgb/brightness/off y valida los lÃ­mites de cada color. */
+static void execute_command(void)
+{
+    unsigned int r, g, b, value;
+    char extra;
+
+    if (command_too_long != 0U) {
+        uart_send("Error: comando demasiado largo.\r\n");
+    } else if (command_length == 0U) {
+        /* Una lÃ­nea vacÃ­a solo presenta de nuevo el prompt. */
+    } else if ((strcmp(command_line, "help") == 0) ||
+               (strcmp(command_line, "?") == 0)) {
+        print_help();
+    } else if (strcmp(command_line, "status") == 0) {
+        print_status();
+    } else if (strcmp(command_line, "off") == 0) {
+        red = green = blue = 0U;
+        request_frame_update();
+        uart_send("ok: pixeles apagados\r\n");
+    } else if ((sscanf(command_line, "rgb %u %u %u %c", &r, &g, &b, &extra) == 3) &&
+               (r <= 255U) && (g <= 255U) && (b <= 255U)) {
+        red = (uint8_t)r;
+        green = (uint8_t)g;
+        blue = (uint8_t)b;
+        request_frame_update();
+        uart_send("ok: color RGB aplicado\r\n");
+    } else if ((sscanf(command_line, "brightness %u %c", &value, &extra) == 1) &&
+               (value <= 255U)) {
+        brightness = (uint8_t)value;
+        request_frame_update();
+        uart_send("ok: brillo actualizado\r\n");
+    } else {
+        uart_send("Comando invalido; escribe help.\r\n");
+    }
+
+    command_length = 0U;
+    command_too_long = 0U;
+    command_line[0] = '\0';
+    uart_send("> ");
+}
+
+/* Hace eco local y forma una orden cuando picocom envÃ­a Enter. */
+static void process_uart_byte(uint8_t value)
+{
+    if ((value == '\n') && (ignore_lf_after_cr != 0U)) {
+        ignore_lf_after_cr = 0U;
+        return;
+    }
+    if ((value == '\r') || (value == '\n')) {
+        ignore_lf_after_cr = (value == '\r');
+        uart_send("\r\n");
+        command_line[command_length] = '\0';
+        execute_command();
+        return;
+    }
+
+    ignore_lf_after_cr = 0U;
+    (void)HAL_UART_Transmit(&uart2, &value, 1U, UART_TIMEOUT_MS);
+    if (command_length < UART_LINE_SIZE - 1U) {
+        command_line[command_length++] = (char)value;
+    } else {
+        command_too_long = 1U;
+    }
+}
+
+/* USART2 IRQ deja que HAL atienda errores del perifÃ©rico. */
+void USART2_IRQHandler(void)
+{
+    HAL_UART_IRQHandler(&uart2);
+}
+
+/* El DMA circular actualiza NDTR; HAL atiende sus IRQ de mitad y fin. */
+void DMA1_Stream5_IRQHandler(void)
+{
+    HAL_DMA_IRQHandler(&uart_dma);
+}
+
+/* Si HAL aborta la recepciÃ³n por error, intenta iniciar de nuevo el anillo. */
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *handle)
+{
+    if ((handle->Instance == USART2) && (handle->RxState == HAL_UART_STATE_READY)) {
+        (void)HAL_UART_Receive_DMA(handle, uart_rx_buffer, sizeof(uart_rx_buffer));
+    }
+}
+
+/* Inicializa UART, PB12 y SSD1306; informa si la pantalla no responde. */
+void app_init(void)
+{
+    configure_uart();
+    configure_led_data_pin();
+    configure_oled_i2c();
+
+    uart_send("Prueba WS2812B: PB12 -> DIN, cuatro pixeles, brillo inicial 32/255.\r\n");
+    if (oled_init()) uart_send("OLED SSD1306 detectada en I2C (PB8/PB9).\r\n");
+    else uart_send("OLED no responde en 0x3C/0x3D; revisa VCC/GND/SCL/SDA.\r\n");
+    print_help();
+    uart_send("> ");
+}
+
+/* Atiende bytes recibidos por DMA y envÃ­a los nuevos colores por PB12. */
+void app_loop(void)
+{
+    /* NDTR indica cuÃ¡ntos bytes faltan; asÃ­ se calcula el Ã­ndice escrito por DMA. */
+    uint16_t write_index = (uint16_t)(UART_RX_QUEUE_SIZE -
+                          __HAL_DMA_GET_COUNTER(uart2.hdmarx));
+    write_index &= (UART_RX_QUEUE_SIZE - 1U);
+    while (uart_rx_tail != write_index) {
+        uint8_t value = uart_rx_buffer[uart_rx_tail];
+        uart_rx_tail = (uint16_t)((uart_rx_tail + 1U) &
+                                  (UART_RX_QUEUE_SIZE - 1U));
+        process_uart_byte(value);
+    }
+    send_ws2812_frame();
+}

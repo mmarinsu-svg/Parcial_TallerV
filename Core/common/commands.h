@@ -1,1 +1,22 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜=559M} (‘•™¥¹”=559M} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø()ÑåÁ•‘•˜Ù½¥€ ©½µµ…¹‘}Í•¹‘}™¸¤¡½¹ÍĞ¡…È€©Ñ•áĞ¤ì€¼½ÁÕ¹Ñ•É¼„™Õ¹§Í¸ÅÕ”•¹Ûµ„Ñ•áÑ¼‘”É•ÍÁÕ•ÍÑ„°ÕÍ…‘¼Á…É„•¹Ù¥…ÈÉ•ÍÁÕ•ÍÑ…Ì„±„½¹Í½±„Í•É¥…°((¼¨I•¥¹¥¥„±„Á…¹Ñ…±±„Í•±•¥½¹…‘„ä±½Ìƒé±Ñ¥µ½ÌÙ…±½É•Ì‘•°©½åÍÑ¥¬¸€¨¼)Ù½¥½µµ…¹‘Í}¥¹¥Ğ¡Ù½¥¤ì((¼¨%µÁÉ¥µ”…åÕ‘„½•ÍÑ…‘¼¼•©•ÕÑ„Õ¹„³µ¹•„É•¥‰¥‘„Á½È±„½¹Í½±„UIP¸€¨¼)Ù½¥½µµ…¹‘Í}ÁÉ¥¹Ñ}¡•±À¡½µµ…¹‘}Í•¹‘}™¸Í•¹¤ì€¼½¥µÁÉ¥µ”±…Ì¥¹ÍÑÉÕ¥½¹•Ì‘”ÕÍ¼‘”±„…Á±¥…§Í¸•¸±„½¹Í½±„Í•É¥…°)Ù½¥½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡½µµ…¹‘}Í•¹‘}™¸Í•¹¤ì€¼½¥µÁÉ¥µ”•°•ÍÑ…‘¼…ÑÕ…°‘”±„…Á±¥…§Í¸°¥¹±Õå•¹‘¼±„Á½Í¥§Í¸‘•°©½åÍÑ¥¬ä•°•ÍÑ…‘¼‘”±½Ì1Ì]LÈàÄÉ•¸±„½¹Í½±„Í•É¥…°)Ù½¥½µµ…¹‘Í}•á•ÕÑ”¡½¹ÍĞ¡…È€©±¥¹”°½µµ…¹‘}Í•¹‘}™¸Í•¹¤ì€¼½•©•ÕÑ„Õ¸½µ…¹‘¼É•¥‰¥‘¼Á½È±„½¹Í½±„Í•É¥…°°¥¹Ñ•ÉÁÉ•Ñ…¹‘¼±„³µ¹•„‘”Ñ•áÑ¼ä±±…µ…¹‘¼„±„™Õ¹§Í¸½ÉÉ•ÍÁ½¹‘¥•¹Ñ”Á…É„É•…±¥é…È±„…§Í¸‘•Í•…‘„)½¹ÍĞ¡…È€©½µµ…¹‘Í}å±•}µ½‘”¡Ù½¥¤ì€¼½…µ‰¥„•°µ½‘¼‘”½Á•É…§Í¸‘”±„…Á±¥…§Í¸°…±Ñ•É¹…¹‘¼•¹ÑÉ”‘¥™•É•¹Ñ•Ìµ½‘½Ì‘”½¹ÑÉ½°‘”±½Ì1Ì]LÈàÄÉä‘•Ù½±Ù¥•¹‘¼Õ¹„…‘•¹„ÅÕ”¥¹‘¥„•°µ½‘¼…ÑÕ…°((¼¨1„…ÁÀ±±…µ„•ÍÑ…Ì™Õ¹¥½¹•Ì…°±••Èä…°¥¹¥¥…È±„=1¸€¨¼)Ù½¥½µµ…¹‘Í}ÕÁ‘…Ñ•}©½åÍÑ¥¬¡Õ¥¹ĞÄÙ}Ğà°Õ¥¹ĞÄÙ}Ğä¤ì)Ù½¥½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä¡Ù½¥¤ì)Ù½¥½µµ…¹‘Í}Á•É¥½‘¥}ÕÁ‘…Ñ”¡Ù½¥¤ì((•¹‘¥˜
+#ifndef COMMANDS_H
+#define COMMANDS_H
+
+#include <stdint.h>
+
+typedef void (*command_send_fn)(const char *text); //puntero a funciÃ³n que envÃ­a texto de respuesta, usado para enviar respuestas a la consola serial
+
+/* Reinicia la pantalla seleccionada y los Ãºltimos valores del joystick. */
+void commands_init(void);
+
+/* Imprime ayuda/estado o ejecuta una lÃ­nea recibida por la consola UART. */
+void commands_print_help(command_send_fn send); //imprime las instrucciones de uso de la aplicaciÃ³n en la consola serial
+void commands_print_status(command_send_fn send); //imprime el estado actual de la aplicaciÃ³n, incluyendo la posiciÃ³n del joystick y el estado de los LEDs WS2812B en la consola serial
+void commands_execute(const char *line, command_send_fn send); //ejecuta un comando recibido por la consola serial, interpretando la lÃ­nea de texto y llamando a la funciÃ³n correspondiente para realizar la acciÃ³n deseada
+const char *commands_cycle_mode(void); //cambia el modo de operaciÃ³n de la aplicaciÃ³n, alternando entre diferentes modos de control de los LEDs WS2812B y devolviendo una cadena que indica el modo actual
+
+/* La app llama estas funciones al leer ADC y al iniciar la OLED. */
+void commands_update_joystick(uint16_t x, uint16_t y);
+void commands_refresh_display(void);
+void commands_periodic_update(void);
+
+#endif

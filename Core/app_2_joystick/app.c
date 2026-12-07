@@ -1,1 +1,267 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¼¨1•”•°©½åÍÑ¥¬äµÕ•ÍÑÉ„`½dÁ½ÈUIPä•¸Õ¹„=1MMÄÌÀØ¸€¨¼(¥¹±Õ‘”€‰…ÁÀ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ((¥¹±Õ‘”€ñÍÑ‘¥¼¹ ø(¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø((‘•™¥¹”IA=IQ}AI%=}5L€ÈÔÁT(‘•™¥¹”UIQ}	U€ÄÄÔÈÀÁT(‘•™¥¹”=1}]%Q €ÄÈáT(‘•™¥¹”=1}!%!P€ØÑT(‘•™¥¹”=1}	eQL€¡=1}]%Q €¨=1}!%!P€¼€áT¤()ÍÑ…Ñ¥Œ}!…¹‘±•QåÁ••˜…‘ŒÄì)ÍÑ…Ñ¥ŒUIQ}!…¹‘±•QåÁ••˜Õ…ÉÐÈì)ÍÑ…Ñ¥Œ$É}!…¹‘±•QåÁ••˜¤ÉŒÄì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}Ð½±•‘}…‘‘É•ÍÌì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}Ð™É…µ•‰Õ™™•Ém=1}	eQMtì((¼¨¹Ûµ„Õ¹„…‘•¹„½µÁ±•Ñ„„Á¥½½´¼…°µ½¹¥Ñ½ÈÍ•É¥…°‘”YL½‘”¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}Í•¹¡½¹ÍÐ¡…È€©Ñ•áÐ¤)ì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ð ™Õ…ÉÐÈ°€¡½¹ÍÐÕ¥¹Ðá}Ð€¨¥Ñ•áÐ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¥¹ÐÄÙ}Ð¥ÍÑÉ±•¸¡Ñ•áÐ¤°€ÄÀÁT¤ì)ô((¼¨½¹™¥ÕÉ„AÀäAÄ½µ¼•¹ÑÉ…‘…Ì‘”€ÄÈ‰¥ÑÌ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥…‘}¥¹¥Ð¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€}}!1}I}Å}1-}9	1 ¤ì((€€€Á¥¼¹A¥¸€ôA%=}A%9|ÀðA%=}A%9|Äì(€€€Á¥¼¹5½‘”€ôA%=}5=}91=ì(€€€Á¥¼¹AÕ±°€ôA%=}9=AU10ì(€€€!1}A%=}%¹¥Ð¡A%=°€™Á¥¼¤ì((€€€…‘ŒÄ¹%¹ÍÑ…¹”€ôÄì(€€€…‘ŒÄ¹%¹¥Ð¹±½­AÉ•Í…±•È€ô}1=-}Me9}A1-}%XÐì(€€€…‘ŒÄ¹%¹¥Ð¹I•Í½±ÕÑ¥½¸€ô}IM=1UQ%=9|ÄÉì(€€€…‘ŒÄ¹%¹¥Ð¹M…¹½¹Ù5½‘”€ô%M	1ì(€€€…‘ŒÄ¹%¹¥Ð¹½¹Ñ¥¹Õ½ÕÍ½¹Ù5½‘”€ô%M	1ì(€€€…‘ŒÄ¹%¹¥Ð¹¥Í½¹Ñ¥¹Õ½ÕÍ½¹Ù5½‘”€ô%M	1ì(€€€…‘ŒÄ¹%¹¥Ð¹áÑ•É¹…±QÉ¥½¹Ù‘”€ô}aQI91QI%=9Y}9=9ì(€€€…‘ŒÄ¹%¹¥Ð¹áÑ•É¹…±QÉ¥½¹Ø€ô}M=Q]I}MQIPì(€€€…‘ŒÄ¹%¹¥Ð¹…Ñ…±¥¸€ô}Q1%9}I%!Pì(€€€…‘ŒÄ¹%¹¥Ð¹9‰É=™½¹Ù•ÉÍ¥½¸€ô€ÅTì(€€€…‘ŒÄ¹%¹¥Ð¹5½¹Ñ¥¹Õ½ÕÍI•ÅÕ•ÍÑÌ€ô%M	1ì(€€€…‘ŒÄ¹%¹¥Ð¹=M•±•Ñ¥½¸€ô}=}M%91}=9Xì(€€€¥˜€¡!1}}%¹¥Ð ™…‘ŒÄ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨1•”Õ¸…¹…°ä‘•ÙÕ•±Ù”Õ¸Ù…±½È•¹ÑÉ”€Àä€ÐÀäÔ¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹ÐÄÙ}Ð…‘}É•…¡Õ¥¹ÐÌÉ}Ð¡…¹¹•°¤)ì(€€€}¡…¹¹•±½¹™QåÁ••˜½¹™¥œ€ôìÁôì(€€€½¹™¥œ¹¡…¹¹•°€ô¡…¹¹•°ì(€€€½¹™¥œ¹I…¹¬€ô€ÅTì(€€€½¹™¥œ¹M…µÁ±¥¹Q¥µ”€ô}M5A1Q%5|àÑe1Lì(€€€¥˜€¡!1}}½¹™¥¡…¹¹•° ™…‘ŒÄ°€™½¹™¥œ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì(€€€¥˜€¡!1}}MÑ…ÉÐ ™…‘ŒÄ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì(€€€¥˜€¡!1}}A½±±½É½¹Ù•ÉÍ¥½¸ ™…‘ŒÄ°€ÈÁT¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì(€€€Õ¥¹ÐÄÙ}ÐÙ…±Õ”€ô€¡Õ¥¹ÐÄÙ}Ð¥!1}}•ÑY…±Õ” ™…‘ŒÄ¤ì(€€€€¡Ù½¥¥!1}}MÑ½À ™…‘ŒÄ¤ì(€€€É•ÑÕÉ¸Ù…±Õ”ì)ô((¼¨UMIPÈÑÉ…¹Íµ¥Ñ”Á½ÈAÈ„€ÄÄÔÈÀÀ‰…Õ‘¥½Ì°™½Éµ…Ñ¼€á8Ä¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}¥¹¥Ð¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}UMIPÉ}1-}9	1 ¤ì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|Èì(€€€Á¥¼¹5½‘”€ôA%=}5=}}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}Ý}UMIPÈì(€€€!1}A%=}%¹¥Ð¡A%=°€™Á¥¼¤ì((€€€Õ…ÉÐÈ¹%¹ÍÑ…¹”€ôUMIPÈì(€€€Õ…ÉÐÈ¹%¹¥Ð¹	…Õ‘I…Ñ”€ôUIQ}	Uì(€€€Õ…ÉÐÈ¹%¹¥Ð¹]½É‘1•¹Ñ €ôUIQ}]=I19Q!|áì(€€€Õ…ÉÐÈ¹%¹¥Ð¹MÑ½Á	¥ÑÌ€ôUIQ}MQ=A	%QM|Äì(€€€Õ…ÉÐÈ¹%¹¥Ð¹A…É¥Ñä€ôUIQ}AI%Qe}9=9ì(€€€Õ…ÉÐÈ¹%¹¥Ð¹5½‘”€ôUIQ}5=}Q`ì(€€€Õ…ÉÐÈ¹%¹¥Ð¹!Ý±½ÝÑ°€ôUIQ}!]=9QI=1}9=9ì(€€€Õ…ÉÐÈ¹%¹¥Ð¹=Ù•ÉM…µÁ±¥¹œ€ôUIQ}=YIM5A1%9|ÄØì(€€€¥˜€¡!1}UIQ}%¹¥Ð ™Õ…ÉÐÈ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨%¹¥¥„$ÉÄ•¸Aà½Aä€¡M0½M¤„€ÐÀÀ­!è¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥¤É}¥¹¥Ð¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=	}1-}9	1 ¤ì(€€€}}!1}I}$ÉÅ}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|àðA%=}A%9|äì(€€€Á¥¼¹5½‘”€ôA%=}5=}}=ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}Ñ}$ÉÄì(€€€!1}A%=}%¹¥Ð¡A%=°€™Á¥¼¤ì((€€€¤ÉŒÄ¹%¹ÍÑ…¹”€ô$ÉÄì(€€€¤ÉŒÄ¹%¹¥Ð¹±½­MÁ••€ô€ÐÀÀÀÀÁTì(€€€¤ÉŒÄ¹%¹¥Ð¹ÕÑåå±”€ô$É}UQee1|Èì(€€€¤ÉŒÄ¹%¹¥Ð¹=Ý¹‘‘É•ÍÌÄ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ð¹‘‘É•ÍÍ¥¹5½‘”€ô$É}IMM%95=|Ý	%Pì(€€€¤ÉŒÄ¹%¹¥Ð¹Õ…±‘‘É•ÍÍ5½‘”€ô$É}U1IMM}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ð¹=Ý¹‘‘É•ÍÌÈ€ô€ÁTì(€€€¤ÉŒÄ¹%¹¥Ð¹•¹•É…±…±±5½‘”€ô$É}9I111}%M	1ì(€€€¤ÉŒÄ¹%¹¥Ð¹9½MÑÉ•Ñ¡5½‘”€ô$É}9=MQIQ!}%M	1ì(€€€¥˜€¡!1}$É}%¹¥Ð ™¤ÉŒÄ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨¹Ûµ„Õ¸½µ…¹‘¼MMÄÌÀØì•°ÁÉ¥µ•È‰åÑ”€ÁàÀÀ¥¹‘¥„½¹ÑÉ½°‘”½µ…¹‘¼¸€¨¼)ÍÑ…Ñ¥Œ!1}MÑ…ÑÕÍQåÁ••˜½±•‘}½µµ…¹¡Õ¥¹Ðá}Ð½µµ…¹¤)ì(€€€Õ¥¹Ðá}ÐÁ…­•ÑlÉt€ôìÁàÀÁT°½µµ…¹‘ôì(€€€É•ÑÕÉ¸!1}$É}5…ÍÑ•É}QÉ…¹Íµ¥Ð ™¤ÉŒÄ°½±•‘}…‘‘É•ÍÌ°Á…­•Ð°€ÉT°€ÄÀÁT¤ì)ô((¼¨•Ñ•Ñ„±…Ì‘¥É•¥½¹•Ì$É½µÕ¹•Ì€ÁàÍä€ÁàÍ”¥¹¥¥…±¥é„•°Á…¹•°¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ðá}Ð½±•‘}¥¹¥Ð¡Ù½¥¤)ì(€€€€¼¨(€€€€€¨M•Õ•¹¥„‘”…ÉÉ…¹ÅÕ”MMÄÌÀØèÙ…É¥½Ì½µ…¹‘½ÌÙ…¸Í•Õ¥‘½Ì‘”Õ¸Á…Ë…µ•ÑÉ¼¸(€€€€€¨…‘„‰åÑ”Í”•¹Ûµ„½µ¼½µ…¹‘¼$É€¡ÁÉ•™¥©¼€ÁàÀÀ•¸½±•‘}½µµ…¹ ¤¤¸(€€€€€¨(€€€€€¨€Áá€€€€€€€€€€€€…Á…„±„¥µ…•¸µ¥•¹ÑÉ…Ì½¹™¥ÕÉ…µ½Ì•°½¹ÑÉ½±…‘½È¸(€€€€€¨€ÁáÔ°€ÁààÀ€€€€€€™¥©„É•±½¨½‘¥Ù¥Í½È¥¹Ñ•É¹¼‘”É•™É•Í¼‘•°Á…¹•°¸(€€€€€¨€Ááà°€ÁàÍ€€€€€€…Ñ¥Ù„€ØÐ™¥±…Ìè•°½¹ÑÉ½±…‘½ÈÉ•ÁÉ•Í•¹Ñ„€ØÐ½µ¼€ØÌ¸(€€€€€¨€ÁáÌ°€ÁàÀÀ€€€€€€‘•©„•°‘•ÍÁ±…é…µ¥•¹Ñ¼Ù•ÉÑ¥…°•¸•É¼¸(€€€€€¨€ÁàÐÀ€€€€€€€€€€€€Í•±•¥½¹„±„³µ¹•„¥¹¥¥…°•É¼€¡…Å×´•Ì½µ…¹‘¼°¹¼‘…Ñ¼$É¤¸(€€€€€¨€Áàá°€ÁàÄÐ€€€€€€¡…‰¥±¥Ñ„±„‰½µ‰„‘”…É„¥¹Ñ•É¹„‘”±„Á…¹Ñ…±±„¸(€€€€€¨€ÁàÈÀ°€ÁàÀÈ€€€€€€Í•±•¥½¹„‘¥É•¥½¹…µ¥•¹Ñ¼Á½ÈÃ…¥¹…Ì°ÕÍ…‘¼Á½È½±•‘}™±ÕÍ  ¤¸(€€€€€¨€ÁáÄä€Ááà€€€€€…©ÕÍÑ…¸•°Í•¹Ñ¥‘¼‘”½±Õµ¹…Ìä™¥±…Ì„±„½É¥•¹Ñ…§Í¸‘•°·Í‘Õ±¼¸(€€€€€¨€Áá°€ÁàÄÈ€€€€€€½¹™¥ÕÉ„±…ÌÍ…±¥‘…Ì=4Á…É„Õ¸Á…¹•°‘”€ÄÈàà€ØÐ¸(€€€€€¨€ÁààÄ°€ÁàÝ€€€€€€™¥©„•°½¹ÑÉ…ÍÑ”€ ÁàÝ‘”Õ¸É…¹¼‘”€ÁàÀÀ„€Áá¤¸(€€€€€¨€Ááä°€ÁáÄ€€€€€€½¹™¥ÕÉ„±½ÌÑ¥•µÁ½Ì•³¥ÑÉ¥½Ì‘”ÁÉ•…É„‘”Ãµá•±•Ì¸(€€€€€¨€Áá°€ÁàÐÀ€€€€€€™¥©„•°¹¥Ù•°‘”É•™•É•¹¥„•³¥ÑÉ¥„Y=5 ¸(€€€€€¨€ÁáÐ€€€€€€€€€€€€µÕ•ÍÑÉ„•°½¹Ñ•¹¥‘¼‘”±„µ•µ½É¥„Ë…™¥„°¹¼™Õ•Éé„Ñ½‘¼•¹•¹‘¥‘¼¸(€€€€€¨€ÁáØ€€€€€€€€€€€€ÕÍ„¥µ…•¸¹½Éµ…°è‰¥Ð•¹•¹‘¥‘¼É•ÁÉ•Í•¹Ñ„Ãµá•°•¹•¹‘¥‘¼¸(€€€€€¨€Áá€€€€€€€€€€€€•¹¥•¹‘”±„¥µ…•¸‘•ÍÁ×¥Ì‘”Ñ•Éµ¥¹…È±„½¹™¥ÕÉ…§Í¸¸(€€€€€¨(€€€€€¨1½ÌÙ…±½É•Ì€ÁààÀ°€ÁàÍ°•ÑŒ¸Í½¸Á…Ë…µ•ÑÉ½Ì‘”±½Ì½µ…¹‘½Ì…¹Ñ•É¥½É•Ìì(€€€€€¨¹¼Í½¸¥¹ÍÑÉÕ¥½¹•Ì¥¹‘•Á•¹‘¥•¹Ñ•Ì¸1„MMÄÌÀØÕ…É‘„±„¥µ…•¸•¸ÍÔ(€€€€€¨µ•µ½É¥„ä±„É•™É•Í„ì•°MQ4ÌÈÙÕ•±Ù”„•¹Ù¥…È±½ÌÃµá•±•Ì…‘„…ÑÕ…±¥é…§Í¸¸(€€€€€¨¼(€€€ÍÑ…Ñ¥Œ½¹ÍÐÕ¥¹Ðá}Ð¥¹¥Ñ}½µµ…¹‘Ímt€ôì(€€€€€€€€Áá°€ÁáÔ°€ÁààÀ°€Ááà°€ÁàÍ°€ÁáÌ°€ÁàÀÀ°€ÁàÐÀ°€Áàá°€ÁàÄÐ°(€€€€€€€€ÁàÈÀ°€ÁàÀÈ°€ÁáÄ°€Ááà°€Áá°€ÁàÄÈ°€ÁààÄ°€ÁàÝ°€Ááä°€ÁáÄ°(€€€€€€€€Áá°€ÁàÐÀ°€ÁáÐ°€ÁáØ°€Áá(€€€ôì(€€€½¹ÍÐÕ¥¹Ðá}Ð…¹‘¥‘…Ñ•Ímt€ôìÁàÍT€ðð€Ä°€ÁàÍT€ðð€Åôì(€€€½±•‘}…‘‘É•ÍÌ€ô€ÁTì(€€€™½È€¡Õ¥¹Ðá}Ð¤€ô€ÁTì¤€ð€ÉTì€¬­¤¤ì(€€€€€€€¥˜€¡!1}$É}%Í•Ù¥•I•…‘ä ™¤ÉŒÄ°…¹‘¥‘…Ñ•Ím¥t°€ÉT°€ÈÁT¤€ôô!1}=,¤ì(€€€€€€€€€€€½±•‘}…‘‘É•ÍÌ€ô…¹‘¥‘…Ñ•Ím¥tì(€€€€€€€€€€€‰É•…¬ì(€€€€€€€ô(€€€ô(€€€¥˜€¡½±•‘}…‘‘É•ÍÌ€ôô€ÁT¤É•ÑÕÉ¸€ÁTì(€€€™½È€¡Õ¥¹Ðá}Ð¤€ô€ÁTì¤€ðÍ¥é•½˜¡¥¹¥Ñ}½µµ…¹‘Ì¤ì€¬­¤¤ì(€€€€€€€¥˜€¡½±•‘}½µµ…¹¡¥¹¥Ñ}½µµ…¹‘Ím¥t¤€„ô!1}=,¤ì(€€€€€€€€€€€½±•‘}…‘‘É•ÍÌ€ô€ÁTì(€€€€€€€€€€€É•ÑÕÉ¸€ÁTì(€€€€€€€ô(€€€ô(€€€É•ÑÕÉ¸€ÅTì)ô((¼¨•ÙÕ•±Ù”½±Õµ¹…Ì‘”Õ¹„™Õ•¹Ñ”·µ¹¥µ„èÍ½±¼…É…Ñ•É•ÌÕÍ…‘½Ì•¸`½dä¥™É…Ì¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥±åÁ ¡¡…ÈŒ°Õ¥¹Ðá}Ð€©½±Õµ¹Ì¤)ì(€€€ÍÑ…Ñ¥Œ½¹ÍÐÕ¥¹Ðá}Ð‘¥¥ÑÍlÄÁulÕt€ôì(€€€€€€€ìÁàÍ°ÁàÔÄ°ÁàÐä°ÁàÐÔ°ÁàÍô°ìÁàÀÀ°ÁàÐÈ°ÁàÝ°ÁàÐÀ°ÁàÀÁô°(€€€€€€€ìÁàÐÈ°ÁàØÄ°ÁàÔÄ°ÁàÐä°ÁàÐÙô°ìÁàÈÄ°ÁàÐÄ°ÁàÐÔ°ÁàÑ°ÁàÌÅô°(€€€€€€€ìÁàÄà°ÁàÄÐ°ÁàÄÈ°ÁàÝ°ÁàÄÁô°ìÁàÈÜ°ÁàÐÔ°ÁàÐÔ°ÁàÐÔ°ÁàÌåô°(€€€€€€€ìÁàÍ°ÁàÑ°ÁàÐä°ÁàÐä°ÁàÌÁô°ìÁàÀÄ°ÁàÜÄ°ÁàÀä°ÁàÀÔ°ÁàÀÍô°(€€€€€€€ìÁàÌØ°ÁàÐä°ÁàÐä°ÁàÐä°ÁàÌÙô°ìÁàÀØ°ÁàÐä°ÁàÐä°ÁàÈä°ÁàÅô(€€€ôì(€€€ÍÑ…Ñ¥Œ½¹ÍÐÕ¥¹Ðá}Ðá}¡…ÉlÕt€ôìÁàØÌ°ÁàÄÐ°ÁàÀà°ÁàÄÐ°ÁàØÍôì(€€€ÍÑ…Ñ¥Œ½¹ÍÐÕ¥¹Ðá}Ðå}¡…ÉlÕt€ôìÁàÀÜ°ÁàÀà°ÁàÜÀ°ÁàÀà°ÁàÀÝôì(€€€ÍÑ…Ñ¥Œ½¹ÍÐÕ¥¹Ðá}Ð½±½¹lÕt€ôìÁàÀÀ°ÁàÌØ°ÁàÌØ°ÁàÀÀ°ÁàÀÁôì(€€€µ•µÍ•Ð¡½±Õµ¹Ì°€À°€ÕT¤ì(€€€¥˜€¡Œ€øô€œÀœ€˜˜Œ€ðô€œäœ¤µ•µÁä¡½±Õµ¹Ì°‘¥¥ÑÍmŒ€´€œÀt°€ÕT¤ì(€€€•±Í”¥˜€¡Œ€ôô€`œ¤µ•µÁä¡½±Õµ¹Ì°á}¡…È°€ÕT¤ì(€€€•±Í”¥˜€¡Œ€ôô€dœ¤µ•µÁä¡½±Õµ¹Ì°å}¡…È°€ÕT¤ì(€€€•±Í”¥˜€¡Œ€ôô€œèœ¤µ•µÁä¡½±Õµ¹Ì°½±½¸°€ÕT¤ì)ô((¼¨¥‰Õ©„Ñ•áÑ¼‘”Õ¹„³µ¹•„½¸™Õ•¹Ñ”€ÕàÜÍ½‰É”•°‹é™•È‘”Á…¹Ñ…±±„¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}Ñ•áÐ¡Õ¥¹Ðá}Ðà°Õ¥¹Ðá}Ðä°½¹ÍÐ¡…È€©Ñ•áÐ¤)ì(€€€Ý¡¥±”€ ©Ñ•áÐ€„ô€pÀœ€˜˜à€ðô=1}]%Q €´€ÙT¤ì(€€€€€€€Õ¥¹Ðá}Ð½±Õµ¹ÍlÕtì(€€€€€€€±åÁ  ©Ñ•áÐ¬¬°½±Õµ¹Ì¤ì(€€€€€€€™½È€¡Õ¥¹Ðá}Ð½°€ô€ÁTì½°€ð€ÕTì€¬­½°¤ì(€€€€€€€€€€€™½È€¡Õ¥¹Ðá}ÐÉ½Ü€ô€ÁTìÉ½Ü€ð€ÝTì€¬­É½Ü¤ì(€€€€€€€€€€€€€€€¥˜€ ¡½±Õµ¹Ím½±t€˜€ ÅT€ððÉ½Ü¤¤€„ô€ÁT¤ì(€€€€€€€€€€€€€€€€€€€Õ¥¹Ðá}ÐÁ¥á•±}ä€ô€¡Õ¥¹Ðá}Ð¤¡ä€¬É½Ü¤ì(€€€€€€€€€€€€€€€€€€€Õ¥¹ÐÄÙ}Ð¥¹‘•à€ô€¡Õ¥¹ÐÄÙ}Ð¤¡Á¥á•±}ä€¼€áT¤€¨=1}]%Q €¬à€¬½°ì(€€€€€€€€€€€€€€€€€€€™É…µ•‰Õ™™•Ém¥¹‘•átðô€¡Õ¥¹Ðá}Ð¤ ÅT€ðð€¡Á¥á•±}ä€”€áT¤¤ì(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€ô(€€€€€€€à€¬ô€ÙTì(€€€ô)ô((¼¨½Á¥„•°™É…µ•‰Õ™™•È‘”€ÄÀÈÐ‰åÑ•Ì„±„=1Á½ÈÃ…¥¹…Ì‘”€ÄÈà½±Õµ¹…Ì¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}™±ÕÍ ¡Ù½¥¤)ì(€€€Õ¥¹Ðá}ÐÁ…­•Ñm=1}]%Q €¬€ÅUtì(€€€Á…­•ÑlÁt€ô€ÁàÐÁTì(€€€™½È€¡Õ¥¹Ðá}ÐÁ…”€ô€ÁTìÁ…”€ð€áTì€¬­Á…”¤ì(€€€€€€€¥˜€¡½±•‘}½µµ…¹ ¡Õ¥¹Ðá}Ð¤ ÁáÁTðÁ…”¤¤€„ô!1}=,ñð(€€€€€€€€€€€½±•‘}½µµ…¹ ÁàÀÁT¤€„ô!1}=,ñð½±•‘}½µµ…¹ ÁàÄÁT¤€„ô!1}=,¤É•ÑÕÉ¸ì(€€€€€€€µ•µÁä ™Á…­•ÑlÅt°€™™É…µ•‰Õ™™•Él¡Õ¥¹ÐÄÙ}Ð¥Á…”€¨=1}]%Q!t°=1}]%Q ¤ì(€€€€€€€¥˜€¡!1}$É}5…ÍÑ•É}QÉ…¹Íµ¥Ð ™¤ÉŒÄ°½±•‘}…‘‘É•ÍÌ°Á…­•Ð°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¥é•½˜¡Á…­•Ð¤°€ÄÀÁT¤€„ô!1}=,¤É•ÑÕÉ¸ì(€€€ô)ô((¼¨ÑÕ…±¥é„±…Ì‘½Ì³µ¹•…Ì`½dìÑ…µ‰§¥¸Í”É•Á½ÉÑ„ÍÔÙ…±½ÈÁ½ÈÍ•É¥…°¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥½±•‘}Í¡½Ü¡Õ¥¹ÐÄÙ}Ðà°Õ¥¹ÐÄÙ}Ðä¤)ì(€€€¡…È±¥¹•látì(€€€µ•µÍ•Ð¡™É…µ•‰Õ™™•È°€À°Í¥é•½˜¡™É…µ•‰Õ™™•È¤¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰`è”ÑÔˆ°€¡Õ¹Í¥¹•¥¹Ð¥à¤ì(€€€½±•‘}Ñ•áÐ áT°€áT°±¥¹”¤ì(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡±¥¹”°Í¥é•½˜¡±¥¹”¤°€‰dè”ÑÔˆ°€¡Õ¹Í¥¹•¥¹Ð¥ä¤ì(€€€½±•‘}Ñ•áÐ áT°€ÌÉT°±¥¹”¤ì(€€€½±•‘}™±ÕÍ  ¤ì)ô((¼¨%¹¥¥…±¥é„Á•É¥›¥É¥½Ìì±„…ÁÀ½·é¸å„½¹™¥ÕËÌMeM1,ä•°¡•…ÉÑ‰•…Ð¸€¨¼)Ù½¥…ÁÁ}¥¹¥Ð¡Ù½¥¤)ì(€€€Õ…ÉÑ}¥¹¥Ð ¤ì(€€€…‘}¥¹¥Ð ¤ì(€€€¤É}¥¹¥Ð ¤ì(€€€Õ…ÉÑ}Í•¹ ‰)½åÍÑ¥¬èYIàõAÀ°YIäõAÄì=1MMÄÌÀØèM0õAà°MõAä¹qÉq¸ˆ¤ì(€€€¥˜€¡½±•‘}¥¹¥Ð ¤¤Õ…ÉÑ}Í•¹ ‰=1MMÄÌÀØ‘•Ñ•Ñ…‘„€¡$É€ÁàÍ¼ÁàÍ¤¹qÉq¸ˆ¤ì(€€€•±Í”Õ…ÉÑ}Í•¹ ‰=1¹¼É•ÍÁ½¹‘”•¸€ÁàÍ¼ÁàÍìÍ¥Õ”…Ñ¥Ù„±„Í…±¥‘„Í•É¥…°¹qÉq¸ˆ¤ì)ô((¼¨1•”äµÕ•ÍÑÉ„±½Ì‘½Ì•©•Ì…‘„€ÈÔÀµÌ¸€¨¼)Ù½¥…ÁÁ}±½½À¡Ù½¥¤)ì(€€€ÍÑ…Ñ¥ŒÕ¥¹ÐÌÉ}Ð±…ÍÑ}É•Á½ÉÐì(€€€Õ¥¹ÐÌÉ}Ð¹½Ü€ô!1}•ÑQ¥¬ ¤ì(€€€¥˜€ ¡¹½Ü€´±…ÍÑ}É•Á½ÉÐ¤€øôIA=IQ}AI%=}5L¤ì(€€€€€€€¡…Èµ•ÍÍ…•lÐátì(€€€€€€€Õ¥¹ÐÄÙ}Ðà€ô…‘}É•…¡}!991|À¤ì(€€€€€€€Õ¥¹ÐÄÙ}Ðä€ô…‘}É•…¡}!991|Ä¤ì(€€€€€€€±…ÍÑ}É•Á½ÉÐ€ô¹½Üì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°€‰YIàô•Ô¼ÐÀäÔ€YIäô•Ô¼ÐÀäÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ð¥à°€¡Õ¹Í¥¹•¥¹Ð¥ä¤ì(€€€€€€€Õ…ÉÑ}Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€¥˜€¡½±•‘}…‘‘É•ÍÌ€„ô€ÁT¤½±•‘}Í¡½Ü¡à°ä¤ì(€€€ô)ô(
+/* Lee el joystick y muestra X/Y por UART y en una OLED SSD1306. */
+#include "app.h"
+#include "stm32f4xx_hal.h"
+#include "system.h"
+
+#include <stdio.h>
+#include <string.h>
+
+#define REPORT_PERIOD_MS 250U
+#define UART_BAUD 115200U
+#define OLED_WIDTH 128U
+#define OLED_HEIGHT 64U
+#define OLED_BYTES (OLED_WIDTH * OLED_HEIGHT / 8U)
+
+static ADC_HandleTypeDef adc1;
+static UART_HandleTypeDef uart2;
+static I2C_HandleTypeDef i2c1;
+static uint8_t oled_address;
+static uint8_t framebuffer[OLED_BYTES];
+
+/* EnvÃ­a una cadena completa a picocom o al monitor serial de VS Code. */
+static void uart_send(const char *text)
+{
+    (void)HAL_UART_Transmit(&uart2, (const uint8_t *)text,
+                            (uint16_t)strlen(text), 100U);
+}
+
+/* Configura PA0 y PA1 como entradas ADC de 12 bits. */
+static void adc_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    __HAL_RCC_ADC1_CLK_ENABLE();
+
+    gpio.Pin = GPIO_PIN_0 | GPIO_PIN_1;
+    gpio.Mode = GPIO_MODE_ANALOG;
+    gpio.Pull = GPIO_NOPULL;
+    HAL_GPIO_Init(GPIOA, &gpio);
+
+    adc1.Instance = ADC1;
+    adc1.Init.ClockPrescaler = ADC_CLOCK_SYNC_PCLK_DIV4;
+    adc1.Init.Resolution = ADC_RESOLUTION_12B;
+    adc1.Init.ScanConvMode = DISABLE;
+    adc1.Init.ContinuousConvMode = DISABLE;
+    adc1.Init.DiscontinuousConvMode = DISABLE;
+    adc1.Init.ExternalTrigConvEdge = ADC_EXTERNALTRIGCONVEDGE_NONE;
+    adc1.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+    adc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
+    adc1.Init.NbrOfConversion = 1U;
+    adc1.Init.DMAContinuousRequests = DISABLE;
+    adc1.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+    if (HAL_ADC_Init(&adc1) != HAL_OK) Error_Handler();
+}
+
+/* Lee un canal ADC y devuelve un valor entre 0 y 4095. */
+static uint16_t adc_read(uint32_t channel)
+{
+    ADC_ChannelConfTypeDef config = {0};
+    config.Channel = channel;
+    config.Rank = 1U;
+    config.SamplingTime = ADC_SAMPLETIME_84CYCLES;
+    if (HAL_ADC_ConfigChannel(&adc1, &config) != HAL_OK) Error_Handler();
+    if (HAL_ADC_Start(&adc1) != HAL_OK) Error_Handler();
+    if (HAL_ADC_PollForConversion(&adc1, 20U) != HAL_OK) Error_Handler();
+    uint16_t value = (uint16_t)HAL_ADC_GetValue(&adc1);
+    (void)HAL_ADC_Stop(&adc1);
+    return value;
+}
+
+/* USART2 transmite por PA2 a 115200 baudios, formato 8N1. */
+static void uart_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_USART2_CLK_ENABLE();
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_2;
+    gpio.Mode = GPIO_MODE_AF_PP;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF7_USART2;
+    HAL_GPIO_Init(GPIOA, &gpio);
+
+    uart2.Instance = USART2;
+    uart2.Init.BaudRate = UART_BAUD;
+    uart2.Init.WordLength = UART_WORDLENGTH_8B;
+    uart2.Init.StopBits = UART_STOPBITS_1;
+    uart2.Init.Parity = UART_PARITY_NONE;
+    uart2.Init.Mode = UART_MODE_TX;
+    uart2.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+    uart2.Init.OverSampling = UART_OVERSAMPLING_16;
+    if (HAL_UART_Init(&uart2) != HAL_OK) Error_Handler();
+}
+
+/* Inicia I2C1 en PB8/PB9 (SCL/SDA) a 400 kHz. */
+static void i2c_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    __HAL_RCC_I2C1_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_8 | GPIO_PIN_9;
+    gpio.Mode = GPIO_MODE_AF_OD;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF4_I2C1;
+    HAL_GPIO_Init(GPIOB, &gpio);
+
+    i2c1.Instance = I2C1;
+    i2c1.Init.ClockSpeed = 400000U;
+    i2c1.Init.DutyCycle = I2C_DUTYCYCLE_2;
+    i2c1.Init.OwnAddress1 = 0U;
+    i2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+    i2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+    i2c1.Init.OwnAddress2 = 0U;
+    i2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+    i2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+    if (HAL_I2C_Init(&i2c1) != HAL_OK) Error_Handler();
+}
+
+/* EnvÃ­a un comando SSD1306; el primer byte 0x00 indica control de comando. */
+static HAL_StatusTypeDef oled_command(uint8_t command)
+{
+    uint8_t packet[2] = {0x00U, command};
+    return HAL_I2C_Master_Transmit(&i2c1, oled_address, packet, 2U, 100U);
+}
+
+/* Detecta las direcciones I2C comunes 0x3C y 0x3D e inicializa el panel. */
+static uint8_t oled_init(void)
+{
+    /*
+     * Secuencia de arranque SSD1306: varios comandos van seguidos de un parÃ¡metro.
+     * Cada byte se envÃ­a como comando I2C (prefijo 0x00 en oled_command()).
+     *
+     * 0xAE             apaga la imagen mientras configuramos el controlador.
+     * 0xD5, 0x80       fija reloj/divisor interno de refresco del panel.
+     * 0xA8, 0x3F       activa 64 filas: el controlador representa 64 como 63.
+     * 0xD3, 0x00       deja el desplazamiento vertical en cero.
+     * 0x40             selecciona la lÃ­nea inicial cero (aquÃ­ es comando, no dato I2C).
+     * 0x8D, 0x14       habilita la bomba de carga interna de la pantalla.
+     * 0x20, 0x02       selecciona direccionamiento por pÃ¡ginas, usado por oled_flush().
+     * 0xA1 y 0xC8      ajustan el sentido de columnas y filas a la orientaciÃ³n del mÃ³dulo.
+     * 0xDA, 0x12       configura las salidas COM para un panel de 128 x 64.
+     * 0x81, 0x7F       fija el contraste (0x7F de un rango de 0x00 a 0xFF).
+     * 0xD9, 0xF1       configura los tiempos elÃ©ctricos de precarga de pÃ­xeles.
+     * 0xDB, 0x40       fija el nivel de referencia elÃ©ctrica VCOMH.
+     * 0xA4             muestra el contenido de la memoria grÃ¡fica, no fuerza todo encendido.
+     * 0xA6             usa imagen normal: bit encendido representa pÃ­xel encendido.
+     * 0xAF             enciende la imagen despuÃ©s de terminar la configuraciÃ³n.
+     *
+     * Los valores 0x80, 0x3F, etc. son parÃ¡metros de los comandos anteriores;
+     * no son instrucciones independientes. La SSD1306 guarda la imagen en su
+     * memoria y la refresca; el STM32 vuelve a enviar los pÃ­xeles cada actualizaciÃ³n.
+     */
+    static const uint8_t init_commands[] = {
+        0xAE, 0xD5, 0x80, 0xA8, 0x3F, 0xD3, 0x00, 0x40, 0x8D, 0x14,
+        0x20, 0x02, 0xA1, 0xC8, 0xDA, 0x12, 0x81, 0x7F, 0xD9, 0xF1,
+        0xDB, 0x40, 0xA4, 0xA6, 0xAF
+    };
+    const uint8_t candidates[] = {0x3CU << 1, 0x3DU << 1};
+    oled_address = 0U;
+    for (uint8_t i = 0U; i < 2U; ++i) {
+        if (HAL_I2C_IsDeviceReady(&i2c1, candidates[i], 2U, 20U) == HAL_OK) {
+            oled_address = candidates[i];
+            break;
+        }
+    }
+    if (oled_address == 0U) return 0U;
+    for (uint8_t i = 0U; i < sizeof(init_commands); ++i) {
+        if (oled_command(init_commands[i]) != HAL_OK) {
+            oled_address = 0U;
+            return 0U;
+        }
+    }
+    return 1U;
+}
+
+/* Devuelve columnas de una fuente mÃ­nima: solo caracteres usados en X/Y y cifras. */
+static void glyph(char c, uint8_t *columns)
+{
+    static const uint8_t digits[10][5] = {
+        {0x3E,0x51,0x49,0x45,0x3E}, {0x00,0x42,0x7F,0x40,0x00},
+        {0x42,0x61,0x51,0x49,0x46}, {0x21,0x41,0x45,0x4B,0x31},
+        {0x18,0x14,0x12,0x7F,0x10}, {0x27,0x45,0x45,0x45,0x39},
+        {0x3C,0x4A,0x49,0x49,0x30}, {0x01,0x71,0x09,0x05,0x03},
+        {0x36,0x49,0x49,0x49,0x36}, {0x06,0x49,0x49,0x29,0x1E}
+    };
+    static const uint8_t x_char[5] = {0x63,0x14,0x08,0x14,0x63};
+    static const uint8_t y_char[5] = {0x07,0x08,0x70,0x08,0x07};
+    static const uint8_t colon[5] = {0x00,0x36,0x36,0x00,0x00};
+    memset(columns, 0, 5U);
+    if (c >= '0' && c <= '9') memcpy(columns, digits[c - '0'], 5U);
+    else if (c == 'X') memcpy(columns, x_char, 5U);
+    else if (c == 'Y') memcpy(columns, y_char, 5U);
+    else if (c == ':') memcpy(columns, colon, 5U);
+}
+
+/* Dibuja texto de una lÃ­nea con fuente 5x7 sobre el bÃºfer de pantalla. */
+static void oled_text(uint8_t x, uint8_t y, const char *text)
+{
+    while (*text != '\0' && x <= OLED_WIDTH - 6U) {
+        uint8_t columns[5];
+        glyph(*text++, columns);
+        for (uint8_t col = 0U; col < 5U; ++col) {
+            for (uint8_t row = 0U; row < 7U; ++row) {
+                if ((columns[col] & (1U << row)) != 0U) {
+                    uint8_t pixel_y = (uint8_t)(y + row);
+                    uint16_t index = (uint16_t)(pixel_y / 8U) * OLED_WIDTH + x + col;
+                    framebuffer[index] |= (uint8_t)(1U << (pixel_y % 8U));
+                }
+            }
+        }
+        x += 6U;
+    }
+}
+
+/* Copia el framebuffer de 1024 bytes a la OLED por pÃ¡ginas de 128 columnas. */
+static void oled_flush(void)
+{
+    uint8_t packet[OLED_WIDTH + 1U];
+    packet[0] = 0x40U;
+    for (uint8_t page = 0U; page < 8U; ++page) {
+        if (oled_command((uint8_t)(0xB0U | page)) != HAL_OK ||
+            oled_command(0x00U) != HAL_OK || oled_command(0x10U) != HAL_OK) return;
+        memcpy(&packet[1], &framebuffer[(uint16_t)page * OLED_WIDTH], OLED_WIDTH);
+        if (HAL_I2C_Master_Transmit(&i2c1, oled_address, packet,
+                                    sizeof(packet), 100U) != HAL_OK) return;
+    }
+}
+
+/* Actualiza las dos lÃ­neas X/Y; tambiÃ©n se reporta su valor por serial. */
+static void oled_show(uint16_t x, uint16_t y)
+{
+    char line[8];
+    memset(framebuffer, 0, sizeof(framebuffer));
+    (void)snprintf(line, sizeof(line), "X:%4u", (unsigned int)x);
+    oled_text(8U, 8U, line);
+    (void)snprintf(line, sizeof(line), "Y:%4u", (unsigned int)y);
+    oled_text(8U, 32U, line);
+    oled_flush();
+}
+
+/* Inicializa perifÃ©ricos; la app comÃºn ya configurÃ³ SYSCLK y el heartbeat. */
+void app_init(void)
+{
+    uart_init();
+    adc_init();
+    i2c_init();
+    uart_send("Joystick ADC: VRx=PA0, VRy=PA1; OLED SSD1306: SCL=PB8, SDA=PB9.\r\n");
+    if (oled_init()) uart_send("OLED SSD1306 detectada (I2C 0x3C/0x3D).\r\n");
+    else uart_send("OLED no responde en 0x3C/0x3D; sigue activa la salida serial.\r\n");
+}
+
+/* Lee y muestra los dos ejes cada 250 ms. */
+void app_loop(void)
+{
+    static uint32_t last_report;
+    uint32_t now = HAL_GetTick();
+    if ((now - last_report) >= REPORT_PERIOD_MS) {
+        char message[48];
+        uint16_t x = adc_read(ADC_CHANNEL_0);
+        uint16_t y = adc_read(ADC_CHANNEL_1);
+        last_report = now;
+        (void)snprintf(message, sizeof(message), "VRx=%u/4095  VRy=%u/4095\r\n",
+                       (unsigned int)x, (unsigned int)y);
+        uart_send(message);
+        if (oled_address != 0U) oled_show(x, y);
+    }
+}

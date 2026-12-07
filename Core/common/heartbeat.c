@@ -1,1 +1,68 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¥¹±Õ‘”€‰¡•…ÉÑ‰•…Ð¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((‘•™¥¹”!IQ	Q}Q%5H€€€€€€Q%4ÄÄ(‘•™¥¹”!IQ	Q}Q%-}!h€€€€€ÄÀÀÀÁT(‘•™¥¹”!IQ	Q}1}A=IP€€€A%= (‘•™¥¹”!IQ	Q}1}A%8€€€€A%=}A%9|Ä()ÍÑ…Ñ¥ŒQ%5}!…¹‘±•QåÁ••˜¡•…ÉÑ‰•…Ñ}Ñ¥µ•Èì((¼¨=‰Ñ¥•¹”•°É•±½¨É•…°‘”Q%4ÄÄ°¥¹±Õå•¹‘¼•°µÕ±Ñ¥Á±¥…‘½È‘”AÈ¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹ÐÌÉ}Ð¡•…ÉÑ‰•…Ñ}Ñ¥µ•É}±½­}¡è¡Ù½¥¤)ì(€€€Õ¥¹ÐÌÉ}ÐÁ±¬É}¡è€ô!1}I}•ÑA1,ÉÉ•Ä ¤ì((€€€¥˜€ ¡I´ùH€˜I}I}AAIÈ¤€„ôI}I}AAIÉ}%XÄ¤ì(€€€€€€€Á±¬É}¡è€¨ô€ÉTì(€€€ô((€€€É•ÑÕÉ¸Á±¬É}¡èì)ô()Ù½¥¡•…ÉÑ‰•…Ñ}¥¹¥Ð¡Õ¥¹ÐÌÉ}ÐÑ½±•}µÌ¤)ì(€€€€¼¨°1‘”•ÍÑ…‘¼‘•°µ½¹Ñ…©”•ÍÓ„½¹•Ñ…‘¼„A Ä¸€¨¼(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì(€€€}}!1}I}A%=!}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ô!IQ	Q}1}A%8ì(€€€Á¥¼¹5½‘”€ôA%=}5=}=UQAUQ}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}9=AU10ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}1=\ì(€€€!1}A%=}%¹¥Ð¡!IQ	Q}1}A=IP°€™Á¥¼¤ì(€€€!1}A%=}]É¥Ñ•A¥¸¡!IQ	Q}1}A=IP°!IQ	Q}1}A%8°A%=}A%9}IMP¤ì((€€€€¼¨Q%4ÄÄÕ•¹Ñ„„€ÄÀ­!èìÑ½±•}µÌ‘•Ñ•Éµ¥¹„±„‘ÕÉ…§Í¸•¹ÑÉ”…µ‰¥½Ì‘•°1¸€¨¼(€€€}}!1}I}Q%4ÄÅ}1-}9	1 ¤ì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹ÍÑ…¹”€ô!IQ	Q}Q%5Hì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹¥Ð¹AÉ•Í…±•È€ô(€€€€€€€€¡¡•…ÉÑ‰•…Ñ}Ñ¥µ•É}±½­}¡è ¤€¼!IQ	Q}Q%-}!h¤€´€ÅTì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹¥Ð¹½Õ¹Ñ•É5½‘”€ôQ%5}=U9QI5=}U@ì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹¥Ð¹A•É¥½€ô(€€€€€€€€¡Ñ½±•}µÌ€¨€¡!IQ	Q}Q%-}!h€¼€ÄÀÀÁT¤¤€´€ÅTì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹¥Ð¹±½­¥Ù¥Í¥½¸€ôQ%5}1=-%Y%M%=9}%XÄì(€€€¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¹%¹¥Ð¹ÕÑ½I•±½…‘AÉ•±½…€ôQ%5}UQ=I1=}AI1=}%M	1ì(€€€¥˜€¡!1}Q%5}	…Í•}%¹¥Ð ™¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¤€„ô!1}=,¤ì(€€€€€€€ÉÉ½É}!…¹‘±•È ¤ì(€€€ô((€€€€¼¨1„¥¹Ñ•ÉÉÕÁ§Í¸‘”Q%4ÄÄ½¹µÕÑ„•°1¥¹‘•Á•¹‘¥•¹Ñ•µ•¹Ñ”‘”…ÁÁ}±½½À ¤¸€¨¼(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡Q%4Å}QI}=5}Q%4ÄÅ}%IE¸°€ÍT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡Q%4Å}QI}=5}Q%4ÄÅ}%IE¸¤ì(€€€¥˜€¡!1}Q%5}	…Í•}MÑ…ÉÑ}%P ™¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¤€„ô!1}=,¤ì(€€€€€€€ÉÉ½É}!…¹‘±•È ¤ì(€€€ô)ô()Ù½¥Q%4Å}QI}=5}Q%4ÄÅ}%IE!…¹‘±•È¡Ù½¥¤)ì(€€€!1}Q%5}%IE!…¹‘±•È ™¡•…ÉÑ‰•…Ñ}Ñ¥µ•È¤ì)ô()Ù½¥!1}Q%5}A•É¥½‘±…ÁÍ•‘…±±‰…¬¡Q%5}!…¹‘±•QåÁ••˜€©Ñ¥µ•È¤)ì(€€€¥˜€¡Ñ¥µ•È´ù%¹ÍÑ…¹”€ôô!IQ	Q}Q%5H¤ì(€€€€€€€!1}A%=}Q½±•A¥¸¡!IQ	Q}1}A=IP°!IQ	Q}1}A%8¤ì(€€€ô)ô(
+#include "heartbeat.h"
+#include "system.h"
+#include "stm32f4xx_hal.h"
+
+#define HEARTBEAT_TIMER       TIM11
+#define HEARTBEAT_TICK_HZ     10000U
+#define HEARTBEAT_LED_PORT    GPIOH
+#define HEARTBEAT_LED_PIN     GPIO_PIN_1
+
+static TIM_HandleTypeDef heartbeat_timer;
+
+/* Obtiene el reloj real de TIM11, incluyendo el multiplicador de APB2. */
+static uint32_t heartbeat_timer_clock_hz(void)
+{
+    uint32_t pclk2_hz = HAL_RCC_GetPCLK2Freq();
+
+    if ((RCC->CFGR & RCC_CFGR_PPRE2) != RCC_CFGR_PPRE2_DIV1) {
+        pclk2_hz *= 2U;
+    }
+
+    return pclk2_hz;
+}
+
+void heartbeat_init(uint32_t toggle_ms)
+{
+    /* El LED de estado del montaje estÃ¡ conectado a PH1. */
+    GPIO_InitTypeDef gpio = {0};
+    __HAL_RCC_GPIOH_CLK_ENABLE();
+    gpio.Pin = HEARTBEAT_LED_PIN;
+    gpio.Mode = GPIO_MODE_OUTPUT_PP;
+    gpio.Pull = GPIO_NOPULL;
+    gpio.Speed = GPIO_SPEED_FREQ_LOW;
+    HAL_GPIO_Init(HEARTBEAT_LED_PORT, &gpio);
+    HAL_GPIO_WritePin(HEARTBEAT_LED_PORT, HEARTBEAT_LED_PIN, GPIO_PIN_RESET);
+
+    /* TIM11 cuenta a 10 kHz; toggle_ms determina la duraciÃ³n entre cambios del LED. */
+    __HAL_RCC_TIM11_CLK_ENABLE();
+    heartbeat_timer.Instance = HEARTBEAT_TIMER;
+    heartbeat_timer.Init.Prescaler =
+        (heartbeat_timer_clock_hz() / HEARTBEAT_TICK_HZ) - 1U;
+    heartbeat_timer.Init.CounterMode = TIM_COUNTERMODE_UP;
+    heartbeat_timer.Init.Period =
+        (toggle_ms * (HEARTBEAT_TICK_HZ / 1000U)) - 1U;
+    heartbeat_timer.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
+    heartbeat_timer.Init.AutoReloadPreload = TIM_AUTORELOAD_PRELOAD_DISABLE;
+    if (HAL_TIM_Base_Init(&heartbeat_timer) != HAL_OK) {
+        Error_Handler();
+    }
+
+    /* La interrupciÃ³n de TIM11 conmuta el LED independientemente de app_loop(). */
+    HAL_NVIC_SetPriority(TIM1_TRG_COM_TIM11_IRQn, 3U, 0U);
+    HAL_NVIC_EnableIRQ(TIM1_TRG_COM_TIM11_IRQn);
+    if (HAL_TIM_Base_Start_IT(&heartbeat_timer) != HAL_OK) {
+        Error_Handler();
+    }
+}
+
+void TIM1_TRG_COM_TIM11_IRQHandler(void)
+{
+    HAL_TIM_IRQHandler(&heartbeat_timer);
+}
+
+void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *timer)
+{
+    if (timer->Instance == HEARTBEAT_TIMER) {
+        HAL_GPIO_TogglePin(HEARTBEAT_LED_PORT, HEARTBEAT_LED_PIN);
+    }
+}

@@ -1,1 +1,21 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^uì(€€€€‰µ…­”¹µ…­•A…Ñ ˆè€‰Õ‰”µµ…­”ˆ°(€€€€‰µ…­”¹½¹™¥ÕÉ•ÉÌˆèl(€€€€€€€€ˆµ5-}=559õÕ‰”µµ…­”ˆ(€€€t°(€€€€‰µ…­”¹ÕÍ•5…­•AÉ•Í•ÑÌˆè€‰…±İ…åÌˆ°(€€€€‰µ…­”¹½¹™¥ÕÉ•AÉ•Í•Ğˆè€‰%¹Ñ•É…Ñ•µ•‰Õœˆ°(€€€€‰µ…­”¹‰Õ¥±‘AÉ•Í•Ğˆè€‰%¹Ñ•É…Ñ•µ•‰Õœˆ°(€€€€‰µ…­”¹ÁÉ•™•ÉÉ•‘•¹•É…Ñ½ÉÌˆèl(€€€€€€€€‰9¥¹©„ˆ(€€€t°(€€€€‰ÍÑ´ÌÉÕ‰”µ¥‘”µ±…¹¹Á…Ñ ˆè€‰Õ‰”ˆ°(€€€€‰ÍÑ´ÌÉÕ‰”µ¥‘”µ±…¹¹…ÉÕµ•¹ÑÌˆèl(€€€€€€€€‰ÍÑ…É´µ±…¹ˆ°(€€€€€€€€ˆ´µÅÕ•Éäµ‘É¥Ù•Èô‘í•¹ØéU	}	U91}AQ!ô½¹ÔµÑ½½±Ìµ™½ÈµÍÑ´ÌÈ¼ÄĞ¸Ì¸Ä­ÍĞ¸È½‰¥¸½…É´µ¹½¹”µ•…‰¤µŒ¨ˆ°(€€€€€€€€ˆ´µÅÕ•Éäµ‘É¥Ù•Èô‘í•¹ØéU	}	U91}AQ!ô½¹ÔµÑ½½±Ìµ™½ÈµÍÑ´ÌÈ¼ÄĞ¸Ì¸Ä­ÍĞ¸È½‰¥¸½…É´µ¹½¹”µ•…‰¤µœ¬¬¨ˆ(€€€t°(€€€€¼¼5¥É½Í½™ĞÌ½¬¬%¹Ñ•±±¥M•¹Í”½µÁ•Ñ•Ìİ¥Ñ ±…¹™½ÈÑ¡”Í…µ”™¥±•Ìì(€€€€¼¼İ¡¥±”¥Ğ¥Ì½¸°±…¹Ì¼µÑ¼µ‘•™¥¹¥Ñ¥½¸±¥¹­Ì‰•Ñİ••¸Í½ÕÉ•Ì¹•Ù•Èİ½É¬¸(€€€€‰}ÁÀ¹¥¹Ñ•±±¥M•¹Í•¹¥¹”ˆè€‰‘¥Í…‰±•ˆ)ô
+{
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ],
+    "cmake.useCMakePresets": "always",
+    "cmake.configurePreset": "Integrated-Debug",
+    "cmake.buildPreset": "Integrated-Debug",
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ],
+    "stm32cube-ide-clangd.path": "cube",
+    "stm32cube-ide-clangd.arguments": [
+        "starm-clangd",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-gcc*",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/14.3.1+st.2/bin/arm-none-eabi-g++*"
+    ],
+    // Microsoft's C/C++ IntelliSense competes with clangd for the same files;
+    // while it is on, clangd's go-to-definition links between sources never work.
+    "C_Cpp.intelliSenseEngine": "disabled"
+}

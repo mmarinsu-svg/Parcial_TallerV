@@ -1,1 +1,22 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜5=} (‘•™¥¹”5=} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø((¼¨½¹™¥ÕÉ„±„Í…±¥‘„5<Ä•¸Aà½¸A111,ä‘¥Ù¥Í½È€Ä¸€¨¼)Ù½¥µ½}¥¹¥Ğ¡Ù½¥¤ì((¼¨M•±•¥½¹„!M$°1M¼A111,ì‘•ÙÕ•±Ù”€ÀÍ¤•°¹½µ‰É”¹¼•ÌÛ…±¥‘¼¸€¨¼)Õ¥¹Ğá}Ğµ½}Í•Ñ}Í½ÕÉ”¡½¹ÍĞ¡…È€©Í½ÕÉ•}¹…µ”¤ì((¼¨•ÁÑ„±½Ì‘¥Ù¥Í½É•Ì5<‘”€Ä„€Ôì‘•ÙÕ•±Ù”€À™Õ•É„‘•°É…¹¼¸€¨¼)Õ¥¹Ğá}Ğµ½}Í•Ñ}‘¥Ù¥‘•È¡Õ¥¹ĞÌÉ}Ğ‘¥Ù¥‘•È¤ì((¼¨½¹ÍÕ±Ñ…ÌÕÍ…‘…ÌÁ½ÈÍÑ…ÑÕÌÁ…É„¥¹™½Éµ…È½¹™¥ÕÉ…§Í¸ä™É•Õ•¹¥„¸€¨¼)½¹ÍĞ¡…È€©µ½}Í½ÕÉ•}¹…µ”¡Ù½¥¤ì)Õ¥¹ĞÌÉ}Ğµ½}Í½ÕÉ•}™É•ÅÕ•¹å}¡è¡Ù½¥¤ì)Õ¥¹ĞÌÉ}Ğµ½}‘¥Ù¥‘•È¡Ù½¥¤ì)Õ¥¹ĞÌÉ}Ğµ½}½ÕÑÁÕÑ}™É•ÅÕ•¹å}¡è¡Ù½¥¤ì)Õ¥¹ĞÌÉ}Ğµ½}ÍåÍ±­}™É•ÅÕ•¹å}¡è¡Ù½¥¤ì((•¹‘¥˜(
+#ifndef MCO_H
+#define MCO_H
+
+#include <stdint.h>
+
+/* Configura la salida MCO1 en PA8 con PLLCLK y divisor 1. */
+void mco_init(void);
+
+/* Selecciona HSI, LSE o PLLCLK; devuelve 0 si el nombre no es vÃ¡lido. */
+uint8_t mco_set_source(const char *source_name);
+
+/* Acepta los divisores MCO de 1 a 5; devuelve 0 fuera del rango. */
+uint8_t mco_set_divider(uint32_t divider);
+
+/* Consultas usadas por status para informar configuraciÃ³n y frecuencia. */
+const char *mco_source_name(void);
+uint32_t mco_source_frequency_hz(void);
+uint32_t mco_divider(void);
+uint32_t mco_output_frequency_hz(void);
+uint32_t mco_sysclk_frequency_hz(void);
+
+#endif

@@ -1,1 +1,25 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜]LÈàÄÉ} (‘•™¥¹”]LÈàÄÉ} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø((¼¨%¹¥¥…±¥é„AÄÈ½µ¼QäÁÉ•Á…É„]PÁ…É„µ•‘¥È±½ÌÁÕ±Í½Ì¸€¨¼)Ù½¥İÌÈàÄÉ}¥¹¥Ğ¡Ù½¥¤ì((¼¨©ÕÍÑ„½±½È‰…Í”ä‰É¥±±¼‘¥¥Ñ…°°…µ‰½Ì•¸•°É…¹¼€À¸¸ÈÔÔ¸€¨¼)Ù½¥İÌÈàÄÉ}Í•Ñ}Éˆ¡Õ¥¹Ğá}ĞÉ•°Õ¥¹Ğá}ĞÉ••¸°Õ¥¹Ğá}Ğ‰±Õ”¤ì)Ù½¥İÌÈàÄÉ}Í•Ñ}‰É¥¡Ñ¹•ÍÌ¡Õ¥¹Ğá}Ğ‰É¥¡Ñ¹•ÍÌ¤ì)Ù½¥İÌÈàÄÉ}ÑÕÉ¹}½™˜¡Ù½¥¤ì(¼¨¹¥•¹‘”±½ÌÁÉ¥µ•É½Ì€À¸¸ĞÃµá•±•Ì•¸Ù•É‘”Á…É„¥¹‘¥…È•°ÁÕ¹Ñ…©”‘•°©Õ•¼¸€¨¼)Ù½¥İÌÈàÄÉ}Í•Ñ}Í½É”¡Õ¥¹Ğá}ĞÍ½É”¤ì((¼¨QÉ…¹Íµ¥Ñ”•°™É…µ”Á•¹‘¥•¹Ñ”ì±±…µ…ÈÉ•Á•Ñ¥‘…µ•¹Ñ”‘•Í‘”…ÁÁ}±½½À ¤¸€¨¼)Ù½¥İÌÈàÄÉ}ÕÁ‘…Ñ”¡Ù½¥¤ì((¼¨Y…±½É•Ì…ÑÕ…±•ÌÁ…É„±½Ì½µ…¹‘½ÌÍÑ…ÑÕÌä±„Á…¹Ñ…±±„=1¸€¨¼)Õ¥¹Ğá}ĞİÌÈàÄÉ}É•¡Ù½¥¤ì)Õ¥¹Ğá}ĞİÌÈàÄÉ}É••¸¡Ù½¥¤ì)Õ¥¹Ğá}ĞİÌÈàÄÉ}‰±Õ”¡Ù½¥¤ì)Õ¥¹Ğá}ĞİÌÈàÄÉ}‰É¥¡Ñ¹•ÍÌ¡Ù½¥¤ì((•¹‘¥˜
+#ifndef WS2812_H
+#define WS2812_H
+
+#include <stdint.h>
+
+/* Inicializa PB12 como DATA y prepara DWT para medir los pulsos. */
+void ws2812_init(void);
+
+/* Ajusta color base y brillo digital, ambos en el rango 0..255. */
+void ws2812_set_rgb(uint8_t red, uint8_t green, uint8_t blue);
+void ws2812_set_brightness(uint8_t brightness);
+void ws2812_turn_off(void);
+/* Enciende los primeros 0..4 pÃ­xeles en verde para indicar el puntaje del juego. */
+void ws2812_set_score(uint8_t score);
+
+/* Transmite el frame pendiente; llamar repetidamente desde app_loop(). */
+void ws2812_update(void);
+
+/* Valores actuales para los comandos status y la pantalla OLED. */
+uint8_t ws2812_red(void);
+uint8_t ws2812_green(void);
+uint8_t ws2812_blue(void);
+uint8_t ws2812_brightness(void);
+
+#endif

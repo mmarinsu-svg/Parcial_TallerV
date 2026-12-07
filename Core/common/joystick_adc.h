@@ -1,1 +1,22 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜)=eMQ%-}} (‘•™¥¹”)=eMQ%-}} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø((¼¨Ä€ÄÈµ‰¥ĞèAÀ½AÄ°Q%4ÌQI<°5¥ÉÕ±…ÈÁ…É„±…Ì±•ÑÕÉ…ÌÙ¥Ù…Ì¸€¨¼)Ù½¥©½åÍÑ¥­}…‘}¥¹¥Ğ¡Ù½¥¤ì((¼¨•ÙÕ•±Ù”±„±•ÑÕÉ„·…ÌÉ•¥•¹Ñ”‘”±½Ì‘½Ì…¹…±•Ì°•¹ÑÉ”€Àä€ĞÀäÔ¸€¨¼)Ù½¥©½åÍÑ¥­}…‘}É•…¡Õ¥¹ĞÄÙ}Ğ€©à°Õ¥¹ĞÄÙ}Ğ€©ä¤ì((¼¨…ÁÑÕÉ„€ÔÄÈµÕ•ÍÑÉ…ÌÁ½È…¹…°„±„Ñ…Í„½¹™¥ÕÉ…‘„ä•áÁ½¹”…µ‰½Ì…ÉÉ•±½Ì¸€¨¼)Õ¥¹Ğá}Ğ©½åÍÑ¥­}…‘}Í•Ñ}…ÁÑÕÉ•}É…Ñ”¡Õ¥¹ĞÌÉ}ĞÍ…µÁ±•Í}Á•É}Í•½¹¤ì)Õ¥¹ĞÌÉ}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}É…Ñ”¡Ù½¥¤ì)Õ¥¹Ğá}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}ÍÑ…ÉĞ¡Ù½¥¤ì)Õ¥¹Ğá}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}Í•ÉÙ¥”¡Ù½¥¤ì)Õ¥¹Ğá}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}¥Í}ÉÕ¹¹¥¹œ¡Ù½¥¤ì)Õ¥¹Ğá}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}¥Í}…Ù…¥±…‰±”¡Ù½¥¤ì)Õ¥¹ĞÄÙ}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}à¡Õ¥¹ĞÄÙ}Ğ¥¹‘•à¤ì)Õ¥¹ĞÄÙ}Ğ©½åÍÑ¥­}…‘}…ÁÑÕÉ•}ä¡Õ¥¹ĞÄÙ}Ğ¥¹‘•à¤ì((•¹‘¥˜(
+#ifndef JOYSTICK_ADC_H
+#define JOYSTICK_ADC_H
+
+#include <stdint.h>
+
+/* ADC1 12-bit: PA0/PA1, TIM3 TRGO, DMA circular para las lecturas vivas. */
+void joystick_adc_init(void);
+
+/* Devuelve la lectura mÃ¡s reciente de los dos canales, entre 0 y 4095. */
+void joystick_adc_read(uint16_t *x, uint16_t *y);
+
+/* Captura 512 muestras por canal a la tasa configurada y expone ambos arreglos. */
+uint8_t joystick_adc_set_capture_rate(uint32_t samples_per_second);
+uint32_t joystick_adc_capture_rate(void);
+uint8_t joystick_adc_capture_start(void);
+uint8_t joystick_adc_capture_service(void);
+uint8_t joystick_adc_capture_is_running(void);
+uint8_t joystick_adc_capture_is_available(void);
+uint16_t joystick_adc_capture_x(uint16_t index);
+uint16_t joystick_adc_capture_y(uint16_t index);
+
+#endif

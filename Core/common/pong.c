@@ -1,1 +1,90 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^t¥¹±Õ‘”€‰Á½¹œ¹ ˆ((¥¹±Õ‘”€‰½±•‘}ÍÍÄÌÀØ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰ÝÌÈàÄÈ¹ ˆ((¼¨I•™•É•¹¥„è)•É•µä]¥±Í½¸°É‘Õ¥¹½}A½¹œ€¡	dµ9€Ð¸À¤°¥Ñ!Õˆ¸(€€ÍÑ”·Í‘Õ±¼Í”•ÍÉ¥‰§ÌÁ…É„•ÍÑ„…ÁÀMQ4ÌÈ€¨¼((‘•™¥¹”A1}5%9}d€€ÄÅT(‘•™¥¹”A1}5a}d€€ÐåT(‘•™¥¹”	11}5%9}d€€€€ÄÈ(‘•™¥¹”	11}5a}d€€€€Ôä(‘•™¥¹”	11}5%9}`€€€€€à(‘•™¥¹”	11}5a}`€€€ÄÈÌ(‘•™¥¹”M=I}Q=}]%8€€€ÑT(‘•™¥¹”I5}5L€€€€€€ÜÁT()ÍÑ…Ñ¥Œ¥¹ÐÄÙ}Ð‰…±±}àì)ÍÑ…Ñ¥Œ¥¹ÐÄÙ}Ð‰…±±}äì)ÍÑ…Ñ¥Œ¥¹Ðá}Ð‰…±±}‘àì)ÍÑ…Ñ¥Œ¥¹Ðá}Ð‰…±±}‘äì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÁ…‘‘±•}äì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}ÐÍ½É”ì)ÍÑ…Ñ¥ŒÕ¥¹Ðá}Ð™¥¹¥Í¡•ì)ÍÑ…Ñ¥ŒÕ¥¹ÐÌÉ}Ð±…ÍÑ}™É…µ•}µÌì((¼¨MÑ…ÉÑÌ„Ý…±°A½¹œÉ½Õ¹…¹±•…ÉÌ…±°™½ÕÈÍ½É”1Ì¸€¨¼)Ù½¥Á½¹}ÍÑ…ÉÐ¡Ù½¥¤)ì(€€€‰…±±}à€ô€ààì(€€€‰…±±}ä€ô€ÌÐì(€€€‰…±±}‘à€ô€´Èì(€€€‰…±±}‘ä€ô€Äì(€€€Á…‘‘±•}ä€ô€ÈÝTì(€€€Í½É”€ô€ÁTì(€€€™¥¹¥Í¡•€ô€ÁTì(€€€±…ÍÑ}™É…µ•}µÌ€ô!1}•ÑQ¥¬ ¤ì(€€€ÝÌÈàÄÉ}Í•Ñ}‰É¥¡Ñ¹•ÍÌ ÔÁT¤ì€¼¨°‰É¥±±¼‘”±½Ì1Ì‘•°©Õ•¼ÅÕ•‘„±¥µ¥Ñ…‘¼„€ÔÀ¼ÈÔÔ¸€¨¼(€€€ÝÌÈàÄÉ}ÑÕÉ¹}½™˜ ¤ì(€€€½±•‘}ÍÍÄÌÀÙ}Í¡½Ý}Á½¹œ ¡Õ¥¹Ðá}Ð¥‰…±±}à°€¡Õ¥¹Ðá}Ð¥‰…±±}ä°(€€€€€€€€€€€€€€€€€€€€€€€€€€Á…‘‘±•}ä°Í½É”°™¥¹¥Í¡•¤ì)ô((¼¨5…ÁÌ©½åÍÑ¥¬YIäÑ¼Ñ¡”Ù•ÉÑ¥…°±½…Ñ¥½¸½˜Ñ¡”Á…‘‘±”¸€¨¼)Ù½¥Á½¹}Í•Ñ}Á…‘‘±•}™É½µ}…‘Œ¡Õ¥¹ÐÄÙ}ÐÙ•ÉÑ¥…±}…á¥Ì¤)ì(€€€¥˜€¡Ù•ÉÑ¥…±}…á¥Ì€ø€ÐÀäÕT¤Ù•ÉÑ¥…±}…á¥Ì€ô€ÐÀäÕTì(€€€Á…‘‘±•}ä€ô€¡Õ¥¹Ðá}Ð¤¡A1}5%9}d€¬(€€€€€€€€€€€€€€€ ¡Õ¥¹ÐÌÉ}Ð¥Ù•ÉÑ¥…±}…á¥Ì€¨€¡A1}5a}d€´A1}5%9}d¤¤€¼€ÐÀäÕT¤ì)ô((¼¨‘Ù…¹•ÌÑ¡”‰…±°½¸„™¥á•Ñ¥µ”ÍÑ•À°‰½Õ¹¥¹œ…ÐÝ…±±Ì…¹Ñ¡”©½åÍÑ¥¬Á…‘‘±”¸€¨¼)Ù½¥Á½¹}ÕÁ‘…Ñ”¡Ù½¥¤)ì(€€€Õ¥¹ÐÌÉ}Ð¹½Ü€ô!1}•ÑQ¥¬ ¤ì(€€€¥˜€ ¡™¥¹¥Í¡•€„ô€ÁT¤ñð€ ¡¹½Ü€´±…ÍÑ}™É…µ•}µÌ¤€ðI5}5L¤¤É•ÑÕÉ¸ì(€€€±…ÍÑ}™É…µ•}µÌ€ô¹½Üì((€€€‰…±±}à€¬ô‰…±±}‘àì(€€€‰…±±}ä€¬ô‰…±±}‘äì(€€€¥˜€ ¡‰…±±}ä€ðô	11}5%9}d¤ñð€¡‰…±±}ä€øô	11}5a}d¤¤‰…±±}‘ä€ô€µ‰…±±}‘äì(€€€¥˜€¡‰…±±}ä€ð	11}5%9}d¤‰…±±}ä€ô	11}5%9}dì(€€€¥˜€¡‰…±±}ä€ø	11}5a}d¤‰…±±}ä€ô	11}5a}dì((€€€¥˜€¡‰…±±}à€øô	11}5a}`¤ì(€€€€€€€‰…±±}à€ô	11}5a}`ì(€€€€€€€‰…±±}‘à€ô€´Èì(€€€€€€€¥˜€¡Í½É”€ðM=I}Q=}]%8¤Í½É”¬¬ì(€€€€€€€ÝÌÈàÄÉ}Í•Ñ}Í½É”¡Í½É”¤ì€¼¨=¹”É••¸Á¥á•°±¥¡ÑÌ™½È•… Á½¥¹Ð¸€¨¼(€€€€€€€¥˜€¡Í½É”€øôM=I}Q=}]%8¤™¥¹¥Í¡•€ô€ÅTì(€€€ô•±Í”¥˜€ ¡‰…±±}‘à€ð€À¤€˜˜€¡‰…±±}à€ðô	11}5%9}`¤¤ì(€€€€€€€¥¹ÐÄÙ}Ð‰…±±}•¹Ñ•É}ä€ô‰…±±}ä€¬€Äì(€€€€€€€¥¹ÐÄÙ}ÐÁ…‘‘±•}‰½ÑÑ½´€ô€¡¥¹ÐÄÙ}Ð¥Á…‘‘±•}ä€¬€ÄÌì(€€€€€€€¥˜€ ¡‰…±±}•¹Ñ•É}ä€øô€¡¥¹ÐÄÙ}Ð¥Á…‘‘±•}ä¤€˜˜€¡‰…±±}•¹Ñ•É}ä€ðôÁ…‘‘±•}‰½ÑÑ½´¤¤ì(€€€€€€€€€€€‰…±±}à€ô	11}5%9}`ì(€€€€€€€€€€€‰…±±}‘à€ô€Èì(€€€€€€€ô•±Í”ì(€€€€€€€€€€€¥˜€¡Í½É”€ø€ÁT¤Í½É”´´ì(€€€€€€€€€€€ÝÌÈàÄÉ}Í•Ñ}Í½É”¡Í½É”¤ì€¼¨µ¥ÍÍ•‰…±°ÑÕÉ¹Ì½¹”Í½É”Á¥á•°½™˜¸€¨¼(€€€€€€€€€€€‰…±±}à€ô€ààì(€€€€€€€€€€€‰…±±}ä€ô€ÌÐì(€€€€€€€€€€€‰…±±}‘à€ô€´Èì(€€€€€€€€€€€‰…±±}‘ä€ô€¡‰…±±}‘ä€ð€À¤€ü€´Ä€è€Äì(€€€€€€€ô(€€€ô((€€€½±•‘}ÍÍÄÌÀÙ}Í¡½Ý}Á½¹œ ¡Õ¥¹Ðá}Ð¥‰…±±}à°€¡Õ¥¹Ðá}Ð¥‰…±±}ä°(€€€€€€€€€€€€€€€€€€€€€€€€€€Á…‘‘±•}ä°Í½É”°™¥¹¥Í¡•¤ì)ô(
+#include "pong.h"
+
+#include "oled_ssd1306.h"
+#include "stm32f4xx_hal.h"
+#include "ws2812.h"
+
+/* Referencia: Jeremy Wilson, Arduino_Pong (CC BY-NC 4.0), GitHub.
+   Este mÃ³dulo se escribiÃ³ para esta app STM32 */
+
+#define PADDLE_MIN_Y  11U
+#define PADDLE_MAX_Y  49U
+#define BALL_MIN_Y    12
+#define BALL_MAX_Y    59
+#define BALL_MIN_X     8
+#define BALL_MAX_X   123
+#define SCORE_TO_WIN   4U
+#define FRAME_MS      70U
+
+static int16_t ball_x;
+static int16_t ball_y;
+static int8_t ball_dx;
+static int8_t ball_dy;
+static uint8_t paddle_y;
+static uint8_t score;
+static uint8_t finished;
+static uint32_t last_frame_ms;
+
+/* Starts a wall Pong round and clears all four score LEDs. */
+void pong_start(void)
+{
+    ball_x = 88;
+    ball_y = 34;
+    ball_dx = -2;
+    ball_dy = 1;
+    paddle_y = 27U;
+    score = 0U;
+    finished = 0U;
+    last_frame_ms = HAL_GetTick();
+    ws2812_set_brightness(50U); /* El brillo de los LEDs del juego queda limitado a 50/255. */
+    ws2812_turn_off();
+    oled_ssd1306_show_pong((uint8_t)ball_x, (uint8_t)ball_y,
+                           paddle_y, score, finished);
+}
+
+/* Maps joystick VRy to the vertical location of the paddle. */
+void pong_set_paddle_from_adc(uint16_t vertical_axis)
+{
+    if (vertical_axis > 4095U) vertical_axis = 4095U;
+    paddle_y = (uint8_t)(PADDLE_MIN_Y +
+               ((uint32_t)vertical_axis * (PADDLE_MAX_Y - PADDLE_MIN_Y)) / 4095U);
+}
+
+/* Advances the ball on a fixed time step, bouncing at walls and the joystick paddle. */
+void pong_update(void)
+{
+    uint32_t now = HAL_GetTick();
+    if ((finished != 0U) || ((now - last_frame_ms) < FRAME_MS)) return;
+    last_frame_ms = now;
+
+    ball_x += ball_dx;
+    ball_y += ball_dy;
+    if ((ball_y <= BALL_MIN_Y) || (ball_y >= BALL_MAX_Y)) ball_dy = -ball_dy;
+    if (ball_y < BALL_MIN_Y) ball_y = BALL_MIN_Y;
+    if (ball_y > BALL_MAX_Y) ball_y = BALL_MAX_Y;
+
+    if (ball_x >= BALL_MAX_X) {
+        ball_x = BALL_MAX_X;
+        ball_dx = -2;
+        if (score < SCORE_TO_WIN) score++;
+        ws2812_set_score(score); /* One green pixel lights for each point. */
+        if (score >= SCORE_TO_WIN) finished = 1U;
+    } else if ((ball_dx < 0) && (ball_x <= BALL_MIN_X)) {
+        int16_t ball_center_y = ball_y + 1;
+        int16_t paddle_bottom = (int16_t)paddle_y + 13;
+        if ((ball_center_y >= (int16_t)paddle_y) && (ball_center_y <= paddle_bottom)) {
+            ball_x = BALL_MIN_X;
+            ball_dx = 2;
+        } else {
+            if (score > 0U) score--;
+            ws2812_set_score(score); /* A missed ball turns one score pixel off. */
+            ball_x = 88;
+            ball_y = 34;
+            ball_dx = -2;
+            ball_dy = (ball_dy < 0) ? -1 : 1;
+        }
+    }
+
+    oled_ssd1306_show_pong((uint8_t)ball_x, (uint8_t)ball_y,
+                           paddle_y, score, finished);
+}

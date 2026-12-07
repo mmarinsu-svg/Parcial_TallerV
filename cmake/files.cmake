@@ -1,1 +1,10 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^tŒ‘Í½ÕÉ•ÌÑ¼•á•ÕÑ…‰±”½±¥‰É…Éä)Ñ…É•Ñ}Í½ÕÉ•Ì ‘íAI=)Q}95ôAI%YQ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½MÉŒ½ÍåÍ…±°¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½MÉŒ½ÍåÍµ•´¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½MÉŒ½ÍÑ…ÉÑÕÁ}ÍÑ´ÌÉ˜ÐÄÅáà¹Lˆ(¤()½¹™¥ÕÉ•}™¥±” ˆ‘í5-}UII9Q}M=UI}%Iô½ÍÑ´ÌÉ˜ÐÄÅá•}™±…Í ¹±ˆ€ˆ‘í5-}UII9Q}	%9Ie}%Iôˆ=Ae=91d¤()Í•Ñ}Ñ…É•Ñ}ÁÉ½Á•ÉÑ¥•Ì ‘íAI=)Q}95ôAI=AIQ%L1%9-}A9L€ˆ‘í5-}UII9Q}	%9Ie}%Iô½ÍÑ´ÌÉ˜ÐÄÅá•}™±…Í ¹±ˆ¤(
+# Add sources to executable/library
+target_sources(${PROJECT_NAME} PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src/syscall.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src/sysmem.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src/startup_stm32f411xx.S"
+)
+
+configure_file("${CMAKE_CURRENT_SOURCE_DIR}/stm32f411xe_flash.ld" "${CMAKE_CURRENT_BINARY_DIR}" COPYONLY)
+
+set_target_properties(${PROJECT_NAME} PROPERTIES LINK_DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/stm32f411xe_flash.ld")

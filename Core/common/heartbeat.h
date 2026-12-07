@@ -1,1 +1,9 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜!IQ	Q} (‘•™¥¹”!IQ	Q} ((¥¹±Õ‘”€ñÍÑ‘¥¹Ğ¹ ø((¼¨%¹¥¥…±¥é„•°1‘”•ÍÑ…‘¼½·é¸ä±¼½¹µÕÑ„…‘„Ñ½±•}µÌµ¥±¥Í•Õ¹‘½Ì¸€¨¼)Ù½¥¡•…ÉÑ‰•…Ñ}¥¹¥Ğ¡Õ¥¹ĞÌÉ}ĞÑ½±•}µÌ¤ì((•¹‘¥˜€¼¨!IQ	Q} €¨¼(
+#ifndef HEARTBEAT_H
+#define HEARTBEAT_H
+
+#include <stdint.h>
+
+/* Inicializa el LED de estado comÃºn y lo conmuta cada toggle_ms milisegundos. */
+void heartbeat_init(uint32_t toggle_ms);
+
+#endif /* HEARTBEAT_H */

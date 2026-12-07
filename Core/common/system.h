@@ -1,1 +1,10 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥™¹‘•˜MeMQ5} (‘•™¥¹”MeMQ5} ((¼¨½¹™¥ÕÉ„!M$°1MäMeM1,„€ÄÀÀ5!è…¹Ñ•Ì‘”¥¹¥¥…È±½ÌÍ•ÉÙ¥¥½Ì½µÕ¹•Ì¸€¨¼)Ù½¥MåÍÑ•µ±½­}½¹™¥œ¡Ù½¥¤ì((¼¨•Ñ¥•¹”±„…Á±¥…§Í¸•¸Õ¸•ÍÑ…‘¼É•½¹½¥‰±”Í¤™…±±„Õ¹„¥¹¥¥…±¥é…§Í¸ËµÑ¥„¸€¨¼)Ù½¥ÉÉ½É}!…¹‘±•È¡Ù½¥¤ì((•¹‘¥˜€¼¨MeMQ5} €¨¼(
+#ifndef SYSTEM_H
+#define SYSTEM_H
+
+/* Configura HSI, LSE y SYSCLK a 100 MHz antes de iniciar los servicios comunes. */
+void SystemClock_Config(void);
+
+/* Detiene la aplicaciÃ³n en un estado reconocible si falla una inicializaciÃ³n crÃ­tica. */
+void Error_Handler(void);
+
+#endif /* SYSTEM_H */

@@ -1,1 +1,152 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^tŒQ¡¥Ì¥Ì„•¹•É¥ŒÑ½½±¡…¥¸ÍÕÁÁ½ÉÐ™¥±”Ñ¼ÍÕÁÁ½ÉÐÑ…É•Ð()Í•Ð¡5-}MeMQ5}95€€€€€€€€€€€€€€•¹•É¥Œ¤)Í•Ð¡5-}MeMQ5}AI=MM=H€€€€€€€€€…É´¤((ŒM½µ”Ñ…É•Ð‘•Ù¥”É•±…Ñ•‘•™…Õ±ÐÍ•ÑÑ¥¹Ì)¥˜¡ATMQIEU0€‰½ÉÑ•àµ4Àˆ¤(€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´À¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4À¬ˆ¤(€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÁÁ±ÕÌ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4Äˆ¤(€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ä¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4Ìˆ¤(€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ì¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4Ðˆ¤(€¥˜¡ATMQIEU0€‰MA}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ð€µµ™ÁÔõ™ÁØÐµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í” ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ð¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4Üˆ¤(€¥˜¡ATMQIEU0€‰A}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ü€µµ™ÁÔõ™ÁØÔµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í•¥˜¡ATMQIEU0€‰MA}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ü€µµ™ÁÔõ™ÁØÔµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í” ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´Ü¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4ÈÌˆ¤(€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÈÌ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4ÌÌˆ¤(€¥˜¡ATMQIEU0€‰MA}ATˆ¤(€€€¥˜¡M@MQIEU0€‰M@ˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÌ€µµ™ÁÔõ™ÁØÔµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÌ­¹½‘ÍÀ€µµ™ÁÔõ™ÁØÔµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•¹‘¥˜ ¤(€•±Í” ¤(€€€¥˜¡M@MQIEU0€‰M@ˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÌ¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÌ­¹½‘ÍÀ¤(€€€•¹‘¥˜ ¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4ÌÕ@ˆ¤(€¥˜¡ATMQIEU0€‰MA}ATˆ¤(€€€¥˜¡M@MQIEU0€‰M@ˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÕÀ€µµ™ÁÔõ™ÁØÔµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÕÀ­¹½‘ÍÀ€µµ™ÁÔõ™ÁØÔµÍÀµÄØ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•¹‘¥˜ ¤(€•±Í” ¤(€€€¥˜¡M@MQIEU0€‰M@ˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÕÀ¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÌÕÀ­¹½‘ÍÀ¤(€€€•¹‘¥˜ ¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4ÔÔˆ¤(€¥˜¡ATMQIEU0€‰9=}ATˆ¤(€€€¥˜¡5YMQIEU0€‰9=}5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÔÔ­¹½™À­¹½µÙ”¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÔÔ­¹½™À¤(€€€•¹‘¥˜ ¤(€•±Í” ¤(€€€¥˜¡5YMQIEU0€‰9=}5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÔÔ­¹½µÙ”€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í•¥˜¡5YMQIEU0€‰5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÔÔ­¹½µÙ”¹™À€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´ÔÔ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•¹‘¥˜ ¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµ4àÔˆ¤(€¥˜¡ATMQIEU0€‰9=}ATˆ¤(€€€¥˜¡5YMQIEU0€‰9=}5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´àÔ­¹½™À­¹½µÙ”¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´àÔ­¹½™À¤(€€€•¹‘¥˜ ¤(€•±Í” ¤(€€€¥˜¡5YMQIEU0€‰9=}5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´àÔ­¹½µÙ”€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í•¥˜¡5YMQIEU0€‰5Yˆ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´àÔ­¹½µÙ”¹™À€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•±Í” ¤(€€€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ´àÔ€µµ™±½…Ðµ…‰¤õ¡…É¤(€€€•¹‘¥˜ ¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµÔˆ¤(€¥˜¡ATMQIEU0€‰A}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„Ô­¹½Í¥µ€µµ™ÁÔõ…ÕÑ¼€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í” ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„Ô­¹½Í¥µ­¹½™À¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµÜˆ¤(€¥˜¡ATMQIEU0€‰A}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„Ü­¹½Í¥µ€µµ™ÁÔõ…ÕÑ¼€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í” ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„Ü­¹½Í¥µ­¹½™À¤(€•¹‘¥˜ ¤)•±Í•¥˜¡ATMQIEU0€‰½ÉÑ•àµäˆ¤(€¥˜¡ATMQIEU0€‰A}ATˆ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„ä­¹½Í¥µ€µµ™ÁÔõ…ÕÑ¼€µµ™±½…Ðµ…‰¤õ¡…É¤(€•±Í” ¤(€€€Í•Ð¡AU}1L€µµÁÔõ½ÉÑ•àµ„ä­¹½Í¥µ­¹½™À¤(€•¹‘¥˜ ¤)•¹‘¥˜ ¤()¥˜¡	eQ}=IHMQIEU0€‰1¥ÑÑ±”µ•¹‘¥…¸ˆ¤(€Í•Ð¡AU}1L€‘íAU}1Mô€µµ±¥ÑÑ±”µ•¹‘¥…¸¤)•±Í•¥˜¡	eQ}=IHMQIEU0€‰	¥œµ•¹‘¥…¸ˆ¤(€Í•Ð¡AU}1L€‘íAU}1Mô€µµ‰¥œµ•¹‘¥…¸¤)•¹‘¥˜ ¤()Í•Ð¡AU}1L€‘íAU}1Mô€µµÑ¡Õµˆ¤()¥˜¡MUIMQIEU0€‰M•ÕÉ”ˆ=HMUIMQIEU0€‰M•ÕÉ”µ½¹±äˆ¤(€Í•Ð¡}MUI€µµµÍ”¤)•¹‘¥˜ ¤((ŒM½µ”‘•™…Õ±ÐÍ•ÑÑ¥¹Ì(Œ…É´µ¹½¹”µ•…‰¤´µÕÍÐ‰”Á…ÉÐ½˜Á…Ñ •¹Ù¥É½¹µ•¹Ð)Í•Ð¡Q==1!%9}AI%`€€€€€€€€€€€€€€€…É´µ¹½¹”µ•…‰¤´¤)Í•Ð¡1L€€€€€€€€€€€€€€€€€€€€€€€€€€€ˆµ™‘…Ñ„µÍ•Ñ¥½¹Ì€µ™™Õ¹Ñ¥½¸µÍ•Ñ¥½¹Ì€µ]°°´µŒµÍ•Ñ¥½¹Ì€µ]¹¼µ½µµ•¹Ðˆ¤)Í•Ð¡AA}1L€€€€€€€€€€€€€€€€€€€€€€€ˆ‘í1Mô€µ™¹¼µÉÑÑ¤€µ™¹¼µ•á•ÁÑ¥½¹Ì€µ™¹¼µÑ¡É•…‘Í…™”µÍÑ…Ñ¥Ìˆ¤()Í•Ð¡5-}}1L€€€€€€€€€€€€€€€€€€€‘í1Mô¤)Í•Ð¡5-}aa}1L€€€€€€€€€€€€€€€€€‘íAA}1Mô¤()Í•Ð¡5-}}=5A%1H€€€€€€€€€€€€€€€€‘íQ==1!%9}AI%aõŒ¤)Í•Ð¡5-}M5}=5A%1H€€€€€€€€€€€€€€‘í5-}}=5A%1Iô¤)Í•Ð¡5-}aa}=5A%1H€€€€€€€€€€€€€€‘íQ==1!%9}AI%aõœ¬¬¤)Í•Ð¡5-}=	)=Ad€€€€€€€€€€€€€€€€€€€‘íQ==1!%9}AI%aõ½‰©½Áä¤)Í•Ð¡5-}M%i€€€€€€€€€€€€€€€€€€€€€€‘íQ==1!%9}AI%aõÍ¥é”¤()Í•Ð¡5-}aUQ	1}MU%a}M4€€€€€ˆ¹•±˜ˆ¤)Í•Ð¡5-}aUQ	1}MU%a}€€€€€€€ˆ¹•±˜ˆ¤)Í•Ð¡5-}aUQ	1}MU%a}a`€€€€€ˆ¹•±˜ˆ¤()Í•Ð¡5-}QIe}=5A%1}QIQ}QeAMQQ%}1%	IId¤()Í•Ð¡5-}}1M}	U€ˆˆ¤)Í•Ð¡5-}aa}1M}	U€ˆˆ¤)Í•Ð¡5-}M5}1M}	U€ˆˆ¤)Í•Ð¡5-}a}1%9-I}1M}	U€ˆˆ¤()Í•Ð¡5-}}1M}I1M€ˆˆ¤)Í•Ð¡5-}aa}1M}I1M€ˆˆ¤)Í•Ð¡5-}M5}1M}I1M€ˆˆ¤)Í•Ð¡5-}a}1%9-I}1M}I1M€ˆˆ
+# This is a generic toolchain support file to support GCC target
+
+set(CMAKE_SYSTEM_NAME               Generic)
+set(CMAKE_SYSTEM_PROCESSOR          arm)
+
+# Some target device related default GCC settings
+if(CPU STREQUAL "Cortex-M0")
+  set(CPU_FLAGS -mcpu=cortex-m0)
+elseif(CPU STREQUAL "Cortex-M0+")
+  set(CPU_FLAGS -mcpu=cortex-m0plus)
+elseif(CPU STREQUAL "Cortex-M1")
+  set(CPU_FLAGS -mcpu=cortex-m1)
+elseif(CPU STREQUAL "Cortex-M3")
+  set(CPU_FLAGS -mcpu=cortex-m3)
+elseif(CPU STREQUAL "Cortex-M4")
+  if(FPU STREQUAL "SP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard)
+  else()
+    set(CPU_FLAGS -mcpu=cortex-m4)
+  endif()
+elseif(CPU STREQUAL "Cortex-M7")
+  if(FPU STREQUAL "DP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard)
+  elseif(FPU STREQUAL "SP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-m7 -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
+  else()
+    set(CPU_FLAGS -mcpu=cortex-m7)
+  endif()
+elseif(CPU STREQUAL "Cortex-M23")
+  set(CPU_FLAGS -mcpu=cortex-m23)
+elseif(CPU STREQUAL "Cortex-M33")
+  if(FPU STREQUAL "SP_FPU")
+    if(DSP STREQUAL "DSP")
+      set(CPU_FLAGS -mcpu=cortex-m33 -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m33+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
+    endif()
+  else()
+    if(DSP STREQUAL "DSP")
+      set(CPU_FLAGS -mcpu=cortex-m33)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m33+nodsp)
+    endif()
+  endif()
+elseif(CPU STREQUAL "Cortex-M35P")
+  if(FPU STREQUAL "SP_FPU")
+    if(DSP STREQUAL "DSP")
+      set(CPU_FLAGS -mcpu=cortex-m35p -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m35p+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard)
+    endif()
+  else()
+    if(DSP STREQUAL "DSP")
+      set(CPU_FLAGS -mcpu=cortex-m35p)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m35p+nodsp)
+    endif()
+  endif()
+elseif(CPU STREQUAL "Cortex-M55")
+  if(FPU STREQUAL "NO_FPU")
+    if(MVE STREQUAL "NO_MVE")
+      set(CPU_FLAGS -mcpu=cortex-m55+nofp+nomve)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m55+nofp)
+    endif()
+  else()
+    if(MVE STREQUAL "NO_MVE")
+      set(CPU_FLAGS -mcpu=cortex-m55+nomve -mfloat-abi=hard)
+    elseif(MVE STREQUAL "MVE")
+      set(CPU_FLAGS -mcpu=cortex-m55+nomve.fp -mfloat-abi=hard)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m55 -mfloat-abi=hard)
+    endif()
+  endif()
+elseif(CPU STREQUAL "Cortex-M85")
+  if(FPU STREQUAL "NO_FPU")
+    if(MVE STREQUAL "NO_MVE")
+      set(CPU_FLAGS -mcpu=cortex-m85+nofp+nomve)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m85+nofp)
+    endif()
+  else()
+    if(MVE STREQUAL "NO_MVE")
+      set(CPU_FLAGS -mcpu=cortex-m85+nomve -mfloat-abi=hard)
+    elseif(MVE STREQUAL "MVE")
+      set(CPU_FLAGS -mcpu=cortex-m85+nomve.fp -mfloat-abi=hard)
+    else()
+      set(CPU_FLAGS -mcpu=cortex-m85 -mfloat-abi=hard)
+    endif()
+  endif()
+elseif(CPU STREQUAL "Cortex-A5")
+  if(FPU STREQUAL "DP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-a5+nosimd -mfpu=auto -mfloat-abi=hard)
+  else()
+    set(CPU_FLAGS -mcpu=cortex-a5+nosimd+nofp)
+  endif()
+elseif(CPU STREQUAL "Cortex-A7")
+  if(FPU STREQUAL "DP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-a7+nosimd -mfpu=auto -mfloat-abi=hard)
+  else()
+    set(CPU_FLAGS -mcpu=cortex-a7+nosimd+nofp)
+  endif()
+elseif(CPU STREQUAL "Cortex-A9")
+  if(FPU STREQUAL "DP_FPU")
+    set(CPU_FLAGS -mcpu=cortex-a9+nosimd -mfpu=auto -mfloat-abi=hard)
+  else()
+    set(CPU_FLAGS -mcpu=cortex-a9+nosimd+nofp)
+  endif()
+endif()
+
+if(BYTE_ORDER STREQUAL "Little-endian")
+  set(CPU_FLAGS ${CPU_FLAGS} -mlittle-endian)
+elseif(BYTE_ORDER STREQUAL "Big-endian")
+  set(CPU_FLAGS ${CPU_FLAGS} -mbig-endian)
+endif()
+
+set(CPU_FLAGS ${CPU_FLAGS} -mthumb)
+
+if(SECURE STREQUAL "Secure" OR SECURE STREQUAL "Secure-only")
+  set(CC_SECURE -mcmse)
+endif()
+
+# Some default GCC settings
+# arm-none-eabi- must be part of path environment
+set(TOOLCHAIN_PREFIX                arm-none-eabi-)
+set(FLAGS                           "-fdata-sections -ffunction-sections -Wl,--gc-sections -Wno-comment")
+set(CPP_FLAGS                       "${FLAGS} -fno-rtti -fno-exceptions -fno-threadsafe-statics")
+
+set(CMAKE_C_FLAGS                   ${FLAGS})
+set(CMAKE_CXX_FLAGS                 ${CPP_FLAGS})
+
+set(CMAKE_C_COMPILER                ${TOOLCHAIN_PREFIX}gcc)
+set(CMAKE_ASM_COMPILER              ${CMAKE_C_COMPILER})
+set(CMAKE_CXX_COMPILER              ${TOOLCHAIN_PREFIX}g++)
+set(CMAKE_OBJCOPY                   ${TOOLCHAIN_PREFIX}objcopy)
+set(CMAKE_SIZE                      ${TOOLCHAIN_PREFIX}size)
+
+set(CMAKE_EXECUTABLE_SUFFIX_ASM     ".elf")
+set(CMAKE_EXECUTABLE_SUFFIX_C       ".elf")
+set(CMAKE_EXECUTABLE_SUFFIX_CXX     ".elf")
+
+set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
+
+set(CMAKE_C_FLAGS_DEBUG "")
+set(CMAKE_CXX_FLAGS_DEBUG "")
+set(CMAKE_ASM_FLAGS_DEBUG "")
+set(CMAKE_EXE_LINKER_FLAGS_DEBUG "")
+
+set(CMAKE_C_FLAGS_RELEASE "")
+set(CMAKE_CXX_FLAGS_RELEASE "")
+set(CMAKE_ASM_FLAGS_RELEASE "")
+set(CMAKE_EXE_LINKER_FLAGS_RELEASE "")

@@ -1,1 +1,231 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¨5<Ä•¸Aàä½¹Í½±„‘”½µ…¹‘½ÌÁ½ÈUMIPÈ¸€¨¼(¥¹±Õ‘”€‰…ÁÀ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ(¥¹±Õ‘”€‰ÍåÍÑ•´¹ ˆ((¥¹±Õ‘”€ñÍÑ‘¥¼¹ ø(¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø((‘•™¥¹”UIQ}	U€€€€€€ÄÄÔÈÀÁT(‘•™¥¹”Ia}EUU}M%i€€ÄÈáT€€¼¨•‰”Í•ÈÁ½Ñ•¹¥„‘”‘½ÌÁ…É„ÕÍ…È±„·…Í…É„¸€¨¼(‘•™¥¹”1%9}M%i€€€€€€€ĞáT(‘•™¥¹”Qa}Q%5=UQ}5L€€ÄÀÁT((¼¨Õ•¹Ñ”•±•¥‘„Á…É„5<Äì•°A10•ÌMeM1,„€ÄÀÀ5!è•¸•ÍÑ”ÁÉ½å•Ñ¼¸€¨¼)ÑåÁ•‘•˜•¹Õ´ì5=}!M$°5=}1M°5=}A10ô5½M½ÕÉ”ì()ÍÑ…Ñ¥ŒUIQ}!…¹‘±•QåÁ••˜Õ…ÉĞÈì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÉá}‰åÑ”ì€€€€€€€€€€€€€€€€€€€€€¼¨	åÑ”ÅÕ”!0½µÁ±•Ñ„•¸…‘„%ID¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÉá}ÅÕ•Õ•mIa}EUU}M%itì)ÍÑ…Ñ¥ŒÙ½±…Ñ¥±”Õ¥¹ĞÄÙ}ĞÉá}¡•…ì€€€€€€€€€€€¼¨AÉ½‘ÕÑ½Èè¥¹Ñ•ÉÉÕÁ§Í¸UIP¸€¨¼)ÍÑ…Ñ¥ŒÙ½±…Ñ¥±”Õ¥¹ĞÄÙ}ĞÉá}Ñ…¥°ì€€€€€€€€€€€¼¨½¹ÍÕµ¥‘½Èè…ÁÁ}±½½À ¤¸€¨¼)ÍÑ…Ñ¥Œ¡…È±¥¹•m1%9}M%itì)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}Ğ±¥¹•}±•¸ì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ±¥¹•}Ñ½½}±½¹œì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}ĞÍ­¥Á}±˜ì)ÍÑ…Ñ¥Œ5½M½ÕÉ”µ½}Í½ÕÉ”€ô5=}A10ì€€€€€€¼¨ÉÉ…¹„µ½ÍÑÉ…¹‘¼•°·…á¥µ¼èA10€¼€Ä¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğµ½}‘¥Ù¥‘•È€ô€ÅTì((¼¨…±Õ±„±„±½¹¥ÑÕÉ•…°‘•°Ñ•áÑ¼Á…É„¹¼•¹Ù¥…È•°9U0™¥¹…°Á½ÈUIP¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}Í•¹¡½¹ÍĞ¡…È€©Ñ•áĞ¤)ì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€¡½¹ÍĞÕ¥¹Ğá}Ğ€¨¥Ñ•áĞ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¥¹ĞÄÙ}Ğ¥ÍÑÉ±•¸¡Ñ•áĞ¤°Qa}Q%5=UQ}5L¤ì)ô((¼¨QÉ…‘Õ”•°‘¥Ù¥Í½ÈÍ½±¥¥Ñ…‘¼…°…µÁ¼ÅÕ”•ÍÁ•É„±„!0‘”I¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ‘¥Ù¥‘•É}¡…°¡Õ¥¹ĞÌÉ}Ğ‘¥Ù¥‘•È¤)ì(€€€Íİ¥Ñ €¡‘¥Ù¥‘•È¤ì(€€€…Í”€ÉTèÉ•ÑÕÉ¸I}5=%Y|Èì(€€€…Í”€ÍTèÉ•ÑÕÉ¸I}5=%Y|Ìì(€€€…Í”€ÑTèÉ•ÑÕÉ¸I}5=%Y|Ğì(€€€…Í”€ÕTèÉ•ÑÕÉ¸I}5=%Y|Ôì(€€€‘•™…Õ±ĞèÉ•ÑÕÉ¸I}5=%Y|Äì(€€€ô)ô((¼¨…µ‰¥„Í½±¼±„Í—Å…°‘”Í…±¥‘„5<ÄìMeM1,Í”µ…¹Ñ¥•¹”„€ÄÀÀ5!è¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥…ÁÁ±å}µ¼¡Ù½¥¤)ì(€€€Õ¥¹ĞÌÉ}ĞÍ½ÕÉ”€ôI}5<ÅM=UI}A111,ì(€€€¥˜€¡µ½}Í½ÕÉ”€ôô5=}!M$¤Í½ÕÉ”€ôI}5<ÅM=UI}!M$ì(€€€¥˜€¡µ½}Í½ÕÉ”€ôô5=}1M¤Í½ÕÉ”€ôI}5<ÅM=UI}1Mì(€€€!1}I}5=½¹™¥œ¡I}5<Ä°Í½ÕÉ”°‘¥Ù¥‘•É}¡…°¡µ½}‘¥Ù¥‘•È¤¤ì)ô((¼¨•ÙÕ•±Ù”Ñ•áÑ¼ä™É•Õ•¹¥„¹½µ¥¹…°‘”±„™Õ•¹Ñ”Í•±•¥½¹…‘„¸€¨¼)ÍÑ…Ñ¥Œ½¹ÍĞ¡…È€©Í½ÕÉ•}¥¹™¼¡Õ¥¹ĞÌÉ}Ğ€©¡è¤)ì(€€€¥˜€¡µ½}Í½ÕÉ”€ôô5=}!M$¤ì€©¡è€ô!M%}Y1UìÉ•ÑÕÉ¸€‰!M$ˆìô(€€€¥˜€¡µ½}Í½ÕÉ”€ôô5=}1M¤ì€©¡è€ô1M}Y1UìÉ•ÑÕÉ¸€‰1Mˆìô(€€€€©¡è€ô!1}I}•ÑMåÍ±½­É•Ä ¤ì€¼¨Å×´A111,äMeM1,Í½¸…µ‰½Ì€ÄÀÀ5!è¸€¨¼(€€€É•ÑÕÉ¸€‰A111,ˆì)ô((¼¨5Õ•ÍÑÉ„™Õ•¹Ñ”°‘¥Ù¥Í½È°™É•Õ•¹¥„5<ÄäÉ•±½¨‘•°ÁÉ½•Í…‘½È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Ù½¥¤)ì(€€€Õ¥¹ĞÌÉ}Ğ¥¹ÁÕÑ}¡èì(€€€½¹ÍĞ¡…È€©¹…µ”€ôÍ½ÕÉ•}¥¹™¼ ™¥¹ÁÕÑ}¡è¤ì(€€€¡…ÈµÍlÄÄÉtì((€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µÍœ°Í¥é•½˜¡µÍœ¤°(€€€€€€€€€€€€€€€€€€€‰MeM1,ô•±Ô!èì5<ÄAàô•Ì€•±Ô!è€¼•±Ô€ô€•±Ô!éqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥!1}I}•ÑMåÍ±½­É•Ä ¤°¹…µ”°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥¥¹ÁÕÑ}¡è°€¡Õ¹Í¥¹•±½¹œ¥µ½}‘¥Ù¥‘•È°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¤¡¥¹ÁÕÑ}¡è€¼µ½}‘¥Ù¥‘•È¤¤ì(€€€Õ…ÉÑ}Í•¹¡µÍœ¤ì)ô((¼¨áÁ±¥„…‘„½µ…¹‘¼‘¥ÍÁ½¹¥‰±”•¸±„½¹Í½±„¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ¥¹Ñ}¡•±À¡Ù½¥¤)ì(€€€ÍÑ…Ñ¥Œ½¹ÍĞ¡…È¡•±Ámt€ô(€€€€€€€€‰½µ…¹‘½Ì€¡¹Ñ•È•©•ÕÑ„¤éqÉq¸ˆ(€€€€€€€€ˆ€µ¼¡Í¤€5Õ•ÍÑÉ„!M$€¡øÄØ5!è¤•¸5<Ä½Aà¹qÉq¸ˆ(€€€€€€€€ˆ€µ¼±Í”€5Õ•ÍÑÉ„1M€ ÌÈÜØà!è¹½µ¥¹…±•Ì¤•¸5<Ä½Aà¹qÉq¸ˆ(€€€€€€€€ˆ€µ¼Á±°€5Õ•ÍÑÉ„A111,€ ÄÀÀ5!è¤•¸5<Ä½Aà¹qÉq¸ˆ(€€€€€€€€ˆ€‘¥Ø8€€€¥Ù¥‘”5<Ä•¹ÑÉ”8ì8€ô€Ä°€È°€Ì°€Ğ¼€Ô¹qÉq¸ˆ(€€€€€€€€ˆ€ÍÑ…ÑÕÌ€€%¹™½Éµ„MeM1,°™Õ•¹Ñ”5<Ä°‘¥Ù¥Í½ÈäÍ…±¥‘„¹qÉq¸ˆ(€€€€€€€€ˆ€¡•±À€€€€5Õ•ÍÑÉ„•ÍÑ„…åÕ‘„¹qÉq¸ˆì(€€€Õ…ÉÑ}Í•¹¡¡•±À¤ì)ô((¼¨%¹Ñ•ÉÁÉ•Ñ„Õ¹„³µ¹•„ä½¹™¥Éµ„Á½ÈÍ•É¥…°…‘„½¹™¥ÕÉ…§Í¸…Á±¥…‘„¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥•á•ÕÑ•}½µµ…¹¡Ù½¥¤)ì(€€€¡…È…Élát€ôìÁôì(€€€¡…È•áÑÉ„ì(€€€Õ¹Í¥¹•¥¹Ğ‘¥Ù¥‘•Èì(€€€Õ¥¹Ğá}ĞÙ…±¥€ô€ÅTì((€€€¥˜€¡±¥¹•}Ñ½½}±½¹œ€„ô€ÁT¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰ÉÉ½Èè±¥¹•„µÕä±…É„¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡±¥¹•}±•¸€ôô€ÁT¤ì(€€€€€€€€¼¨¹Ñ•ÈÍ¥¸Ñ•áÑ¼Í½±¼ÙÕ•±Ù”„µ½ÍÑÉ…È•°ÁÉ½µÁĞ¸€¨¼(€€€ô•±Í”¥˜€ ¡ÍÑÉµÀ¡±¥¹”°€‰¡•±Àˆ¤€ôô€À¤ñğ€¡ÍÑÉµÀ¡±¥¹”°€ˆüˆ¤€ôô€À¤¤ì(€€€€€€€ÁÉ¥¹Ñ}¡•±À ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰ÍÑ…ÑÕÌˆ¤€ôô€À¤ì(€€€€€€€ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ ¤ì(€€€ô•±Í”¥˜€¡ÍÍ…¹˜¡±¥¹”°€‰µ¼€”İÌ€•Œˆ°…Éœ°€™•áÑÉ„¤€ôô€Ä¤ì(€€€€€€€¥˜€€€€€€¡ÍÑÉµÀ¡…Éœ°€‰¡Í¤ˆ¤€ôô€À¤µ½}Í½ÕÉ”€ô5=}!M$ì(€€€€€€€•±Í”¥˜€¡ÍÑÉµÀ¡…Éœ°€‰±Í”ˆ¤€ôô€À¤µ½}Í½ÕÉ”€ô5=}1Mì(€€€€€€€•±Í”¥˜€¡ÍÑÉµÀ¡…Éœ°€‰Á±°ˆ¤€ôô€À¤µ½}Í½ÕÉ”€ô5=}A10ì(€€€€€€€•±Í”Ù…±¥€ô€ÁTì((€€€€€€€¥˜€¡Ù…±¥€„ô€ÁT¤ì…ÁÁ±å}µ¼ ¤ìÁÉ¥¹Ñ}ÍÑ…ÑÕÌ ¤ìô(€€€€€€€•±Í”Õ…ÉÑ}Í•¹ ‰Õ•¹Ñ”¥¹Ù…±¥‘„è¡Í¤½±Í”½Á±±qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰‘¥Ø€•Ô€•Œˆ°€™‘¥Ù¥‘•È°€™•áÑÉ„¤€ôô€Ä¤€˜˜(€€€€€€€€€€€€€€€¡‘¥Ù¥‘•È€øô€ÅT¤€˜˜€¡‘¥Ù¥‘•È€ğô€ÕT¤¤ì(€€€€€€€µ½}‘¥Ù¥‘•È€ô‘¥Ù¥‘•Èì(€€€€€€€…ÁÁ±å}µ¼ ¤ì(€€€€€€€ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ ¤ì(€€€ô•±Í”ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰½µ…¹‘¼¥¹Ù…±¥‘¼ì•ÍÉ¥‰”¡•±À¹qÉq¸ˆ¤ì(€€€ô((€€€€¼¨1¥µÁ¥„±„³µ¹•„ä‘•©„…°ÕÍÕ…É¥¼±¥ÍÑ¼Á…É„•°Í¥Õ¥•¹Ñ”½µ…¹‘¼¸€¨¼(€€€±¥¹•}±•¸€ô€ÁTì(€€€±¥¹•}Ñ½½}±½¹œ€ô€ÁTì(€€€±¥¹•lÁt€ô€pÀœì(€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì)ô((¼¨ÕµÕ±„•°•¼äÕÍ„¹Ñ•È€¡H°1¼I1¤Á…É„•©•ÕÑ…È•°½µ…¹‘¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ½•ÍÍ}‰åÑ”¡Õ¥¹Ğá}ĞŒ¤)ì(€€€¥˜€ ¡Œ€ôô€q¸œ¤€˜˜€¡Í­¥Á}±˜€„ô€ÁT¤¤ìÍ­¥Á}±˜€ô€ÁTìÉ•ÑÕÉ¸ìô(€€€¥˜€ ¡Œ€ôô€qÈœ¤ñğ€¡Œ€ôô€q¸œ¤¤ì(€€€€€€€Í­¥Á}±˜€ô€¡Œ€ôô€qÈœ¤ì(€€€€€€€Õ…ÉÑ}Í•¹ ‰qÉq¸ˆ¤ì(€€€€€€€±¥¹•m±¥¹•}±•¹t€ô€pÀœì(€€€€€€€•á•ÕÑ•}½µµ…¹ ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô((€€€Í­¥Á}±˜€ô€ÁTì(€€€€¡Ù½¥¥!1}UIQ}QÉ…¹Íµ¥Ğ ™Õ…ÉĞÈ°€™Œ°€ÅT°Qa}Q%5=UQ}5L¤ì€¼¨¼‘•°µ¥É¼°¹¼‘”Á¥½½´¸€¨¼(€€€¥˜€¡±¥¹•}±•¸€ğ€¡1%9}M%i€´€ÅT¤¤±¥¹•m±¥¹•}±•¸¬­t€ô€¡¡…È¥Œì(€€€•±Í”±¥¹•}Ñ½½}±½¹œ€ô€ÅTì)ô((¼¨1•”±„½±„ÅÕ”±±•¹„UMIPÉ}%IE!…¹‘±•ÈäÁÉ½•Í„…É…Ñ•É•Ì•¸½¹Ñ•áÑ¼¹½Éµ…°¸€¨¼)Ù½¥…ÁÁ}±½½À¡Ù½¥¤)ì(€€€İ¡¥±”€¡Éá}Ñ…¥°€„ôÉá}¡•…¤ì(€€€€€€€Õ¥¹Ğá}ĞŒ€ôÉá}ÅÕ•Õ•mÉá}Ñ…¥±tì(€€€€€€€Éá}Ñ…¥°€ô€¡Õ¥¹ĞÄÙ}Ğ¤ ¡Éá}Ñ…¥°€¬€ÅT¤€˜€¡Ia}EUU}M%i€´€ÅT¤¤ì(€€€€€€€ÁÉ½•ÍÍ}‰åÑ”¡Œ¤ì(€€€ô)ô((¼¨½¹™¥ÕÉ„AÈ½AÌ½µ¼UMIPÈÜäUIP„€ÄÄÔÈÀÀ€á8Ä¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉĞÉ}¥¹¥Ğ¡Ù½¥¤)ì(€€€A%=}%¹¥ÑQåÁ••˜Á¥¼€ôìÁôì((€€€}}!1}I}UMIPÉ}1-}9	1 ¤ì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€Á¥¼¹A¥¸€ôA%=}A%9|ÈğA%=}A%9|Ìì(€€€Á¥¼¹5½‘”€ôA%=}5=}}A@ì(€€€Á¥¼¹AÕ±°€ôA%=}AU11U@ì(€€€Á¥¼¹MÁ••€ôA%=}MA}IE}YIe}!% ì(€€€Á¥¼¹±Ñ•É¹…Ñ”€ôA%=}İ}UMIPÈì(€€€!1}A%=}%¹¥Ğ¡A%=°€™Á¥¼¤ì((€€€Õ…ÉĞÈ¹%¹ÍÑ…¹”€ôUMIPÈì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹	…Õ‘I…Ñ”€ôUIQ}	Uì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹]½É‘1•¹Ñ €ôUIQ}]=I19Q!|áì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹MÑ½Á	¥ÑÌ€ôUIQ}MQ=A	%QM|Äì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹A…É¥Ñä€ôUIQ}AI%Qe}9=9ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹5½‘”€ôUIQ}5=}Qa}I`ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹!İ±½İÑ°€ôUIQ}!]=9QI=1}9=9ì(€€€Õ…ÉĞÈ¹%¹¥Ğ¹=Ù•ÉM…µÁ±¥¹œ€ôUIQ}=YIM5A1%9|ÄØì(€€€!1}9Y%}M•ÑAÉ¥½É¥Ñä¡UMIPÉ}%IE¸°€ÕT°€ÁT¤ì(€€€!1}9Y%}¹…‰±•%ID¡UMIPÉ}%IE¸¤ì(€€€¥˜€¡!1}UIQ}%¹¥Ğ ™Õ…ÉĞÈ¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨I•…Éµ„Õ¹„É••Á§Í¸‘”Õ¸‰åÑ”Á…É„ÅÕ”±„%MHÁÕ•‘„Ù½±Ù•È„•©•ÕÑ…ÉÍ”¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥Õ…ÉÑ}ÍÑ…ÉÑ}Éà¡Ù½¥¤)ì(€€€¥˜€¡!1}UIQ}I••¥Ù•}%P ™Õ…ÉĞÈ°€™Éá}‰åÑ”°€ÅT¤€„ô!1}=,¤ÉÉ½É}!…¹‘±•È ¤ì)ô((¼¨¹ÑÉ•„±„¥¹Ñ•ÉÉÕÁ§Í¸‘”UMIPÈ„!0¸€¨¼)Ù½¥UMIPÉ}%IE!…¹‘±•È¡Ù½¥¤)ì(€€€!1}UIQ}%IE!…¹‘±•È ™Õ…ÉĞÈ¤ì)ô((¼¨1„%MHÕ…É‘„•°‰åÑ”äÙÕ•±Ù”„…Éµ…È±„Í¥Õ¥•¹Ñ”É••Á§Í¸¸€¨¼)Ù½¥!1}UIQ}IáÁ±Ñ…±±‰…¬¡UIQ}!…¹‘±•QåÁ••˜€©¡Õ…ÉĞ¤)ì(€€€¥˜€¡¡Õ…ÉĞ´ù%¹ÍÑ…¹”€ôôUMIPÈ¤ì(€€€€€€€Õ¥¹ĞÄÙ}Ğ¹•áĞ€ô€¡Õ¥¹ĞÄÙ}Ğ¤ ¡Éá}¡•…€¬€ÅT¤€˜€¡Ia}EUU}M%i€´€ÅT¤¤ì(€€€€€€€¥˜€¡¹•áĞ€„ôÉá}Ñ…¥°¤ìÉá}ÅÕ•Õ•mÉá}¡•…‘t€ôÉá}‰åÑ”ìÉá}¡•…€ô¹•áĞìô(€€€€€€€Õ…ÉÑ}ÍÑ…ÉÑ}Éà ¤ì(€€€ô)ô((¼¨I•¥¹¥¥„I`Í½±¼Í¤!0Ñ•Éµ¥»Ì½…‰½ÉÓÌ±„É••Á§Í¸Á½ÈÕ¸•ÉÉ½È¸€¨¼)Ù½¥!1}UIQ}ÉÉ½É…±±‰…¬¡UIQ}!…¹‘±•QåÁ••˜€©¡Õ…ÉĞ¤)ì(€€€¥˜€ ¡¡Õ…ÉĞ´ù%¹ÍÑ…¹”€ôôUMIPÈ¤€˜˜€¡¡Õ…ÉĞ´ùIáMÑ…Ñ”€ôô!1}UIQ}MQQ}Id¤¤ì(€€€€€€€Õ…ÉÑ}ÍÑ…ÉÑ}Éà ¤ì(€€€ô)ô((¼¨ÉÉ…¹„5<ÄäUIPìMeM1,å„ÅÕ•“Ì½¹™¥ÕÉ…‘¼„€ÄÀÀ5!è•¸µ…¥¸¹Œ¸€¨¼)Ù½¥…ÁÁ}¥¹¥Ğ¡Ù½¥¤)ì(€€€}}!1}I}A%=}1-}9	1 ¤ì(€€€…ÁÁ±å}µ¼ ¤ì(€€€Õ…ÉĞÉ}¥¹¥Ğ ¤ì(€€€Õ…ÉÑ}ÍÑ…ÉÑ}Éà ¤ì(€€€Õ…ÉÑ}Í•¹ ‰qÉq¹5ÀÄ±¥ÍÑ¼è5<ÄA10€¼Ä°UIPÈ€ÄÄÔÈÀÀ€á8ÅqÉq¸ˆ¤ì(€€€ÁÉ¥¹Ñ}¡•±À ¤ì(€€€ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ ¤ì(€€€Õ…ÉÑ}Í•¹ ˆø€ˆ¤ì)ô
+/* MCO1 en PA8 y consola de comandos por USART2. */
+#include "app.h"
+#include "stm32f4xx_hal.h"
+#include "system.h"
+
+#include <stdio.h>
+#include <string.h>
+
+#define UART_BAUD      115200U
+#define RX_QUEUE_SIZE  128U  /* Debe ser potencia de dos para usar la mÃ¡scara. */
+#define LINE_SIZE       48U
+#define TX_TIMEOUT_MS  100U
+
+/* Fuente elegida para MCO1; el PLL es SYSCLK a 100 MHz en este proyecto. */
+typedef enum { MCO_HSI, MCO_LSE, MCO_PLL } McoSource;
+
+static UART_HandleTypeDef uart2;
+static uint8_t rx_byte;                     /* Byte que HAL completa en cada IRQ. */
+static uint8_t rx_queue[RX_QUEUE_SIZE];
+static volatile uint16_t rx_head;           /* Productor: interrupciÃ³n UART. */
+static volatile uint16_t rx_tail;           /* Consumidor: app_loop(). */
+static char line[LINE_SIZE];
+static uint16_t line_len;
+static uint8_t line_too_long;
+static uint8_t skip_lf;
+static McoSource mco_source = MCO_PLL;      /* Arranca mostrando el mÃ¡ximo: PLL / 1. */
+static uint32_t mco_divider = 1U;
+
+/* Calcula la longitud real del texto para no enviar el NUL final por UART. */
+static void uart_send(const char *text)
+{
+    (void)HAL_UART_Transmit(&uart2, (const uint8_t *)text,
+                            (uint16_t)strlen(text), TX_TIMEOUT_MS);
+}
+
+/* Traduce el divisor solicitado al campo que espera la HAL de RCC. */
+static uint32_t divider_hal(uint32_t divider)
+{
+    switch (divider) {
+    case 2U: return RCC_MCODIV_2;
+    case 3U: return RCC_MCODIV_3;
+    case 4U: return RCC_MCODIV_4;
+    case 5U: return RCC_MCODIV_5;
+    default: return RCC_MCODIV_1;
+    }
+}
+
+/* Cambia solo la seÃ±al de salida MCO1; SYSCLK se mantiene a 100 MHz. */
+static void apply_mco(void)
+{
+    uint32_t source = RCC_MCO1SOURCE_PLLCLK;
+    if (mco_source == MCO_HSI) source = RCC_MCO1SOURCE_HSI;
+    if (mco_source == MCO_LSE) source = RCC_MCO1SOURCE_LSE;
+    HAL_RCC_MCOConfig(RCC_MCO1, source, divider_hal(mco_divider));
+}
+
+/* Devuelve texto y frecuencia nominal de la fuente seleccionada. */
+static const char *source_info(uint32_t *hz)
+{
+    if (mco_source == MCO_HSI) { *hz = HSI_VALUE; return "HSI"; }
+    if (mco_source == MCO_LSE) { *hz = LSE_VALUE; return "LSE"; }
+    *hz = HAL_RCC_GetSysClockFreq(); /* AquÃ­ PLLCLK y SYSCLK son ambos 100 MHz. */
+    return "PLLCLK";
+}
+
+/* Muestra fuente, divisor, frecuencia MCO1 y reloj del procesador. */
+static void print_status(void)
+{
+    uint32_t input_hz;
+    const char *name = source_info(&input_hz);
+    char msg[112];
+
+    (void)snprintf(msg, sizeof(msg),
+                   "SYSCLK=%lu Hz; MCO1 PA8=%s %lu Hz /%lu = %lu Hz\r\n",
+                   (unsigned long)HAL_RCC_GetSysClockFreq(), name,
+                   (unsigned long)input_hz, (unsigned long)mco_divider,
+                   (unsigned long)(input_hz / mco_divider));
+    uart_send(msg);
+}
+
+/* Explica cada comando disponible en la consola. */
+static void print_help(void)
+{
+    static const char help[] =
+        "Comandos (Enter ejecuta):\r\n"
+        "  mco hsi  Muestra HSI (~16 MHz) en MCO1/PA8.\r\n"
+        "  mco lse  Muestra LSE (32768 Hz nominales) en MCO1/PA8.\r\n"
+        "  mco pll  Muestra PLLCLK (100 MHz) en MCO1/PA8.\r\n"
+        "  div N    Divide MCO1 entre N; N = 1, 2, 3, 4 o 5.\r\n"
+        "  status   Informa SYSCLK, fuente MCO1, divisor y salida.\r\n"
+        "  help     Muestra esta ayuda.\r\n";
+    uart_send(help);
+}
+
+/* Interpreta una lÃ­nea y confirma por serial cada configuraciÃ³n aplicada. */
+static void execute_command(void)
+{
+    char arg[8] = {0};
+    char extra;
+    unsigned int divider;
+    uint8_t valid = 1U;
+
+    if (line_too_long != 0U) {
+        uart_send("Error: linea muy larga.\r\n");
+    } else if (line_len == 0U) {
+        /* Enter sin texto solo vuelve a mostrar el prompt. */
+    } else if ((strcmp(line, "help") == 0) || (strcmp(line, "?") == 0)) {
+        print_help();
+    } else if (strcmp(line, "status") == 0) {
+        print_status();
+    } else if (sscanf(line, "mco %7s %c", arg, &extra) == 1) {
+        if      (strcmp(arg, "hsi") == 0) mco_source = MCO_HSI;
+        else if (strcmp(arg, "lse") == 0) mco_source = MCO_LSE;
+        else if (strcmp(arg, "pll") == 0) mco_source = MCO_PLL;
+        else valid = 0U;
+
+        if (valid != 0U) { apply_mco(); print_status(); }
+        else uart_send("Fuente invalida: hsi/lse/pll\r\n");
+    } else if ((sscanf(line, "div %u %c", &divider, &extra) == 1) &&
+               (divider >= 1U) && (divider <= 5U)) {
+        mco_divider = divider;
+        apply_mco();
+        print_status();
+    } else {
+        uart_send("Comando invalido; escribe help.\r\n");
+    }
+
+    /* Limpia la lÃ­nea y deja al usuario listo para el siguiente comando. */
+    line_len = 0U;
+    line_too_long = 0U;
+    line[0] = '\0';
+    uart_send("> ");
+}
+
+/* Acumula el eco y usa Enter (CR, LF o CRLF) para ejecutar el comando. */
+static void process_byte(uint8_t c)
+{
+    if ((c == '\n') && (skip_lf != 0U)) { skip_lf = 0U; return; }
+    if ((c == '\r') || (c == '\n')) {
+        skip_lf = (c == '\r');
+        uart_send("\r\n");
+        line[line_len] = '\0';
+        execute_command();
+        return;
+    }
+
+    skip_lf = 0U;
+    (void)HAL_UART_Transmit(&uart2, &c, 1U, TX_TIMEOUT_MS); /* Eco del micro, no de picocom. */
+    if (line_len < (LINE_SIZE - 1U)) line[line_len++] = (char)c;
+    else line_too_long = 1U;
+}
+
+/* Lee la cola que llena USART2_IRQHandler y procesa caracteres en contexto normal. */
+void app_loop(void)
+{
+    while (rx_tail != rx_head) {
+        uint8_t c = rx_queue[rx_tail];
+        rx_tail = (uint16_t)((rx_tail + 1U) & (RX_QUEUE_SIZE - 1U));
+        process_byte(c);
+    }
+}
+
+/* Configura PA2/PA3 como USART2 AF7 y UART a 115200 8N1. */
+static void uart2_init(void)
+{
+    GPIO_InitTypeDef gpio = {0};
+
+    __HAL_RCC_USART2_CLK_ENABLE();
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    gpio.Pin = GPIO_PIN_2 | GPIO_PIN_3;
+    gpio.Mode = GPIO_MODE_AF_PP;
+    gpio.Pull = GPIO_PULLUP;
+    gpio.Speed = GPIO_SPEED_FREQ_VERY_HIGH;
+    gpio.Alternate = GPIO_AF7_USART2;
+    HAL_GPIO_Init(GPIOA, &gpio);
+
+    uart2.Instance = USART2;
+    uart2.Init.BaudRate = UART_BAUD;
+    uart2.Init.WordLength = UART_WORDLENGTH_8B;
+    uart2.Init.StopBits = UART_STOPBITS_1;
+    uart2.Init.Parity = UART_PARITY_NONE;
+    uart2.Init.Mode = UART_MODE_TX_RX;
+    uart2.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+    uart2.Init.OverSampling = UART_OVERSAMPLING_16;
+    HAL_NVIC_SetPriority(USART2_IRQn, 5U, 0U);
+    HAL_NVIC_EnableIRQ(USART2_IRQn);
+    if (HAL_UART_Init(&uart2) != HAL_OK) Error_Handler();
+}
+
+/* Rearma una recepciÃ³n de un byte para que la ISR pueda volver a ejecutarse. */
+static void uart_start_rx(void)
+{
+    if (HAL_UART_Receive_IT(&uart2, &rx_byte, 1U) != HAL_OK) Error_Handler();
+}
+
+/* Entrega la interrupciÃ³n de USART2 a HAL. */
+void USART2_IRQHandler(void)
+{
+    HAL_UART_IRQHandler(&uart2);
+}
+
+/* La ISR guarda el byte y vuelve a armar la siguiente recepciÃ³n. */
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
+{
+    if (huart->Instance == USART2) {
+        uint16_t next = (uint16_t)((rx_head + 1U) & (RX_QUEUE_SIZE - 1U));
+        if (next != rx_tail) { rx_queue[rx_head] = rx_byte; rx_head = next; }
+        uart_start_rx();
+    }
+}
+
+/* Reinicia RX solo si HAL terminÃ³/abortÃ³ la recepciÃ³n por un error. */
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)
+{
+    if ((huart->Instance == USART2) && (huart->RxState == HAL_UART_STATE_READY)) {
+        uart_start_rx();
+    }
+}
+
+/* Arranca MCO1 y UART; SYSCLK ya quedÃ³ configurado a 100 MHz en main.c. */
+void app_init(void)
+{
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    apply_mco();
+    uart2_init();
+    uart_start_rx();
+    uart_send("\r\nMC01 listo: MCO1 PLL /1, UART2 115200 8N1\r\n");
+    print_help();
+    print_status();
+    uart_send("> ");
+}

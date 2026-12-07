@@ -1,1 +1,399 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥¹±Õ‘”€‰½µµ…¹‘Ì¹ ˆ((¥¹±Õ‘”€‰©½åÍÑ¥­}…‘Œ¹ ˆ(¥¹±Õ‘”€‰¤É}‰ÕÌ¹ ˆ(¥¹±Õ‘”€‰µ¼¹ ˆ(¥¹±Õ‘”€‰½±•‘}ÍÍÄÌÀØ¹ ˆ(¥¹±Õ‘”€‰Á½¹œ¹ ˆ(¥¹±Õ‘”€‰ÉÑ}ÍÌÀÜà¹ ˆ(¥¹±Õ‘”€‰İÌÈàÄÈ¹ ˆ(¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((¥¹±Õ‘”€ñÍÑ‘¥¼¹ ø(¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø()ÑåÁ•‘•˜•¹Õ´ìY%]})=eMQ%,°Y%]}1°Y%]}A=9°Y%]}IQô¥ÍÁ±…åY¥•Üì()ÍÑ…Ñ¥Œ¥ÍÁ±…åY¥•Ü‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}IQì€¼¼1„Á…¹Ñ…±±„¥¹¥¥„µ½ÍÑÉ…¹‘¼™•¡„ä¡½É„‘•°IQ¸)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}Ğ©½åÍÑ¥­}àì€¼¼€±µ…•¹„±„Á½Í¥§Í¸`‘•°©½åÍÑ¥¬°ÅÕ”Í”ÕÑ¥±¥é„Á…É„½¹ÑÉ½±…È•°Ñ½¹¼‘•°½±½ÈI•¸±„…Á±¥…§Í¸‘”½¹ÑÉ½°‘”1¸)ÍÑ…Ñ¥ŒÕ¥¹ĞÄÙ}Ğ©½åÍÑ¥­}äì€¼¼±µ…•¹„±„Á½Í¥§Í¸d‘•°©½åÍÑ¥¬°ÅÕ”Í”ÕÑ¥±¥é„Á…É„½¹ÑÉ½±…È•°‰É¥±±¼‘•°½±½ÈI•¸±„…Á±¥…§Í¸‘”½¹ÑÉ½°‘”1¸€€€€)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌì€¼¼±µ…•¹„•°Ñ¥•µÁ¼•¸µ¥±¥Í•Õ¹‘½Ì‘”±„ƒé±Ñ¥µ„…ÑÕ…±¥é…§Í¸‘”±„Á…¹Ñ…±±„=1Õ…¹‘¼Í”µÕ•ÍÑÉ„±„Ù¥ÍÑ„‘•°©½åÍÑ¥¬¼±„Ù¥ÍÑ„‘•°1¸ÍÑ¼Í”ÕÑ¥±¥é„Á…É„±¥µ¥Ñ…È±„™É•Õ•¹¥„‘”…ÑÕ…±¥é…§Í¸‘”±„Á…¹Ñ…±±„ä•Ù¥Ñ…ÈÁ…ÉÁ…‘•½Ì¼…ÑÕ…±¥é…¥½¹•Ì‘•µ…Í¥…‘¼Ë…Á¥‘…Ì¸)ÍÑ…Ñ¥ŒÉÑ}‘…Ñ•Ñ¥µ•}Ğ‘¥ÍÁ±…å}ÉÑ}Ñ¥µ”ì)ÍÑ…Ñ¥ŒÕ¥¹Ğá}Ğ‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥ì)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ±…ÍÑ}ÉÑ}É•™É•Í¡}µÌì((¼¨Õ…É‘„Õ¹„±•ÑÕÉ„Û…±¥‘„Á…É„ÅÕ”•°É•™É•Í¼‘”½±½È¹¼½¹ÍÕ±Ñ”•°$É…‘„€ÄÀÀµÌ¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥É•™É•Í¡}ÉÑ}…¡”¡Ù½¥¤)ì(€€€ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}ĞÉÑ}ÍÑ…ÑÕÌì(€€€‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥€ô€ÁTì(€€€¥˜€¡ÉÑ}ÍÌÀÜá}¥¹¥Ğ ¤€˜˜ÉÑ}ÍÌÀÜá}É•… ™‘¥ÍÁ±…å}ÉÑ}Ñ¥µ”°€™ÉÑ}ÍÑ…ÑÕÌ¤€˜˜(€€€€€€€ÉÑ}ÍÌÀÜá}‘…Ñ•Ñ¥µ•}¥Í}Ù…±¥ ™‘¥ÍÁ±…å}ÉÑ}Ñ¥µ”¤¤ì(€€€€€€€‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥€ô€ÅTì(€€€ô)ô((¼¨5…ÁÌ©½åÍÑ¥¬`Ñ¼¡Õ”…¹dÑ¼Ù…±Õ”°ÁÉ½‘Õ¥¹œ„™Õ±°µÍ…ÑÕÉ…Ñ¥½¸I½±½È¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥©½åÍÑ¥­}Ñ½}Éˆ¡Õ¥¹ĞÄÙ}Ğà°Õ¥¹ĞÄÙ}Ğä¤€¼½™Õ¹¥½¸ÅÕ”ÑÉ…¹Í™½Éµ„±½Ì•©•Ì‘•°¡½åÍÑ¥Œ•¸‰É¥±±¼ä½±½ÈÁ…É„±½Ì±•‘ÌİÌÈàÄÉˆ)ì(€€€Õ¥¹ĞÌÉ}ĞÍ…±•‘}¡Õ”€ô€ ¡Õ¥¹ĞÌÉ}Ğ¥à€¨€ÙT€¤ì€¼¼Í”µÕ±Ñ¥Á±¥„•°Ù…±½È‘”àÁ½È€ØÁ…É„½‰Ñ•¹•ÈÕ¸É…¹¼‘”€À„€ÈĞÔÜØ°ÅÕ”É•ÁÉ•Í•¹Ñ„±½ÌÍ•¥ÌÍ•Ñ½É•Ì‘•°µÉÕ±¼‘”½±½È!MX€ À´ÌØÀÉ…‘½Ì¤•¸Á…Í½Ì‘”€ØÀÉ…‘½Ì¸(€€€Õ¥¹Ğá}ĞÍ•Ñ½È€ô€¡Õ¥¹Ğá}Ğ¤¡Í…±•‘}¡Õ”€¼€ĞÀäÙT¤ì€¼½±Õ•¼Í”‘¥Ù¥‘”•°Ù…±½È•Í…±…‘¼‘•°Ñ½¹¼Á½È€ĞÀäØÁ…É„‘•Ñ•Éµ¥¹…È•¸Å×¤Í•Ñ½È‘•°µÉÕ±¼‘”½±½ÈÍ”•¹Õ•¹ÑÉ„•°Ù…±½È‘”à¸…‘„Í•Ñ½ÈÉ•ÁÉ•Í•¹Ñ„Õ¸½±½ÈÁÉ¥µ…É¥¼¼Í•Õ¹‘…É¥¼€¡É½©¼°…µ…É¥±±¼°Ù•É‘”°¥…¸°…éÕ°°µ…•¹Ñ„¤¸(€€€Õ¥¹ĞÌÉ}Ğ™É…Ñ¥½¸€ôÍ…±•‘}¡Õ”€”€ĞÀäÙTì€¼¼Í”Ñ½µ„Õ¸Ù…±½È•¹Ñ•É¼°‘…‘¼ÅÕ”±„ÉÕ•‘„Éˆ¹¼ÁÕ•‘”Ñ•¹•ÈÙ…±½É•Ì‘•¥µ…±•Ì¸(€€€Õ¥¹Ğá}ĞÙ…±Õ”€ô€ÈÔÕTì€¼¨°©½åÍÑ¥¬½¹ÑÉ½±„•°‰É¥±±¼Á½ÈÍ•Á…É…‘¼°¹¼•°Ñ½¹¼¸€¨¼(€€€Õ¥¹Ğá}Ğ™…±±¥¹œ€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÌÉ}Ğ¥Ù…±Õ”€¨€ ĞÀäÙT€´™É…Ñ¥½¸¤¤€¼€ĞÀäÙT¤ì(€€€Õ¥¹Ğá}ĞÉ¥Í¥¹œ€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÌÉ}Ğ¥Ù…±Õ”€¨™É…Ñ¥½¸¤€¼€ĞÀäÙT¤ì(€€€Õ¥¹Ğá}Ğ‰É¥¡Ñ¹•ÍÌ€ô€¡Õ¥¹Ğá}Ğ¤  ¡Õ¥¹ĞÌÉ}Ğ¥ä€¨€ÔÁT¤€¼€ĞÀäÕT¤ì€¼½‰É¥±±¼µ…á¥µ¼€ÔÀÁ…É„¹¼Í½‰É••á¥¥È„±½Ì±•‘Ì°ä¹¼µ½±•ÍÑ…È½©½Ì¸(€€€Õ¥¹Ğá}ĞÉ•°É••¸°‰±Õ”ì(€€€Íİ¥Ñ €¡Í•Ñ½È¤ì€¼¼M•Õ•¹¥„‘”…µ‰¥½Ì‘”±„ÉÕ•‘„‘”½±½ÈI°‘½¹‘”…‘„…Í¼É•ÁÉ•Í•¹Ñ„Õ¸Í•Ñ½È‘•°µÉÕ±¼‘”½±½ÈäÍ”…±Õ±…¸±½ÌÙ…±½É•Ì‘”É½©¼°Ù•É‘”ä…éÕ°•¸™Õ¹§Í¸‘•°Ù…±½È‘”à€¡Ñ½¹¼¤ä•°Ù…±½È‘”ä€¡‰É¥±±¼¤¸(€€€€€€€…Í”€ÁTèÉ•€ôÙ…±Õ”ìÉ••¸€ôÉ¥Í¥¹œì‰±Õ”€ô€ÁTì‰É•…¬ì€¼¼½µ¼•°Ù…±½È‘”É½©¼•ÍÑ„•ÍÑ…Ñ¥¼ä•°Ù•É‘”ÍÕ‰”•Í¼•¹•É„…µ…É¥¥±¼°µ¥Íµ„±½¥„Á…É„•°É•ÍÑ¼¸(€€€€€€€…Í”€ÅTèÉ•€ô™…±±¥¹œìÉ••¸€ôÙ…±Õ”ì‰±Õ”€ô€ÁTì‰É•…¬ì(€€€€€€€…Í”€ÉTèÉ•€ô€ÁTìÉ••¸€ôÙ…±Õ”ì‰±Õ”€ôÉ¥Í¥¹œì‰É•…¬ì(€€€€€€€…Í”€ÍTèÉ•€ô€ÁTìÉ••¸€ô™…±±¥¹œì‰±Õ”€ôÙ…±Õ”ì‰É•…¬ì(€€€€€€€…Í”€ÑTèÉ•€ôÉ¥Í¥¹œìÉ••¸€ô€ÁTì‰±Õ”€ôÙ…±Õ”ì‰É•…¬ì(€€€€€€€‘•™…Õ±ĞèÉ•€ôÙ…±Õ”ìÉ••¸€ô€ÁTì‰±Õ”€ô™…±±¥¹œì‰É•…¬ì(€€€ô(€€€İÌÈàÄÉ}Í•Ñ}‰É¥¡Ñ¹•ÍÌ¡‰É¥¡Ñ¹•ÍÌ¤ì(€€€İÌÈàÄÉ}Í•Ñ}Éˆ¡É•°É••¸°‰±Õ”¤ì)ô(¼½µÁ¥•é„±„™Õ¹¥½¸‘”¥¹¥¥…±¥é…¥½¸‘”±½Ì½µ…¹‘½Ì°Í•Ñ•…¹‘¼±„Ù¥ÍÑ„Á½È‘•™•Ñ¼„±„‘•°©½åÍÑ¥¬€(¼¼ä±½ÌÙ…±½É•Ì‘”±½Ì•©•Ì„€À¸)Ù½¥½µµ…¹‘Í}¥¹¥Ğ¡Ù½¥¤€)ì(€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}IQì(€€€©½åÍÑ¥­}à€ô€ÁTì(€€€©½åÍÑ¥­}ä€ô€ÁTì(€€€±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌ€ô€ÁTì(€€€‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥€ô€ÁTì(€€€±…ÍÑ}ÉÑ}É•™É•Í¡}µÌ€ô€ÁTì)ô(¼¼Í”‘•¥‘”ÅÕ”Í”Á½¹“„•¸•°‘¥ÍÁ±…ä°‘•Á•¹‘¥•¹‘¼‘”±„Ù¥ÍÑ„Í•±•¥½¹…‘„)Ù½¥½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä¡Ù½¥¤)ì(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤ì(€€€€€€€½±•‘}ÍÍÄÌÀÙ}Í¡½İ}±•¡İÌÈàÄÉ}É• ¤°İÌÈàÄÉ}É••¸ ¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€İÌÈàÄÉ}‰±Õ” ¤°İÌÈàÄÉ}‰É¥¡Ñ¹•ÍÌ ¤¤ì(€€€ô•±Í”¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤ì(€€€€€€€Á½¹}ÕÁ‘…Ñ” ¤ì(€€€€€€€€¼½IQU89<U9%=9ìAI<Í”Á½‘Ëµ„µ½ÍÑÉ…ÈÍ¤±±•„„™Õ¹¥½¹…È¸(€€€ô•±Í”¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}IQ¤ì(€€€€€€€¥˜€¡‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥€ôô€ÁT¤É•™É•Í¡}ÉÑ}…¡” ¤ì(€€€€€€€½±•‘}ÍÍÄÌÀÙ}Í¡½İ}ÉÑŒ¡‘¥ÍÁ±…å}ÉÑ}Ñ¥µ•}Ù…±¥€ü€™‘¥ÍÁ±…å}ÉÑ}Ñ¥µ”€è9U10¤ì(€€€ô•±Í”ì€¼½ÙÕ•Ù”„±„¥¹¥¥…±¥é…¥½¸‘”±„Ù¥ÍÑ„‘•°©½åÍÑ¥¬°µ½ÍÑÉ…¹‘¼±½Ì•©•Ì•¸±„Á…¹Ñ…±±„=1¸(€€€€€€€½±•‘}ÍÍÄÌÀÙ}Í¡½İ}©½åÍÑ¥¬¡©½åÍÑ¥­}à°©½åÍÑ¥­}ä¤ì(€€€ô)ô((¼¨I•™É•Í„Õ¹„Ù•èÁ½ÈÍ•Õ¹‘¼Í½±¼Í¤±„Á…¹Ñ…±±„•ÍÓ„µ½ÍÑÉ…¹‘¼•°É•±½¨¸€(¨I•±••ÈÕ…¹‘¼™Õ¹¥½¹”¨¼)Ù½¥½µµ…¹‘Í}Á•É¥½‘¥}ÕÁ‘…Ñ”¡Ù½¥¤)ì(€€€Õ¥¹ĞÌÉ}Ğ¹½Ü€ô!1}•ÑQ¥¬ ¤ì(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤ì(€€€€€€€Á½¹}ÕÁ‘…Ñ” ¤ì(€€€ô•±Í”¥˜€ ¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}IQ¤€˜˜(€€€€€€€€€€€€€€€ ¡¹½Ü€´±…ÍÑ}ÉÑ}É•™É•Í¡}µÌ¤€øô€ÄÀÀÁT¤¤ì(€€€€€€€±…ÍÑ}ÉÑ}É•™É•Í¡}µÌ€ô¹½Üì(€€€€€€€É•™É•Í¡}ÉÑ}…¡” ¤ì(€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€ô)ô()Ù½¥½µµ…¹‘Í}ÕÁ‘…Ñ•}©½åÍÑ¥¬¡Õ¥¹ĞÄÙ}Ğà°Õ¥¹ĞÄÙ}Ğä¤)ì(€€€©½åÍÑ¥­}à€ôàì€¼½±•”•°•©”à(€€€©½åÍÑ¥­}ä€ôäì€¼½±•”•°•©”ä(€€€€¼½…ÑÕ…±¥é„±„Á…¹Ñ…±±„‘•Á•¹‘¥•¹‘¼‘”±„Ù¥ÍÑ„Í•±•¥½¹…‘„°Í¤•Ì±„Ù¥ÍÑ„‘”1°Í”…ÑÕ…±¥é„•°½±½ÈI‰…Í…‘¼•¸±½ÌÙ…±½É•Ì‘•°©½åÍÑ¥¬äÍ”É•™É•Í„±„Á…¹Ñ…±±„…‘„€ÄÀÀµÌ¸M¤•Ì±„Ù¥ÍÑ„‘•°©½åÍÑ¥¬°Í”É•™É•Í„±„Á…¹Ñ…±±„…‘„€ÄÀÀµÌ¸M¤•Ì±„Ù¥ÍÑ„‘”A½¹œ°Í”…©ÕÍÑ„±„Á½Í¥§Í¸‘”±„Á…±•Ñ„•¸™Õ¹§Í¸‘•°•©”d‘•°©½åÍÑ¥¬¸(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤ì(€€€€€€€©½åÍÑ¥­}Ñ½}Éˆ¡à°ä¤ì(€€€€€€€¥˜€ ¡!1}•ÑQ¥¬ ¤€´±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌ¤€øô€ÄÀÁT¤ì(€€€€€€€€€€€±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌ€ô!1}•ÑQ¥¬ ¤ì(€€€€€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€ô(€€€ô•±Í”¥˜€ ¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]})=eMQ%,¤€˜˜(€€€€€€€€€€€€€€€ ¡!1}•ÑQ¥¬ ¤€´±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌ¤€øô€ÄÀÁT¤¤ì(€€€€€€€±…ÍÑ}©½åÍÑ¥­}‘¥ÍÁ±…å}µÌ€ô!1}•ÑQ¥¬ ¤ì(€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€ô•±Í”¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤ì(€€€€€€€Á½¹}Í•Ñ}Á…‘‘±•}™É½µ}…‘Œ¡ä¤ì(€€€ô)ô((¼¨M\å±•ÌIQ€´ø©½åÍÑ¥¬€´øI€´øA½¹œ€´øIQ¸€¨¼)½¹ÍĞ¡…È€©½µµ…¹‘Í}å±•}µ½‘”¡Ù½¥¤)ì(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}IQ¤ì(€€€€€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]})=eMQ%,ì(€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€É•ÑÕÉ¸€‰±•ÑÕÉ„‘•°©½åÍÑ¥¬ˆì(€€€ô(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]})=eMQ%,¤ì(€€€€€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}1ì(€€€€€€€©½åÍÑ¥­}Ñ½}Éˆ¡©½åÍÑ¥­}à°©½åÍÑ¥­}ä¤ì(€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€É•ÑÕÉ¸€‰I½¹ÑÉ½±…‘¼Á½È©½åÍÑ¥¬ˆì(€€€ô(€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤ì(€€€€€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}A=9ì(€€€€€€€Á½¹}ÍÑ…ÉĞ ¤ì(€€€€€€€É•ÑÕÉ¸€‰A½¹œˆì(€€€ô(€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}IQì(€€€É•™É•Í¡}ÉÑ}…¡” ¤ì(€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€É•ÑÕÉ¸€‰IQMÌÀÜàˆì)ô(¼¼±¥ÍÑ„‘”½µ…¹‘½Ì‘¥ÍÁ½¹¥‰±•Ì°½¸ÍÔÍ¥¹Ñ…á¥Ìä‘•ÍÉ¥Á¥½¸‘”±¼ÅÕ”¡…”…‘„Õ¹¼¸(¼¼1¥Ñ•É…°•Ì±„½¹™¥ÕÉ…§Í¸±½¥„‘”…‘„Õ¹¼°ÍÕÌ™Õ¹¥½¹•Ì°äÅÕ”¡…É…¸•¸…‘„…Í¼¸)Ù½¥½µµ…¹‘Í}ÁÉ¥¹Ñ}¡•±À¡½µµ…¹‘}Í•¹‘}™¸Í•¹¤)ì(€€€Í•¹ ‰½µ…¹‘½Ì€¡¹Ñ•È•©•ÕÑ„¤éqÉq¸ˆ(€€€€€€€€€ˆ€µ¼¡Í¥ñ±Í•ñÁ±°€M•±•¥½¹„™Õ•¹Ñ”5<Ä•¸Aà¹qÉq¸ˆ(€€€€€€€€€ˆ€‘¥Ø8€€€€€€€€€€€¥Ù¥‘”5<Ä•¹ÑÉ”€Ä°€È°€Ì°€Ğ¼€Ô¹qÉq¸ˆ(€€€€€€€€€ˆ€…‘Œ€€€€€€€€€€€€€1•”YIà½AÀäYIä½AÄ€ À¸¸ĞÀäÔ¤¹qÉq¸ˆ(€€€€€€€€€ˆ€ÍÉ••¸©½åÍÑ¥¬€5Õ•ÍÑÉ„±½Ì•©•Ì•¸±„=1¹qÉq¸ˆ(€€€€€€€€€ˆ€ÍÉ••¸±•€€€€€€5Õ•ÍÑÉ„Í½±¼Iä‰É¥±±¼¹qÉq¸ˆ(€€€€€€€€€ˆ€ÍÉ••¸Á½¹œ€€€€€%¹¥¥„A½¹œ•¸±„=1¹qÉq¸ˆ(€€€€€€€€€ˆ€ÍÉ••¸ÉÑŒ€€€€€€5Õ•ÍÑÉ„™•¡„ä¡½É„‘•°IQ•¸±„=1¹qÉq¸ˆ(€€€€€€€€€ˆ€ÉÑŒÍ•Ğeeedµ54µ! é54éML€©ÕÍÑ„™•¡„ä¡½É„¹qÉq¸ˆ(€€€€€€€€€ˆ€ÉÑŒ•Ğ€€€€€€€€€1•”™•¡„ä¡½É„‘•°MÌÀÜà¹qÉq¸ˆ(€€€€€€€€€ˆ€ÉÑŒÍÑ…ÑÕÌ€€€€€€5Õ•ÍÑÉ„™•¡„°¡½É„ä‰…¹‘•É…Ì‘•°MÌÀÜà¹qÉq¸ˆ(€€€€€€€€€ˆ€ÉÑŒ½ÍŒ€€€€€€€€€½¹ÍÕ±Ñ„Í¤•°½Í¥±…‘½È•ÍÓ„±¥ÍÑ¼äÍÕÌ‰…¹‘•É…Ì¹qÉq¸ˆ(€€€€€€€€€ˆ€¤ÉŒÍ…¸€€€€€€€€	ÕÍ„‘¥ÍÁ½Í¥Ñ¥Ù½Ì$ÉÅÕ”É•ÍÁ½¹‘…¸€¡,¤¹qÉq¸ˆ€¼¼•ÍÑ¼•Ì‘”ÁÉÕ•‰„°±Õ•¼Í”Ù„(€€€€€€€€€ˆ€…‘ŒÉ…Ñ”8€€€€€€½¹™¥ÕÉ„Ñ…Í„‘”…ÁÑÕÉ„•¸µÕ•ÍÑÉ…Ì½Ì¹qÉq¸ˆ(€€€€€€€€€ˆ€…‘Œ…ÁÑÕÉ”€€€€€…ÁÑÕÉ„€ÔÄÈµÕ•ÍÑÉ…Ì‘”AÀäAÄ½¸Q¥µ•È½5¹qÉq¸ˆ(€€€€€€€€€ˆ€…‘Œ‘…Ñ„€€€€€€€€%µÁÉ¥µ”±…Ì‘½ÌÑ…‰±…Ì‘”€ÔÄÈµÕ•ÍÑÉ…ÌÁ½ÈUIP¹qÉq¸ˆ(€€€€€€€€€ˆ€M\•¸AĞ€€€€€€€…µ‰¥„©½åÍÑ¥¬°I°A½¹œäIQ¹qÉq¸ˆ(€€€€€€€€€ˆ€ÉˆH€€€€€€€•™¥¹”½±½È‰…Í”€¡…‘„Ù…±½È€À¸¸ÈÔÔ¤¹qÉq¸ˆ(€€€€€€€€€ˆ€‰É¥¡Ñ¹•ÍÌ8€€€€©ÕÍÑ„‰É¥±±¼‘¥¥Ñ…°]LÈàÄÉ€ À¸¸ÈÔÔ¤¹qÉq¸ˆ(€€€€€€€€€ˆ€½™˜€€€€€€€€€€€€€Á…„±½ÌÕ…ÑÉ¼Á¥á•±•Ì¹qÉq¸ˆ(€€€€€€€€€ˆ€ÍÑ…ÑÕÌ€€€€€€€€€€5Õ•ÍÑÉ„É•±½¨°©½åÍÑ¥¬°1äÁ…¹Ñ…±±„¹qÉq¸ˆ(€€€€€€€€€ˆ€¡•±À€€€€€€€€€€€€5Õ•ÍÑÉ„•ÍÑ„…åÕ‘„¹qÉq¸ˆ¤ì)ô()Ù½¥½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡½µµ…¹‘}Í•¹‘}™¸Í•¹¤)ì(€€€¡…Èµ•ÍÍ…•lÌØÁtì(€€€¡…ÈÉÑ}µ•ÍÍ…•lÄÈÁtì(€€€ÉÑ}‘…Ñ•Ñ¥µ•}Ğ‘…Ñ•}Ñ¥µ”ì(€€€ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}ĞÉÑ}ÍÑ…ÑÕÌì(€€€½¹ÍĞ¡…È€©ÍÉ••¸€ô€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤€ü€‰Éˆˆ€è(€€€€€€€€€€€€€€€€€€€€€€€€€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤€ü€‰Á½¹œˆ€è(€€€€€€€€€€€€€€€€€€€€€€€€€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}IQ¤€ü€‰ÉÑŒˆ€è€‰©½åÍÑ¥¬ˆì(€€€€€¼½¥¹Ñ•¹Ñ„±••ÈÉÑŒÍ¤±¼±½É„°…Éµ„Õ¸µ•¹Í…©”½¸±„™•¡„ä¡½É„°Í¤¹¼±¼±½É„°…Éµ„Õ¸µ•¹Í…©”‘”•ÉÉ½È¸(€€€¥˜€¡ÉÑ}ÍÌÀÜá}É•… ™‘…Ñ•}Ñ¥µ”°€™ÉÑ}ÍÑ…ÑÕÌ¤¤ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡ÉÑ}µ•ÍÍ…”°Í¥é•½˜¡ÉÑ}µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€€€€€‰MÌÀÜàè€”ÀÑÔ´”ÀÉÔ´”ÀÉÔ€”ÀÉÔè”ÀÉÔè”ÀÉÔ=M}Idô•Ì=Mô•Ô	1ô•ÔIQô•ÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹å•…È°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ½¹Ñ °(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹‘…ä°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹¡½ÕÈ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ¥¹ÕÑ”°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹Í•½¹°(€€€€€€€€€€€€€€€€€€€€€€ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}É•…‘ä€ü€‰Í¤ˆ€è€‰¹¼ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}ÍÑ½Á}™±…œ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹‰…ÑÑ•Éå}±½Ü°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹Á½İ•É}½¹}É•Í•Ğ¤ì(€€€ô•±Í”ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡ÉÑ}µ•ÍÍ…”°Í¥é•½˜¡ÉÑ}µ•ÍÍ…”¤°€‰MÌÀÜàèÍ¥¸É•ÍÁÕ•ÍÑ„•¸€ÁàÌÉqÉq¸ˆ¤ì(€€€ô(€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€‰MeM1,ô•±Ô!èì5<ÄAàô•Ì€•±Ô¼•±Ôô•±Ô!éqÉq¸ˆ(€€€€€€€€€€€€€€€€€€€‰€ÄÈµ‰¥ĞAÀ½AÄè`ô•Ôdô•Ô€¼ĞÀäÔì=1ô•Ìì…ÁÑÕÉ„ô•±Ô!éqÉq¸ˆ(€€€€€€€€€€€€€€€€€€€‰]LÈàÄÉAÄÈè1ÌôĞIô •Ô°•Ô°•Ô¤‰É¥±±¼ô•Ô¼ÈÔÕqÉq¸•Ìˆ°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥µ½}ÍåÍ±­}™É•ÅÕ•¹å}¡è ¤°µ½}Í½ÕÉ•}¹…µ” ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥µ½}Í½ÕÉ•}™É•ÅÕ•¹å}¡è ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥µ½}‘¥Ù¥‘•È ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥µ½}½ÕÑÁÕÑ}™É•ÅÕ•¹å}¡è ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}à°€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}ä°ÍÉ••¸°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥©½åÍÑ¥­}…‘}…ÁÑÕÉ•}É…Ñ” ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥İÌÈàÄÉ}É• ¤°€¡Õ¹Í¥¹•¥¹Ğ¥İÌÈàÄÉ}É••¸ ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥İÌÈàÄÉ}‰±Õ” ¤°(€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥İÌÈàÄÉ}‰É¥¡Ñ¹•ÍÌ ¤°ÉÑ}µ•ÍÍ…”¤ì(€€€Í•¹¡µ•ÍÍ…”¤ì)ô((¼¨1•”±½ÌÉ•¥ÍÑÉ½Ì‘•°MÌÀÜàä‘•©„ÅÕ”ÍÑ…ÑÕÌ‡Å…‘„ÍÕÌ‰…¹‘•É…Ì‘”‘¥…»ÍÍÑ¥¼¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥ÁÉ¥¹Ñ}ÉÑ}Ñ¥µ”¡½µµ…¹‘}Í•¹‘}™¸Í•¹°Õ¥¹Ğá}Ğ¥¹±Õ‘•}ÍÑ…ÑÕÌ¤)ì(€€€ÉÑ}‘…Ñ•Ñ¥µ•}Ğ‘…Ñ•}Ñ¥µ”ì(€€€ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}ĞÉÑ}ÍÑ…ÑÕÌì(€€€¡…Èµ•ÍÍ…•lÄĞÑtì((€€€¥˜€ …ÉÑ}ÍÌÀÜá}¥¹¥Ğ ¤¤ì(€€€€€€€Í•¹ ‰MÌÀÜà¹¼É•ÍÁ½¹‘”•¸±„‘¥É•¥½¸€ÁàÌÈ¹qÉq¸ˆ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô(€€€¥˜€ …ÉÑ}ÍÌÀÜá}É•… ™‘…Ñ•}Ñ¥µ”°€™ÉÑ}ÍÑ…ÑÕÌ¤¤ì(€€€€€€€Í•¹ ‰ÉÉ½È±•å•¹‘¼±½ÌÉ•¥ÍÑÉ½ÌMÌÀÜà¹qÉq¸ˆ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô(€€€¥˜€ …ÉÑ}ÍÌÀÜá}‘…Ñ•Ñ¥µ•}¥Í}Ù…±¥ ™‘…Ñ•}Ñ¥µ”¤¤ì(€€€€€€€Í•¹ ‰MÌÀÜàÉ•ÍÁ½¹‘¥¼°Á•É¼™•¡„½¡½É„¹¼•ÌÙ…±¥‘„ì…©ÕÍÑ…±„½¸ÉÑŒÍ•Ğ¹qÉq¸ˆ¤ì(€€€€€€€É•ÑÕÉ¸ì(€€€ô((€€€¥˜€¡¥¹±Õ‘•}ÍÑ…ÑÕÌ€„ô€ÁT¤ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€€€€€‰MÌÀÜà€”ÀÑÔ´”ÀÉÔ´”ÀÉÔ€”ÀÉÔè”ÀÉÔè”ÀÉÔ=\ô•Ô=M}Idô•Ô=Mô•Ô	1ô•ÔIQô•ÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹å•…È°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ½¹Ñ °(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹‘…ä°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹¡½ÕÈ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ¥¹ÕÑ”°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹Í•½¹°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹İ••­‘…ä°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}É•…‘ä°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}ÍÑ½Á}™±…œ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹‰…ÑÑ•Éå}±½Ü°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹Á½İ•É}½¹}É•Í•Ğ¤ì(€€€ô•±Í”ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€€€€€‰MÌÀÜà€”ÀÑÔ´”ÀÉÔ´”ÀÉÔ€”ÀÉÔè”ÀÉÔè”ÀÉÔ=\ô•ÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹å•…È°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ½¹Ñ °(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹‘…ä°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹¡½ÕÈ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹µ¥¹ÕÑ”°€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹Í•½¹°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥‘…Ñ•}Ñ¥µ”¹İ••­‘…ä¤ì(€€€ô(€€€Í•¹¡µ•ÍÍ…”¤ì)ô((¼¨©•ÕÑ„Õ¸½µ…¹‘¼Ù…±¥‘…¹‘¼…ÉÕµ•¹Ñ½Ìä‘•±•…¹‘¼•°ÑÉ…‰…©¼…°·Í‘Õ±¼¸€¨¼)Ù½¥½µµ…¹‘Í}•á•ÕÑ”¡½¹ÍĞ¡…È€©±¥¹”°½µµ…¹‘}Í•¹‘}™¸Í•¹¤)ì(€€€¡…È…ÉÕµ•¹ÑlÄÉt€ôìÁôì(€€€¡…È•áÑÉ„ì(€€€Õ¹Í¥¹•¥¹ĞÉ•°É••¸°‰±Õ”°Ù…±Õ”ì(€€€Õ¹Í¥¹•¥¹Ğå•…È°µ½¹Ñ °‘…ä°¡½ÕÈ°µ¥¹ÕÑ”°Í•½¹ì(€€€€¼¼Í”½µÁ…É„±„±¥¹•„•ÍÉ¥Ñ„½¸±½Ì½µ…¹‘½Ì‘¥ÍÁ½¹¥‰±•Ì°Í¤½¥¹¥‘”°Í”•©•ÕÑ„±„™Õ¹¥½¸½ÉÉ•ÍÁ½¹‘¥•¹Ñ”°Í¤¹¼½¥¹¥‘”°Í”•¹Ù¥„Õ¸µ•¹Í…©”‘”•ÉÉ½È¸(€€€¥˜€ ¡ÍÑÉµÀ¡±¥¹”°€‰¡•±Àˆ¤€ôô€À¤ñğ€¡ÍÑÉµÀ¡±¥¹”°€ˆüˆ¤€ôô€À¤¤ì(€€€€€€€½µµ…¹‘Í}ÁÉ¥¹Ñ}¡•±À¡Í•¹¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰ÍÑ…ÑÕÌˆ¤€ôô€À¤ì(€€€€€€€½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Í•¹¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰¤ÉŒÍ…¸ˆ¤€ôô€À¤ì(€€€€¼½=‰Ñ¥•¹”•°…¹…°‘”$É•ÍÑ¼•ÌÁÉÕ•‰„°±Õ•¼Í”Ù„°ä•Í…¹•„Ñ½‘…Ì±…Ì‘¥É•¥½¹•ÌÁ½Í¥‰±•Ì‘”€Ü‰¥ÑÌ€ ÁàÀà„€ÁàÜÜ¤Á…É„Ù•ÈÍ¤¡…ä…±Ÿé¸‘¥ÍÁ½Í¥Ñ¥Ù¼ÅÕ”É•ÍÁ½¹‘„½¸Õ¸,¸M¤•¹Õ•¹ÑÉ„…±Õ¹¼°¥µÁÉ¥µ”±„‘¥É•§Í¸•¸¡•á…‘•¥µ…°¸(€€€€€€€$É}!…¹‘±•QåÁ••˜€©‰ÕÌ€ô¤É}‰ÕÍ}¡…¹‘±” ¤ì(€€€€€€€Õ¹Í¥¹•¥¹Ğ™½Õ¹€ô€ÁTì(€€€€€€€¡…Èµ•ÍÍ…•lØÑtì(€€€€€€€A%=}A¥¹MÑ…Ñ”Í±}±•Ù•°€ô!1}A%=}I•…‘A¥¸¡A%=°A%=}A%9|à¤ì€¼¼1•”±½ÌÁ¥¹•Ì‘•°‰ÕÌ$ÉÄ€¡AàÁ…É„M0äAäÁ…É„M¤Á…É„µ½ÍÑÉ…ÈÍÔ•ÍÑ…‘¼³Í¥¼…¹Ñ•Ì‘”¥¹¥¥…È•°•Í…¹•¼¸(€€€€€€€A%=}A¥¹MÑ…Ñ”Í‘…}±•Ù•°€ô!1}A%=}I•…‘A¥¸¡A%=°A%=}A%9|ä¤ì(€€€€€€€Í•¹ ‰	ÕÌ$ÉÄAà½Aäè‰ÕÍ…¹‘¼‘¥É•¥½¹•Ì¸¸¹qÉq¸ˆ¤ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€€€€€‰I•Á½Í¼±½¥¼èM0ô•ÔMô•Ô€¡¹¼µ¥‘”Ù½±Ñ…©”¥qÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥Í±}±•Ù•°°€¡Õ¹Í¥¹•¥¹Ğ¥Í‘…}±•Ù•°¤ì(€€€€€€€Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€€¼¨Í…¹•„Í½±¼‘¥É•¥½¹•Ì$É‘”€Ü‰¥ÑÌÉ•Í•ÉÙ…‘…ÌÁ…É„‘¥ÍÁ½Í¥Ñ¥Ù½Ì¹½Éµ…±•Ì¸€¨¼(€€€€€€€™½È€¡Õ¥¹Ğá}Ğ…‘‘É•ÍÌ€ô€ÁàÀáTì…‘‘É•ÍÌ€ğô€ÁàÜİTì€¬­…‘‘É•ÍÌ¤ì(€€€€€€€€€€€¥˜€¡!1}$É}%Í•Ù¥•I•…‘ä¡‰ÕÌ°€¡Õ¥¹ĞÄÙ}Ğ¤¡…‘‘É•ÍÌ€ğğ€ÅT¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ÅT°€ÉT¤€ôô!1}=,¤ì(€€€€€€€€€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°€‰,•¸€Áà”ÀÉaqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥…‘‘É•ÍÌ¤ì(€€€€€€€€€€€€€€€Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€€€€€€€€€™½Õ¹¬¬ì(€€€€€€€€€€€ô(€€€€€€€ô(€€€€€€€¥˜€¡™½Õ¹€ôô€ÁT¤Í•¹ ‰9¼¡Õ‰¼É•ÍÁÕ•ÍÑ…Ì$É¹qÉq¸ˆ¤ì(€€€€€€€•±Í”Í•¹ ‰¥¸‘•°•Í…¹•¼$É¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰…‘ŒÉ…Ñ”€•Ô€•Œˆ°€™Ù…±Õ”°€™•áÑÉ„¤€ôô€Ä¤¤ì(€€€€€€€¥˜€¡©½åÍÑ¥­}…‘}Í•Ñ}…ÁÑÕÉ•}É…Ñ”¡Ù…±Õ”¤¤ì(€€€€€€€€€€€¡…Èµ•ÍÍ…•lØÑtì(€€€€€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°€‰½¬èÑ…Í„ô•±ÔµÕ•ÍÑÉ…Ì½ÍqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•±½¹œ¥©½åÍÑ¥­}…‘}…ÁÑÕÉ•}É…Ñ” ¤¤ì(€€€€€€€€€€€Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€ô•±Í”Í•¹ ‰Q…Í„¥¹Ù…±¥‘„èÕÍ„€ÄÀÀÀ¸¸ÔÀÀÀÀµÕ•ÍÑÉ…Ì½Ì¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰…‘Œ…ÁÑÕÉ”ˆ¤€ôô€À¤ì(€€€€€€€¥˜€¡©½åÍÑ¥­}…‘}…ÁÑÕÉ•}ÍÑ…ÉĞ ¤¤Í•¹ ‰…ÁÑÕÉ„¥¹¥¥…‘„è€ÔÄÈÁ…É•Ìì•ÍÁ•É„•°…Ù¥Í¼¹qÉq¸ˆ¤ì(€€€€€€€•±Í”Í•¹ ‰9¼Í”ÁÕ‘¼¥¹¥¥…È…ÁÑÕÉ„¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰…‘Œ‘…Ñ„ˆ¤€ôô€À¤ì(€€€€€€€¥˜€ …©½åÍÑ¥­}…‘}…ÁÑÕÉ•}¥Í}…Ù…¥±…‰±” ¤¤ì(€€€€€€€€€€€Í•¹ ‰9¼¡…ä…ÁÑÕÉ„±¥ÍÑ„ìÕÍ„…‘Œ…ÁÑÕÉ”ä•ÍÁ•É„ÍÔ™¥¹…±¥é…¥½¸¹qÉq¸ˆ¤ì(€€€€€€€ô•±Í”ì(€€€€€€€€€€€¡…È‰…Ñ¡lÄÈátì(€€€€€€€€€€€Í¥é•}ĞÕÍ•€ô€ÁTì(€€€€€€€€€€€Í•¹ ‰¥¹‘¥”±AÀ±AÅqÉq¸ˆ¤ì(€€€€€€€€€€€™½È€¡Õ¥¹ĞÄÙ}Ğ¤€ô€ÁTì¤€ğ€ÔÄÉTì€¬­¤¤ì(€€€€€€€€€€€€€€€¥¹ĞİÉ¥ÑÑ•¸€ôÍ¹ÁÉ¥¹Ñ˜ ™‰…Ñ¡mÕÍ•‘t°Í¥é•½˜¡‰…Ñ ¤€´ÕÍ•°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ˆ•Ô°•Ô°•ÕqÉq¸ˆ°€¡Õ¹Í¥¹•¥¹Ğ¥¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}…‘}…ÁÑÕÉ•}à¡¤¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}…‘}…ÁÑÕÉ•}ä¡¤¤¤ì(€€€€€€€€€€€€€€€¥˜€¡İÉ¥ÑÑ•¸€ø€À¤ÕÍ•€¬ô€¡Í¥é•}Ğ¥İÉ¥ÑÑ•¸ì(€€€€€€€€€€€€€€€¥˜€ ¡ÕÍ•€ø€äÙT¤ñğ€¡¤€ôô€ÔÄÅT¤¤ì(€€€€€€€€€€€€€€€€€€€Í•¹¡‰…Ñ ¤ì(€€€€€€€€€€€€€€€€€€€ÕÍ•€ô€ÁTì(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€ô(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰…‘Œˆ¤€ôô€À¤ì(€€€€€€€¡…Èµ•ÍÍ…•lØÑtì(€€€€€€€©½åÍÑ¥­}…‘}É•… ™©½åÍÑ¥­}à°€™©½åÍÑ¥­}ä¤ì(€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°€‰YIàô•Ô¼ĞÀäÔ€YIäô•Ô¼ĞÀäÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}à°€¡Õ¹Í¥¹•¥¹Ğ¥©½åÍÑ¥­}ä¤ì(€€€€€€€Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€½µµ…¹‘Í}ÕÁ‘…Ñ•}©½åÍÑ¥¬¡©½åÍÑ¥­}à°©½åÍÑ¥­}ä¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰ÉÑŒÍ•Ğ€•Ô´•Ô´•Ô€•Ôè•Ôè•Ô€•Œˆ°(€€€€€€€€€€€€€€€€€€€€€€€™å•…È°€™µ½¹Ñ °€™‘…ä°€™¡½ÕÈ°€™µ¥¹ÕÑ”°€™Í•½¹°€™•áÑÉ„¤€ôô€Ø¤€˜˜(€€€€€€€€€€€€€€€¡å•…È€ğô€ØÔÔÌÕT¤€˜˜€¡µ½¹Ñ €ğô€ÈÔÕT¤€˜˜€¡‘…ä€ğô€ÈÔÕT¤€˜˜(€€€€€€€€€€€€€€€¡¡½ÕÈ€ğô€ÈÔÕT¤€˜˜€¡µ¥¹ÕÑ”€ğô€ÈÔÕT¤€˜˜€¡Í•½¹€ğô€ÈÔÕT¤¤ì(€€€€€€€ÉÑ}‘…Ñ•Ñ¥µ•}Ğ‘…Ñ•}Ñ¥µ”€ôì(€€€€€€€€€€€€¹å•…È€ô€¡Õ¥¹ĞÄÙ}Ğ¥å•…È°€¹µ½¹Ñ €ô€¡Õ¥¹Ğá}Ğ¥µ½¹Ñ °€¹‘…ä€ô€¡Õ¥¹Ğá}Ğ¥‘…ä°(€€€€€€€€€€€€¹¡½ÕÈ€ô€¡Õ¥¹Ğá}Ğ¥¡½ÕÈ°€¹µ¥¹ÕÑ”€ô€¡Õ¥¹Ğá}Ğ¥µ¥¹ÕÑ”°€¹Í•½¹€ô€¡Õ¥¹Ğá}Ğ¥Í•½¹(€€€€€€€ôì(€€€€€€€¥˜€¡ÉÑ}ÍÌÀÜá}¥¹¥Ğ ¤€˜˜ÉÑ}ÍÌÀÜá}Í•Ğ ™‘…Ñ•}Ñ¥µ”¤¤ì(€€€€€€€€€€€Í•¹ ‰½¬è™•¡„ä¡½É„IQ…©ÕÍÑ…‘…ÍqÉq¸ˆ¤ì(€€€€€€€ô(€€€€€€€•±Í”Í•¹ ‰IQÍ•ĞÉ•¡…é…‘¼èÉ•Ù¥Í„MÌÀÜà°•ÍÉ¥ÑÕÉ„ä™•¡„½¡½É„€ ÈÀÀÀ¸¸ÈÀää¤¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰ÉÑŒ•Ğˆ¤€ôô€À¤ì(€€€€€€€ÁÉ¥¹Ñ}ÉÑ}Ñ¥µ”¡Í•¹°€ÁT¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰ÉÑŒÍÑ…ÑÕÌˆ¤€ôô€À¤ì(€€€€€€€ÁÉ¥¹Ñ}ÉÑ}Ñ¥µ”¡Í•¹°€ÅT¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰ÉÑŒ½ÍŒˆ¤€ôô€À¤ì(€€€€€€€ÉÑ}ÍÌÀÜá}ÍÑ…ÑÕÍ}ĞÉÑ}ÍÑ…ÑÕÌì(€€€€€€€¥˜€ …ÉÑ}ÍÌÀÜá}¥¹¥Ğ ¤¤Í•¹ ‰MÌÀÜà¹¼É•ÍÁ½¹‘”•¸±„‘¥É•¥½¸€ÁàÌÈ¹qÉq¸ˆ¤ì(€€€€€€€•±Í”¥˜€ …ÉÑ}ÍÌÀÜá}É•…‘}ÍÑ…ÑÕÌ ™ÉÑ}ÍÑ…ÑÕÌ¤¤Í•¹ ‰9¼Í”ÁÕ‘¥•É½¸±••È±…Ì‰…¹‘•É…ÌMÌÀÜà¹qÉq¸ˆ¤ì(€€€€€€€•±Í”ì(€€€€€€€€€€€¡…Èµ•ÍÍ…•lÄÀÁtì(€€€€€€€€€€€€¡Ù½¥¥Í¹ÁÉ¥¹Ñ˜¡µ•ÍÍ…”°Í¥é•½˜¡µ•ÍÍ…”¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€‰=M}Idô•Ì=Mô•Ô	1ô•ÔIQô•ÕqÉq¸ˆ°(€€€€€€€€€€€€€€€€€€€€€€€€€€ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}É•…‘ä€ü€‰Í¤ˆ€è€‰¹¼ˆ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹½Í¥±±…Ñ½É}ÍÑ½Á}™±…œ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹‰…ÑÑ•Éå}±½Ü°(€€€€€€€€€€€€€€€€€€€€€€€€€€€¡Õ¹Í¥¹•¥¹Ğ¥ÉÑ}ÍÑ…ÑÕÌ¹Á½İ•É}½¹}É•Í•Ğ¤ì(€€€€€€€€€€€Í•¹¡µ•ÍÍ…”¤ì(€€€€€€€ô(€€€ô•±Í”¥˜€¡ÍÍ…¹˜¡±¥¹”°€‰µ¼€”ÄÅÌ€•Œˆ°…ÉÕµ•¹Ğ°€™•áÑÉ„¤€ôô€Ä¤ì(€€€€€€€¥˜€¡µ½}Í•Ñ}Í½ÕÉ”¡…ÉÕµ•¹Ğ¤€„ô€ÁT¤½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Í•¹¤ì(€€€€€€€•±Í”Í•¹ ‰Õ•¹Ñ”¥¹Ù…±¥‘„èÕÍ„¡Í¤°±Í”¼Á±°¹qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰‘¥Ø€•Ô€•Œˆ°€™Ù…±Õ”°€™•áÑÉ„¤€ôô€Ä¤€˜˜(€€€€€€€€€€€€€€€¡µ½}Í•Ñ}‘¥Ù¥‘•È¡Ù…±Õ”¤€„ô€ÁT¤¤ì(€€€€€€€½µµ…¹‘Í}ÁÉ¥¹Ñ}ÍÑ…ÑÕÌ¡Í•¹¤ì(€€€ô•±Í”¥˜€¡ÍÍ…¹˜¡±¥¹”°€‰ÍÉ••¸€”ÄÅÌ€•Œˆ°…ÉÕµ•¹Ğ°€™•áÑÉ„¤€ôô€Ä¤ì(€€€€€€€¥˜€¡ÍÑÉµÀ¡…ÉÕµ•¹Ğ°€‰©½åÍÑ¥¬ˆ¤€ôô€À¤‘¥ÍÁ±…å}Ù¥•Ü€ôY%]})=eMQ%,ì(€€€€€€€•±Í”¥˜€¡ÍÑÉµÀ¡…ÉÕµ•¹Ğ°€‰±•ˆ¤€ôô€À¤‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}1ì(€€€€€€€•±Í”¥˜€¡ÍÑÉµÀ¡…ÉÕµ•¹Ğ°€‰Á½¹œˆ¤€ôô€À¤ì‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}A=9ìÁ½¹}ÍÑ…ÉĞ ¤ìô(€€€€€€€•±Í”¥˜€¡ÍÑÉµÀ¡…ÉÕµ•¹Ğ°€‰ÉÑŒˆ¤€ôô€À¤ì(€€€€€€€€€€€‘¥ÍÁ±…å}Ù¥•Ü€ôY%]}IQì(€€€€€€€€€€€É•™É•Í¡}ÉÑ}…¡” ¤ì(€€€€€€€ô(€€€€€€€•±Í”ì(€€€€€€€€€€€Í•¹ ‰5½‘¼¥¹Ù…±¥‘¼èÕÍ„ÍÉ••¸©½åÍÑ¥¬°ÍÉ••¸±•°ÍÉ••¸Á½¹œ¼ÍÉ••¸ÉÑŒ¹qÉq¸ˆ¤ì(€€€€€€€€€€€É•ÑÕÉ¸ì(€€€€€€€ô(€€€€€€€½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€Í•¹ ‰½¬èÁ…¹Ñ…±±„…ÑÕ…±¥é…‘…qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€¡ÍÑÉµÀ¡±¥¹”°€‰½™˜ˆ¤€ôô€À¤ì(€€€€€€€İÌÈàÄÉ}ÑÕÉ¹}½™˜ ¤ì(€€€€€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€Í•¹ ‰½¬èÁ¥á•±•Ì…Á……‘½ÍqÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰Éˆ€•Ô€•Ô€•Ô€•Œˆ°€™É•°€™É••¸°€™‰±Õ”°€™•áÑÉ„¤€ôô€Ì¤€˜˜(€€€€€€€€€€€€€€€¡É•€ğô€ÈÔÕT¤€˜˜€¡É••¸€ğô€ÈÔÕT¤€˜˜€¡‰±Õ”€ğô€ÈÔÕT¤¤ì(€€€€€€€İÌÈàÄÉ}Í•Ñ}Éˆ ¡Õ¥¹Ğá}Ğ¥É•°€¡Õ¥¹Ğá}Ğ¥É••¸°€¡Õ¥¹Ğá}Ğ¥‰±Õ”¤ì(€€€€€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€Í•¹ ‰½¬è½±½ÈI…Á±¥…‘½qÉq¸ˆ¤ì(€€€ô•±Í”¥˜€ ¡ÍÍ…¹˜¡±¥¹”°€‰‰É¥¡Ñ¹•ÍÌ€•Ô€•Œˆ°€™Ù…±Õ”°€™•áÑÉ„¤€ôô€Ä¤€˜˜(€€€€€€€€€€€€€€€¡Ù…±Õ”€ğô€ÈÔÕT¤¤ì(€€€€€€€¥˜€ ¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤ñğ€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤¤ì(€€€€€€€€€€€¥˜€¡Ù…±Õ”€ø€ÔÁT¤Ù…±Õ”€ô€ÔÁTì(€€€€€€€ô(€€€€€€€İÌÈàÄÉ}Í•Ñ}‰É¥¡Ñ¹•ÍÌ ¡Õ¥¹Ğá}Ğ¥Ù…±Õ”¤ì(€€€€€€€¥˜€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤½µµ…¹‘Í}É•™É•Í¡}‘¥ÍÁ±…ä ¤ì(€€€€€€€¥˜€ ¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}A=9¤ñğ€¡‘¥ÍÁ±…å}Ù¥•Ü€ôôY%]}1¤¤ì(€€€€€€€€€€€Í•¹ ‰	É¥±±¼•¸µ½‘¼I½A½¹œ±¥µ¥Ñ…‘¼„€ÔÀ¼ÈÔÔ¹qÉq¸ˆ¤ì(€€€€€€€ô(€€€€€€€•±Í”Í•¹ ‰½¬è‰É¥±±¼…ÑÕ…±¥é…‘½qÉq¸ˆ¤ì(€€€ô•±Í”ì(€€€€€€€Í•¹ ‰½µ…¹‘¼¥¹Ù…±¥‘¼ì•ÍÉ¥‰”¡•±À¹qÉq¸ˆ¤ì(€€€ô)ô(
+#include "commands.h"
+
+#include "joystick_adc.h"
+#include "i2c_bus.h"
+#include "mco.h"
+#include "oled_ssd1306.h"
+#include "pong.h"
+#include "rtc_sd3078.h"
+#include "ws2812.h"
+#include "stm32f4xx_hal.h"
+
+#include <stdio.h>
+#include <string.h>
+
+typedef enum { VIEW_JOYSTICK, VIEW_LED, VIEW_PONG, VIEW_RTC } DisplayView;
+
+static DisplayView display_view = VIEW_RTC; // La pantalla inicia mostrando fecha y hora del RTC.
+static uint16_t joystick_x; //  Almacena la posiciÃ³n X del joystick, que se utiliza para controlar el tono del color RGB en la aplicaciÃ³n de control de LED.
+static uint16_t joystick_y; // Almacena la posiciÃ³n Y del joystick, que se utiliza para controlar el brillo del color RGB en la aplicaciÃ³n de control de LED.    
+static uint32_t last_joystick_display_ms; // Almacena el tiempo en milisegundos de la Ãºltima actualizaciÃ³n de la pantalla OLED cuando se muestra la vista del joystick o la vista del LED. Esto se utiliza para limitar la frecuencia de actualizaciÃ³n de la pantalla y evitar parpadeos o actualizaciones demasiado rÃ¡pidas.
+static rtc_datetime_t display_rtc_time;
+static uint8_t display_rtc_time_valid;
+static uint32_t last_rtc_refresh_ms;
+
+/* Guarda una lectura vÃ¡lida para que el refresco de color no consulte el I2C cada 100 ms. */
+static void refresh_rtc_cache(void)
+{
+    rtc_sd3078_status_t rtc_status;
+    display_rtc_time_valid = 0U;
+    if (rtc_sd3078_init() && rtc_sd3078_read(&display_rtc_time, &rtc_status) &&
+        rtc_sd3078_datetime_is_valid(&display_rtc_time)) {
+        display_rtc_time_valid = 1U;
+    }
+}
+
+/* Maps joystick X to hue and Y to value, producing a full-saturation RGB color. */
+static void joystick_to_rgb(uint16_t x, uint16_t y) //funcion que transforma los ejes del hoystic en brillo y color para los leds ws2812b
+{
+    uint32_t scaled_hue = ((uint32_t)x * 6U ); // se multiplica el valor de x por 6 para obtener un rango de 0 a 24576, que representa los seis sectores del cÃ­rculo de color HSV (0-360 grados) en pasos de 60 grados.
+    uint8_t sector = (uint8_t)(scaled_hue / 4096U); //luego se divide el valor escalado del tono por 4096 para determinar en quÃ© sector del cÃ­rculo de color se encuentra el valor de x. Cada sector representa un color primario o secundario (rojo, amarillo, verde, cian, azul, magenta).
+    uint32_t fraction = scaled_hue % 4096U; // se toma un valor entero, dado que la rueda rgb no puede tener valores decimales.
+    uint8_t value = 255U; /* El joystick controla el brillo por separado, no el tono. */
+    uint8_t falling = (uint8_t)(((uint32_t)value * (4096U - fraction)) / 4096U);
+    uint8_t rising = (uint8_t)(((uint32_t)value * fraction) / 4096U);
+    uint8_t brightness = (uint8_t)(((uint32_t)y * 50U) / 4095U); //brillo maximo 50 para no sobreexigir a los leds, y no molestar ojos.
+    uint8_t red, green, blue;
+    switch (sector) { // Secuencia de cambios de la rueda de color RGB, donde cada caso representa un sector del cÃ­rculo de color y se calculan los valores de rojo, verde y azul en funciÃ³n del valor de x (tono) y el valor de y (brillo).
+        case 0U: red = value; green = rising; blue = 0U; break; // como el valor de rojo esta estatico y el verde sube eso genera amariilo, misma logica para el resto.
+        case 1U: red = falling; green = value; blue = 0U; break;
+        case 2U: red = 0U; green = value; blue = rising; break;
+        case 3U: red = 0U; green = falling; blue = value; break;
+        case 4U: red = rising; green = 0U; blue = value; break;
+        default: red = value; green = 0U; blue = falling; break;
+    }
+    ws2812_set_brightness(brightness);
+    ws2812_set_rgb(red, green, blue);
+}
+//Empieza la funcion de inicializacion de los comandos, seteando la vista por defecto a la del joystick 
+// y los valores de los ejes a 0.
+void commands_init(void) 
+{
+    display_view = VIEW_RTC;
+    joystick_x = 0U;
+    joystick_y = 0U;
+    last_joystick_display_ms = 0U;
+    display_rtc_time_valid = 0U;
+    last_rtc_refresh_ms = 0U;
+}
+// se decide que se pondÃ¡ en el display, dependiendo de la vista seleccionada
+void commands_refresh_display(void)
+{
+    if (display_view == VIEW_LED) {
+        oled_ssd1306_show_led(ws2812_red(), ws2812_green(),
+                              ws2812_blue(), ws2812_brightness());
+    } else if (display_view == VIEW_PONG) {
+        pong_update();
+        //RTC AUN NO FUNCIONA; PERO se podrÃ­a mostrar si llega a funcionar.
+    } else if (display_view == VIEW_RTC) {
+        if (display_rtc_time_valid == 0U) refresh_rtc_cache();
+        oled_ssd1306_show_rtc(display_rtc_time_valid ? &display_rtc_time : NULL);
+    } else { //vueve a la inicializacion de la vista del joystick, mostrando los ejes en la pantalla OLED.
+        oled_ssd1306_show_joystick(joystick_x, joystick_y);
+    }
+}
+
+/* Refresca una vez por segundo solo si la pantalla estÃ¡ mostrando el reloj. 
+* Releer cuando funcione*/
+void commands_periodic_update(void)
+{
+    uint32_t now = HAL_GetTick();
+    if (display_view == VIEW_PONG) {
+        pong_update();
+    } else if ((display_view == VIEW_RTC) &&
+               ((now - last_rtc_refresh_ms) >= 1000U)) {
+        last_rtc_refresh_ms = now;
+        refresh_rtc_cache();
+        commands_refresh_display();
+    }
+}
+
+void commands_update_joystick(uint16_t x, uint16_t y)
+{
+    joystick_x = x; //lee el eje x
+    joystick_y = y; //lee el eje y
+    //actualiza la pantalla dependiendo de la vista seleccionada, si es la vista de LED, se actualiza el color RGB basado en los valores del joystick y se refresca la pantalla cada 100 ms. Si es la vista del joystick, se refresca la pantalla cada 100 ms. Si es la vista de Pong, se ajusta la posiciÃ³n de la paleta en funciÃ³n del eje Y del joystick.
+    if (display_view == VIEW_LED) {
+        joystick_to_rgb(x, y);
+        if ((HAL_GetTick() - last_joystick_display_ms) >= 100U) {
+            last_joystick_display_ms = HAL_GetTick();
+            commands_refresh_display();
+        }
+    } else if ((display_view == VIEW_JOYSTICK) &&
+               ((HAL_GetTick() - last_joystick_display_ms) >= 100U)) {
+        last_joystick_display_ms = HAL_GetTick();
+        commands_refresh_display();
+    } else if (display_view == VIEW_PONG) {
+        pong_set_paddle_from_adc(y);
+    }
+}
+
+/* SW cycles RTC -> joystick -> RGB -> Pong -> RTC. */
+const char *commands_cycle_mode(void)
+{
+    if (display_view == VIEW_RTC) {
+        display_view = VIEW_JOYSTICK;
+        commands_refresh_display();
+        return "lectura ADC del joystick";
+    }
+    if (display_view == VIEW_JOYSTICK) {
+        display_view = VIEW_LED;
+        joystick_to_rgb(joystick_x, joystick_y);
+        commands_refresh_display();
+        return "RGB controlado por joystick";
+    }
+    if (display_view == VIEW_LED) {
+        display_view = VIEW_PONG;
+        pong_start();
+        return "Pong";
+    }
+    display_view = VIEW_RTC;
+    refresh_rtc_cache();
+    commands_refresh_display();
+    return "RTC SD3078";
+}
+// lista de comandos disponibles, con su sintaxis y descripcion de lo que hace cada uno.
+// Literal es la configuraciÃ³n logica de cada uno, sus funciones, y que haran en cada caso.
+void commands_print_help(command_send_fn send)
+{
+    send("Comandos (Enter ejecuta):\r\n"
+         "  mco hsi|lse|pll  Selecciona fuente MCO1 en PA8.\r\n"
+         "  div N            Divide MCO1 entre 1, 2, 3, 4 o 5.\r\n"
+         "  adc              Lee VRx/PA0 y VRy/PA1 (0..4095).\r\n"
+         "  screen joystick  Muestra los ejes en la OLED.\r\n"
+         "  screen led       Muestra solo RGB y brillo.\r\n"
+         "  screen pong      Inicia Pong en la OLED.\r\n"
+         "  screen rtc       Muestra fecha y hora del RTC en la OLED.\r\n"
+         "  rtc set YYYY-MM-DD HH:MM:SS  Ajusta fecha y hora.\r\n"
+         "  rtc get          Lee fecha y hora del SD3078.\r\n"
+         "  rtc status       Muestra fecha, hora y banderas del SD3078.\r\n"
+         "  rtc osc          Consulta si el oscilador estÃ¡ listo y sus banderas.\r\n"
+         "  i2c scan         Busca dispositivos I2C que respondan (ACK).\r\n" // esto es de prueba, luego se va
+         "  adc rate N       Configura tasa de captura ADC en muestras/s.\r\n"
+         "  adc capture      Captura 512 muestras de PA0 y PA1 con Timer/DMA.\r\n"
+         "  adc data         Imprime las dos tablas de 512 muestras por UART.\r\n"
+         "  SW en PA4        Cambia joystick, RGB, Pong y RTC.\r\n"
+         "  rgb R G B        Define color base (cada valor 0..255).\r\n"
+         "  brightness N     Ajusta brillo digital WS2812B (0..255).\r\n"
+         "  off              Apaga los cuatro pixeles.\r\n"
+         "  status           Muestra reloj, joystick, LED y pantalla.\r\n"
+         "  help             Muestra esta ayuda.\r\n");
+}
+
+void commands_print_status(command_send_fn send)
+{
+    char message[360];
+    char rtc_message[120];
+    rtc_datetime_t date_time;
+    rtc_sd3078_status_t rtc_status;
+    const char *screen = (display_view == VIEW_LED) ? "rgb" :
+                         (display_view == VIEW_PONG) ? "pong" :
+                         (display_view == VIEW_RTC) ? "rtc" : "joystick";
+     //intenta leer rtc si lo logra, arma un mensaje con la fecha y hora, si no lo logra, arma un mensaje de error.
+    if (rtc_sd3078_read(&date_time, &rtc_status)) {
+        (void)snprintf(rtc_message, sizeof(rtc_message),
+                       "SD3078: %04u-%02u-%02u %02u:%02u:%02u OSC_RDY=%s OSF=%u BLF=%u RTCF=%u\r\n",
+                       (unsigned int)date_time.year, (unsigned int)date_time.month,
+                       (unsigned int)date_time.day, (unsigned int)date_time.hour,
+                       (unsigned int)date_time.minute, (unsigned int)date_time.second,
+                       rtc_status.oscillator_ready ? "si" : "no",
+                       (unsigned int)rtc_status.oscillator_stop_flag,
+                       (unsigned int)rtc_status.battery_low,
+                       (unsigned int)rtc_status.power_on_reset);
+    } else {
+        (void)snprintf(rtc_message, sizeof(rtc_message), "SD3078: sin respuesta en 0x32\r\n");
+    }
+    (void)snprintf(message, sizeof(message),
+                   "SYSCLK=%lu Hz; MCO1 PA8=%s %lu/%lu=%lu Hz\r\n"
+                   "ADC 12-bit PA0/PA1: X=%u Y=%u /4095; OLED=%s; captura=%lu Hz\r\n"
+                   "WS2812B PB12: LEDs=4 RGB=(%u,%u,%u) brillo=%u/255\r\n%s",
+                   (unsigned long)mco_sysclk_frequency_hz(), mco_source_name(),
+                   (unsigned long)mco_source_frequency_hz(),
+                   (unsigned long)mco_divider(),
+                   (unsigned long)mco_output_frequency_hz(),
+                   (unsigned int)joystick_x, (unsigned int)joystick_y, screen,
+                   (unsigned long)joystick_adc_capture_rate(),
+                   (unsigned int)ws2812_red(), (unsigned int)ws2812_green(),
+                   (unsigned int)ws2812_blue(),
+                   (unsigned int)ws2812_brightness(), rtc_message);
+    send(message);
+}
+
+/* Lee los registros del SD3078 y deja que status aÃ±ada sus banderas de diagnÃ³stico. */
+static void print_rtc_time(command_send_fn send, uint8_t include_status)
+{
+    rtc_datetime_t date_time;
+    rtc_sd3078_status_t rtc_status;
+    char message[144];
+
+    if (!rtc_sd3078_init()) {
+        send("SD3078 no responde en la direccion 0x32.\r\n");
+        return;
+    }
+    if (!rtc_sd3078_read(&date_time, &rtc_status)) {
+        send("Error leyendo los registros SD3078.\r\n");
+        return;
+    }
+    if (!rtc_sd3078_datetime_is_valid(&date_time)) {
+        send("SD3078 respondio, pero fecha/hora no es valida; ajustala con rtc set.\r\n");
+        return;
+    }
+
+    if (include_status != 0U) {
+        (void)snprintf(message, sizeof(message),
+                       "SD3078 %04u-%02u-%02u %02u:%02u:%02u DOW=%u OSC_RDY=%u OSF=%u BLF=%u RTCF=%u\r\n",
+                       (unsigned int)date_time.year, (unsigned int)date_time.month,
+                       (unsigned int)date_time.day, (unsigned int)date_time.hour,
+                       (unsigned int)date_time.minute, (unsigned int)date_time.second,
+                       (unsigned int)date_time.weekday,
+                       (unsigned int)rtc_status.oscillator_ready,
+                       (unsigned int)rtc_status.oscillator_stop_flag,
+                       (unsigned int)rtc_status.battery_low,
+                       (unsigned int)rtc_status.power_on_reset);
+    } else {
+        (void)snprintf(message, sizeof(message),
+                       "SD3078 %04u-%02u-%02u %02u:%02u:%02u DOW=%u\r\n",
+                       (unsigned int)date_time.year, (unsigned int)date_time.month,
+                       (unsigned int)date_time.day, (unsigned int)date_time.hour,
+                       (unsigned int)date_time.minute, (unsigned int)date_time.second,
+                       (unsigned int)date_time.weekday);
+    }
+    send(message);
+}
+
+/* Ejecuta un comando validando argumentos y delegando el trabajo al mÃ³dulo. */
+void commands_execute(const char *line, command_send_fn send)
+{
+    char argument[12] = {0};
+    char extra;
+    unsigned int red, green, blue, value;
+    unsigned int year, month, day, hour, minute, second;
+    // se compara la linea escrita con los comandos disponibles, si coincide, se ejecuta la funcion correspondiente, si no coincide, se envia un mensaje de error.
+    if ((strcmp(line, "help") == 0) || (strcmp(line, "?") == 0)) {
+        commands_print_help(send);
+    } else if (strcmp(line, "status") == 0) {
+        commands_print_status(send);
+    } else if (strcmp(line, "i2c scan") == 0) {
+    //Obtiene el canal de I2C esto es prueba, luego se va, y escanea todas las direcciones posibles de 7 bits (0x08 a 0x77) para ver si hay algÃºn dispositivo que responda con un ACK. Si encuentra alguno, imprime la direcciÃ³n en hexadecimal.
+        I2C_HandleTypeDef *bus = i2c_bus_handle();
+        unsigned int found = 0U;
+        char message[64];
+        GPIO_PinState scl_level = HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_8); // Lee los pines del bus I2C1 (PB8 para SCL y PB9 para SDA) para mostrar su estado lÃ³gico antes de iniciar el escaneo.
+        GPIO_PinState sda_level = HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_9);
+        send("Bus I2C1 PB8/PB9: buscando direcciones...\r\n");
+        (void)snprintf(message, sizeof(message),
+                       "Reposo logico: SCL=%u SDA=%u (no mide voltaje)\r\n",
+                       (unsigned int)scl_level, (unsigned int)sda_level);
+        send(message);
+        /* Escanea solo direcciones I2C de 7 bits reservadas para dispositivos normales. */
+        for (uint8_t address = 0x08U; address <= 0x77U; ++address) {
+            if (HAL_I2C_IsDeviceReady(bus, (uint16_t)(address << 1U),
+                                      1U, 2U) == HAL_OK) {
+                (void)snprintf(message, sizeof(message), "ACK en 0x%02X\r\n",
+                               (unsigned int)address);
+                send(message);
+                found++;
+            }
+        }
+        if (found == 0U) send("No hubo respuestas I2C.\r\n");
+        else send("Fin del escaneo I2C.\r\n");
+    } else if ((sscanf(line, "adc rate %u %c", &value, &extra) == 1)) {
+        if (joystick_adc_set_capture_rate(value)) {
+            char message[64];
+            (void)snprintf(message, sizeof(message), "ok: tasa ADC=%lu muestras/s\r\n",
+                           (unsigned long)joystick_adc_capture_rate());
+            send(message);
+        } else send("Tasa invalida: usa 1000..50000 muestras/s.\r\n");
+    } else if (strcmp(line, "adc capture") == 0) {
+        if (joystick_adc_capture_start()) send("Captura ADC iniciada: 512 pares; espera el aviso.\r\n");
+        else send("No se pudo iniciar captura ADC.\r\n");
+    } else if (strcmp(line, "adc data") == 0) {
+        if (!joystick_adc_capture_is_available()) {
+            send("No hay captura lista; usa adc capture y espera su finalizacion.\r\n");
+        } else {
+            char batch[128];
+            size_t used = 0U;
+            send("indice,PA0,PA1\r\n");
+            for (uint16_t i = 0U; i < 512U; ++i) {
+                int written = snprintf(&batch[used], sizeof(batch) - used,
+                                       "%u,%u,%u\r\n", (unsigned int)i,
+                                       (unsigned int)joystick_adc_capture_x(i),
+                                       (unsigned int)joystick_adc_capture_y(i));
+                if (written > 0) used += (size_t)written;
+                if ((used > 96U) || (i == 511U)) {
+                    send(batch);
+                    used = 0U;
+                }
+            }
+        }
+    } else if (strcmp(line, "adc") == 0) {
+        char message[64];
+        joystick_adc_read(&joystick_x, &joystick_y);
+        (void)snprintf(message, sizeof(message), "VRx=%u/4095  VRy=%u/4095\r\n",
+                       (unsigned int)joystick_x, (unsigned int)joystick_y);
+        send(message);
+        commands_update_joystick(joystick_x, joystick_y);
+    } else if ((sscanf(line, "rtc set %u-%u-%u %u:%u:%u %c",
+                       &year, &month, &day, &hour, &minute, &second, &extra) == 6) &&
+               (year <= 65535U) && (month <= 255U) && (day <= 255U) &&
+               (hour <= 255U) && (minute <= 255U) && (second <= 255U)) {
+        rtc_datetime_t date_time = {
+            .year = (uint16_t)year, .month = (uint8_t)month, .day = (uint8_t)day,
+            .hour = (uint8_t)hour, .minute = (uint8_t)minute, .second = (uint8_t)second
+        };
+        if (rtc_sd3078_init() && rtc_sd3078_set(&date_time)) {
+            send("ok: fecha y hora RTC ajustadas\r\n");
+        }
+        else send("RTC set rechazado: revisa SD3078, escritura y fecha/hora (2000..2099).\r\n");
+    } else if (strcmp(line, "rtc get") == 0) {
+        print_rtc_time(send, 0U);
+    } else if (strcmp(line, "rtc status") == 0) {
+        print_rtc_time(send, 1U);
+    } else if (strcmp(line, "rtc osc") == 0) {
+        rtc_sd3078_status_t rtc_status;
+        if (!rtc_sd3078_init()) send("SD3078 no responde en la direccion 0x32.\r\n");
+        else if (!rtc_sd3078_read_status(&rtc_status)) send("No se pudieron leer las banderas SD3078.\r\n");
+        else {
+            char message[100];
+            (void)snprintf(message, sizeof(message),
+                           "OSC_RDY=%s OSF=%u BLF=%u RTCF=%u\r\n",
+                           rtc_status.oscillator_ready ? "si" : "no",
+                           (unsigned int)rtc_status.oscillator_stop_flag,
+                           (unsigned int)rtc_status.battery_low,
+                           (unsigned int)rtc_status.power_on_reset);
+            send(message);
+        }
+    } else if (sscanf(line, "mco %11s %c", argument, &extra) == 1) {
+        if (mco_set_source(argument) != 0U) commands_print_status(send);
+        else send("Fuente invalida: usa hsi, lse o pll.\r\n");
+    } else if ((sscanf(line, "div %u %c", &value, &extra) == 1) &&
+               (mco_set_divider(value) != 0U)) {
+        commands_print_status(send);
+    } else if (sscanf(line, "screen %11s %c", argument, &extra) == 1) {
+        if (strcmp(argument, "joystick") == 0) display_view = VIEW_JOYSTICK;
+        else if (strcmp(argument, "led") == 0) display_view = VIEW_LED;
+        else if (strcmp(argument, "pong") == 0) { display_view = VIEW_PONG; pong_start(); }
+        else if (strcmp(argument, "rtc") == 0) {
+            display_view = VIEW_RTC;
+            refresh_rtc_cache();
+        }
+        else {
+            send("Modo invalido: usa screen joystick, screen led, screen pong o screen rtc.\r\n");
+            return;
+        }
+        commands_refresh_display();
+        send("ok: pantalla actualizada\r\n");
+    } else if (strcmp(line, "off") == 0) {
+        ws2812_turn_off();
+        if (display_view == VIEW_LED) commands_refresh_display();
+        send("ok: pixeles apagados\r\n");
+    } else if ((sscanf(line, "rgb %u %u %u %c", &red, &green, &blue, &extra) == 3) &&
+               (red <= 255U) && (green <= 255U) && (blue <= 255U)) {
+        ws2812_set_rgb((uint8_t)red, (uint8_t)green, (uint8_t)blue);
+        if (display_view == VIEW_LED) commands_refresh_display();
+        send("ok: color RGB aplicado\r\n");
+    } else if ((sscanf(line, "brightness %u %c", &value, &extra) == 1) &&
+               (value <= 255U)) {
+        if ((display_view == VIEW_LED) || (display_view == VIEW_PONG)) {
+            if (value > 50U) value = 50U;
+        }
+        ws2812_set_brightness((uint8_t)value);
+        if (display_view == VIEW_LED) commands_refresh_display();
+        if ((display_view == VIEW_PONG) || (display_view == VIEW_LED)) {
+            send("Brillo en modo RGB/Pong limitado a 50/255.\r\n");
+        }
+        else send("ok: brillo actualizado\r\n");
+    } else {
+        send("Comando invalido; escribe help.\r\n");
+    }
+}

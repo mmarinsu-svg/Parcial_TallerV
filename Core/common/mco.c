@@ -1,1 +1,83 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¥¹±Õ‘”€‰µ¼¹ ˆ((¥¹±Õ‘”€‰ÍÑ´ÌÉ˜Ñáá}¡…°¹ ˆ((¥¹±Õ‘”€ñÍÑÉ¥¹œ¹ ø()ÑåÁ•‘•˜•¹Õ´ìM=UI}!M$°M=UI}1M°M=UI}A10ô5½M½ÕÉ”ì()ÍÑ…Ñ¥Œ5½M½ÕÉ”Í•±•Ñ•‘}Í½ÕÉ”€ôM=UI}A10ì)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}ĞÍ•±•Ñ•‘}‘¥Ù¥‘•È€ô€ÅTì((¼¨QÉ…‘Õ”•°‘¥Ù¥Í½È¹Õ·¥É¥¼…°Ù…±½È‘”ÁÉ•Í…±•È‘•™¥¹¥‘¼Á½È±„!0¸€¨¼)ÍÑ…Ñ¥ŒÕ¥¹ĞÌÉ}Ğ¡…±}‘¥Ù¥‘•È¡Õ¥¹ĞÌÉ}Ğ‘¥Ù¥‘•È¤)ì(€€€Íİ¥Ñ €¡‘¥Ù¥‘•È¤ì(€€€…Í”€ÉTèÉ•ÑÕÉ¸I}5=%Y|Èì(€€€…Í”€ÍTèÉ•ÑÕÉ¸I}5=%Y|Ìì(€€€…Í”€ÑTèÉ•ÑÕÉ¸I}5=%Y|Ğì(€€€…Í”€ÕTèÉ•ÑÕÉ¸I}5=%Y|Ôì(€€€‘•™…Õ±ĞèÉ•ÑÕÉ¸I}5=%Y|Äì(€€€ô)ô((¼¨Á±¥„±„Í•±•§Í¸Í¥¸…µ‰¥…È•°MeM1,ÅÕ”ÕÍ„•°É•ÍÑ¼‘•°ÁÉ½É…µ„¸€¨¼)ÍÑ…Ñ¥ŒÙ½¥…ÁÁ±å}Í•±•Ñ¥½¸¡Ù½¥¤)ì(€€€Õ¥¹ĞÌÉ}ĞÍ½ÕÉ”€ôI}5<ÅM=UI}A111,ì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}!M$¤Í½ÕÉ”€ôI}5<ÅM=UI}!M$ì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}1M¤Í½ÕÉ”€ôI}5<ÅM=UI}1Mì(€€€!1}I}5=½¹™¥œ¡I}5<Ä°Í½ÕÉ”°¡…±}‘¥Ù¥‘•È¡Í•±•Ñ•‘}‘¥Ù¥‘•È¤¤ì)ô()Ù½¥µ½}¥¹¥Ğ¡Ù½¥¤)ì(€€€…ÁÁ±å}Í•±•Ñ¥½¸ ¤ì)ô()Õ¥¹Ğá}Ğµ½}Í•Ñ}Í½ÕÉ”¡½¹ÍĞ¡…È€©Í½ÕÉ•}¹…µ”¤)ì(€€€¥˜€¡ÍÑÉµÀ¡Í½ÕÉ•}¹…µ”°€‰¡Í¤ˆ¤€ôô€À¤Í•±•Ñ•‘}Í½ÕÉ”€ôM=UI}!M$ì(€€€•±Í”¥˜€¡ÍÑÉµÀ¡Í½ÕÉ•}¹…µ”°€‰±Í”ˆ¤€ôô€À¤Í•±•Ñ•‘}Í½ÕÉ”€ôM=UI}1Mì(€€€•±Í”¥˜€¡ÍÑÉµÀ¡Í½ÕÉ•}¹…µ”°€‰Á±°ˆ¤€ôô€À¤Í•±•Ñ•‘}Í½ÕÉ”€ôM=UI}A10ì(€€€•±Í”É•ÑÕÉ¸€ÁTì(€€€…ÁÁ±å}Í•±•Ñ¥½¸ ¤ì(€€€É•ÑÕÉ¸€ÅTì)ô()Õ¥¹Ğá}Ğµ½}Í•Ñ}‘¥Ù¥‘•È¡Õ¥¹ĞÌÉ}Ğ‘¥Ù¥‘•È¤)ì(€€€¥˜€ ¡‘¥Ù¥‘•È€ğ€ÅT¤ñğ€¡‘¥Ù¥‘•È€ø€ÕT¤¤É•ÑÕÉ¸€ÁTì(€€€Í•±•Ñ•‘}‘¥Ù¥‘•È€ô‘¥Ù¥‘•Èì(€€€…ÁÁ±å}Í•±•Ñ¥½¸ ¤ì(€€€É•ÑÕÉ¸€ÅTì)ô()½¹ÍĞ¡…È€©µ½}Í½ÕÉ•}¹…µ”¡Ù½¥¤)ì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}!M$¤É•ÑÕÉ¸€‰!M$ˆì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}1M¤É•ÑÕÉ¸€‰1Mˆì(€€€É•ÑÕÉ¸€‰A111,ˆì)ô()Õ¥¹ĞÌÉ}Ğµ½}Í½ÕÉ•}™É•ÅÕ•¹å}¡è¡Ù½¥¤)ì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}!M$¤É•ÑÕÉ¸!M%}Y1Uì(€€€¥˜€¡Í•±•Ñ•‘}Í½ÕÉ”€ôôM=UI}1M¤É•ÑÕÉ¸1M}Y1Uì(€€€É•ÑÕÉ¸!1}I}•ÑMåÍ±½­É•Ä ¤ì)ô()Õ¥¹ĞÌÉ}Ğµ½}‘¥Ù¥‘•È¡Ù½¥¤)ì(€€€É•ÑÕÉ¸Í•±•Ñ•‘}‘¥Ù¥‘•Èì)ô()Õ¥¹ĞÌÉ}Ğµ½}½ÕÑÁÕÑ}™É•ÅÕ•¹å}¡è¡Ù½¥¤)ì(€€€É•ÑÕÉ¸µ½}Í½ÕÉ•}™É•ÅÕ•¹å}¡è ¤€¼Í•±•Ñ•‘}‘¥Ù¥‘•Èì)ô()Õ¥¹ĞÌÉ}Ğµ½}ÍåÍ±­}™É•ÅÕ•¹å}¡è¡Ù½¥¤)ì(€€€É•ÑÕÉ¸!1}I}•ÑMåÍ±½­É•Ä ¤ì)ô(
+#include "mco.h"
+
+#include "stm32f4xx_hal.h"
+
+#include <string.h>
+
+typedef enum { SOURCE_HSI, SOURCE_LSE, SOURCE_PLL } McoSource;
+
+static McoSource selected_source = SOURCE_PLL;
+static uint32_t selected_divider = 1U;
+
+/* Traduce el divisor numÃ©rico al valor de prescaler definido por la HAL. */
+static uint32_t hal_divider(uint32_t divider)
+{
+    switch (divider) {
+    case 2U: return RCC_MCODIV_2;
+    case 3U: return RCC_MCODIV_3;
+    case 4U: return RCC_MCODIV_4;
+    case 5U: return RCC_MCODIV_5;
+    default: return RCC_MCODIV_1;
+    }
+}
+
+/* Aplica la selecciÃ³n sin cambiar el SYSCLK que usa el resto del programa. */
+static void apply_selection(void)
+{
+    uint32_t source = RCC_MCO1SOURCE_PLLCLK;
+    if (selected_source == SOURCE_HSI) source = RCC_MCO1SOURCE_HSI;
+    if (selected_source == SOURCE_LSE) source = RCC_MCO1SOURCE_LSE;
+    HAL_RCC_MCOConfig(RCC_MCO1, source, hal_divider(selected_divider));
+}
+
+void mco_init(void)
+{
+    apply_selection();
+}
+
+uint8_t mco_set_source(const char *source_name)
+{
+    if (strcmp(source_name, "hsi") == 0) selected_source = SOURCE_HSI;
+    else if (strcmp(source_name, "lse") == 0) selected_source = SOURCE_LSE;
+    else if (strcmp(source_name, "pll") == 0) selected_source = SOURCE_PLL;
+    else return 0U;
+    apply_selection();
+    return 1U;
+}
+
+uint8_t mco_set_divider(uint32_t divider)
+{
+    if ((divider < 1U) || (divider > 5U)) return 0U;
+    selected_divider = divider;
+    apply_selection();
+    return 1U;
+}
+
+const char *mco_source_name(void)
+{
+    if (selected_source == SOURCE_HSI) return "HSI";
+    if (selected_source == SOURCE_LSE) return "LSE";
+    return "PLLCLK";
+}
+
+uint32_t mco_source_frequency_hz(void)
+{
+    if (selected_source == SOURCE_HSI) return HSI_VALUE;
+    if (selected_source == SOURCE_LSE) return LSE_VALUE;
+    return HAL_RCC_GetSysClockFreq();
+}
+
+uint32_t mco_divider(void)
+{
+    return selected_divider;
+}
+
+uint32_t mco_output_frequency_hz(void)
+{
+    return mco_source_frequency_hz() / selected_divider;
+}
+
+uint32_t mco_sysclk_frequency_hz(void)
+{
+    return HAL_RCC_GetSysClockFreq();
+}

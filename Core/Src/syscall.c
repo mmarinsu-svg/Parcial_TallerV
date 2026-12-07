@@ -1,1 +1,249 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚŞjgİ:—«jØ¨z-¥êæŠÛ^t¼¨¨(€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€¨™¥±”€€€€€ÍåÍ…±±Ì¹Œ(€¨…ÕÑ¡½È€€€ÕÑ¼µ•¹•É…Ñ•‰äMQ4ÌÉÕ‰•%™½ÈY¥ÍÕ…°MÑÕ‘¥¼½‘”áÑ•¹Í¥½¸(€¨‰É¥•˜€€€€5¥¹¥µ…°MåÍÑ•´…±±Ì™¥±”(€¨(€¨€€€€€€€€€€€½Èµ½É”¥¹™½Éµ…Ñ¥½¸…‰½ÕĞİ¡¥ Œµ™Õ¹Ñ¥½¹Ì(€¨€€€€€€€€€€€¹••İ¡¥ ½˜Ñ¡•Í”±½İ±•Ù•°™Õ¹Ñ¥½¹Ì(€¨€€€€€€€€€€€Á±•…Í”½¹ÍÕ±ĞÑ¡”9•İ±¥ˆ½ÈA¥½±¥‰Œ±¥‰Œµµ…¹Õ…°(€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€¨…ÑÑ•¹Ñ¥½¸(€¨(€¨½ÁåÉ¥¡Ğ€¡Œ¤€ÈÀÈÔMQ5¥É½•±•ÑÉ½¹¥Ì¸(€¨±°É¥¡ÑÌÉ•Í•ÉÙ•¸(€¨(€¨Q¡¥ÌÍ½™Ñİ…É”¥Ì±¥•¹Í•Õ¹‘•ÈÑ•ÉµÌÑ¡…Ğ…¸‰”™½Õ¹¥¸Ñ¡”1%9M™¥±”(€¨¥¸Ñ¡”É½½Ğ‘¥É•Ñ½Éä½˜Ñ¡¥ÌÍ½™Ñİ…É”½µÁ½¹•¹Ğ¸(€¨%˜¹¼1%9M™¥±”½µ•Ìİ¥Ñ Ñ¡¥ÌÍ½™Ñİ…É”°¥Ğ¥ÌÁÉ½Ù¥‘•Lµ%L¸(€¨(€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€¨¼((¼¨%¹±Õ‘•Ì€¨¼(¥¹±Õ‘”€ñÍåÌ½ÍÑ…Ğ¹ ø(¥¹±Õ‘”€ñÍÑ‘±¥ˆ¹ ø(¥¹±Õ‘”€ñ•ÉÉ¹¼¹ ø(¥¹±Õ‘”€ñÍÑ‘¥¼¹ ø(¥¹±Õ‘”€ñÍ¥¹…°¹ ø(¥¹±Õ‘”€ñÑ¥µ”¹ ø(¥¹±Õ‘”€ñÍåÌ½Ñ¥µ”¹ ø(¥¹±Õ‘”€ñÍåÌ½Ñ¥µ•Ì¹ ø(((¼¨Y…É¥…‰±•Ì€¨¼)•áÑ•É¸¥¹Ğ}}¥½}ÁÕÑ¡…È¡¥¹Ğ ¤}}…ÑÑÉ¥‰ÕÑ•}| ¡İ•…¬¤¤ì)•áÑ•É¸¥¹Ğ}}¥½}•Ñ¡…È¡Ù½¥¤}}…ÑÑÉ¥‰ÕÑ•}| ¡İ•…¬¤¤ì(()¡…È€©}}•¹ÙlÅt€ôì€Àôì)¡…È€¨©•¹Ù¥É½¸€ô}}•¹Øì(((¼¨Õ¹Ñ¥½¹Ì€¨¼)Ù½¥¥¹¥Ñ¥…±¥Í•}µ½¹¥Ñ½É}¡…¹‘±•Ì¡Ù½¥¤)ì)ô()¥¹Ğ}•ÑÁ¥¡Ù½¥¤)ì(€É•ÑÕÉ¸€Äì)ô()¥¹Ğ}­¥±°¡¥¹ĞÁ¥°¥¹ĞÍ¥œ¤)ì(€€¡Ù½¥¥Á¥ì(€€¡Ù½¥¥Í¥œì(€•ÉÉ¹¼€ô%9Y0ì(€É•ÑÕÉ¸€´Äì)ô()Ù½¥}•á¥Ğ€¡¥¹ĞÍÑ…ÑÕÌ¤)ì(€}­¥±°¡ÍÑ…ÑÕÌ°€´Ä¤ì(€İ¡¥±”€ Ä¤íô€€€€¼¨5…­”ÍÕÉ”İ”¡…¹œ¡•É”€¨¼)ô()}}…ÑÑÉ¥‰ÕÑ•}| ¡İ•…¬¤¤¥¹Ğ}É•…¡¥¹Ğ™¥±”°¡…È€©ÁÑÈ°¥¹Ğ±•¸¤)ì(€€¡Ù½¥¥™¥±”ì(€¥¹Ğ…Ñ…%‘àì((€€¼¨ÁÑÉ€…ÁÕ¹Ñ„…°‹é™•ÈÅÕ”•¹ÑÉ•ŸÌ±„‰¥‰±¥½Ñ•„ì…‘„¥¹É•µ•¹Ñ¼…Ù…¹é„(€€€€…°Í¥Õ¥•¹Ñ”‰åÑ”ÅÕ”Í”±±•¹…Ë„½¸±„•¹ÑÉ…‘„‘”‰…©¼¹¥Ù•°¸€¨¼(€™½È€¡…Ñ…%‘à€ô€Àì…Ñ…%‘à€ğ±•¸ì…Ñ…%‘à¬¬¤(€ì(€€€€©ÁÑÈ¬¬€ô}}¥½}•Ñ¡…È ¤ì(€ô((€É•ÑÕÉ¸±•¸ì)ô()}}…ÑÑÉ¥‰ÕÑ•}| ¡İ•…¬¤¤¥¹Ğ}İÉ¥Ñ”¡¥¹Ğ™¥±”°¡…È€©ÁÑÈ°¥¹Ğ±•¸¤)ì(€€¡Ù½¥¥™¥±”ì(€¥¹Ğ…Ñ…%‘àì((€€¼¨Å×´ÁÑÉ€…ÁÕ¹Ñ„„‘…Ñ½ÌÅÕ”Í”±••¸°¹¼Í”µ½‘¥™¥…¸ìÍ”…Ù…¹é„‰åÑ”„(€€€€‰åÑ”¡…ÍÑ„•¹Ù¥…È±½Ì±•¹€…É…Ñ•É•Ì…°‘¥ÍÁ½Í¥Ñ¥Ù¼‘”Í…±¥‘„¸€¨¼(€™½È€¡…Ñ…%‘à€ô€Àì…Ñ…%‘à€ğ±•¸ì…Ñ…%‘à¬¬¤(€ì(€€€}}¥½}ÁÕÑ¡…È ©ÁÑÈ¬¬¤ì(€ô(€É•ÑÕÉ¸±•¸ì)ô()¥¹Ğ}±½Í”¡¥¹Ğ™¥±”¤)ì(€€¡Ù½¥¥™¥±”ì(€É•ÑÕÉ¸€´Äì)ô(()¥¹Ğ}™ÍÑ…Ğ¡¥¹Ğ™¥±”°ÍÑÉÕĞÍÑ…Ğ€©ÍĞ¤)ì(€€¡Ù½¥¥™¥±”ì(€€¼¨ÍÑ€…ÁÕ¹Ñ„„±„•ÍÑÉÕÑÕÉ„‘•°±±…µ…‘½ÈìÍ”±±•¹„¥¹‘¥…¹‘¼Õ¸Ñ•Éµ¥¹…°¸€¨¼(€ÍĞ´ùÍÑ}µ½‘”€ôM}%!Hì(€É•ÑÕÉ¸€Àì)ô()¥¹Ğ}¥Í…ÑÑä¡¥¹Ğ™¥±”¤)ì(€€¡Ù½¥¥™¥±”ì(€É•ÑÕÉ¸€Äì)ô()¥¹Ğ}±Í••¬¡¥¹Ğ™¥±”°¥¹ĞÁÑÈ°¥¹Ğ‘¥È¤)ì(€€¡Ù½¥¥™¥±”ì(€€¡Ù½¥¥ÁÑÈì(€€¡Ù½¥¥‘¥Èì(€É•ÑÕÉ¸€Àì)ô()¥¹Ğ}½Á•¸¡¡…È€©Á…Ñ °¥¹Ğ™±…Ì°€¸¸¸¤)ì(€€¡Ù½¥¥Á…Ñ ì(€€¡Ù½¥¥™±…Ìì(€€¼¨AÉ•Ñ•¹±¥­”İ”…±İ…åÌ™…¥°€¨¼(€É•ÑÕÉ¸€´Äì)ô()¥¹Ğ}İ…¥Ğ¡¥¹Ğ€©ÍÑ…ÑÕÌ¤)ì(€€¡Ù½¥¥ÍÑ…ÑÕÌì(€•ÉÉ¹¼€ô!%1ì(€É•ÑÕÉ¸€´Äì)ô()¥¹Ğ}Õ¹±¥¹¬¡¡…È€©¹…µ”¤)ì(€€¡Ù½¥¥¹…µ”ì(€•ÉÉ¹¼€ô9=9Pì(€É•ÑÕÉ¸€´Äì)ô()±½­}Ğ}Ñ¥µ•Ì¡ÍÑÉÕĞÑµÌ€©‰Õ˜¤)ì(€€¡Ù½¥¥‰Õ˜ì(€É•ÑÕÉ¸€´Äì)ô()¥¹Ğ}ÍÑ…Ğ¡½¹ÍĞ¡…È€©™¥±”°ÍÑÉÕĞÍÑ…Ğ€©ÍĞ¤)ì(€€¡Ù½¥¥™¥±”ì(€ÍĞ´ùÍÑ}µ½‘”€ôM}%!Hì(€É•ÑÕÉ¸€Àì)ô()¥¹Ğ}±¥¹¬¡¡…È€©½±°¡…È€©¹•Ü¤)ì(€€¡Ù½¥¥½±ì(€€¡Ù½¥¥¹•Üì(€•ÉÉ¹¼€ô51%9,ì(€É•ÑÕÉ¸€´Äì)ô()¥¹Ğ}™½É¬¡Ù½¥¤)ì(€•ÉÉ¹¼€ô%8ì(€É•ÑÕÉ¸€´Äì)ô()¥¹Ğ}•á•Ù”¡¡…È€©¹…µ”°¡…È€¨©…ÉØ°¡…È€¨©•¹Ø¤)ì(€€¡Ù½¥¥¹…µ”ì(€€¡Ù½¥¥…ÉØì(€€¡Ù½¥¥•¹Øì(€•ÉÉ¹¼€ô9=54ì(€É•ÑÕÉ¸€´Äì)ô((¼¼€´´´A¥½±¥‰ŒMÁ•¥™¥ŒM•Ñ¥½¸€´´´(¥˜‘•™¥¹•¡}}A%=1%	}|¤((¼¨¨(€¨‰É¥•˜A¥½±¥‰Œ¡•±Á•È™Õ¹Ñ¥½¸Ñ¼½ÕÑÁÕĞ„¡…É…Ñ•ÈÑ¼„%1ÍÑÉ•…´¸(€¨€€€€€€€Q¡¥ÌÉ•‘¥É•ÑÌÑ¡”½ÕÑÁÕĞÑ¼Ñ¡”±½Üµ±•Ù•°}}¥½}ÁÕÑ¡…È™Õ¹Ñ¥½¸¸(€¨Á…É…´Œ¡…É…Ñ•ÈÑ¼İÉ¥Ñ”¸(€¨Á…É…´™¥±”%1ÍÑÉ•…´Á½¥¹Ñ•È€¡¥¹½É•¤¸(€¨É•ÑÙ…°¥¹ĞQ¡”¡…É…Ñ•ÈİÉ¥ÑÑ•¸¸(€¨¼)ÍÑ…Ñ¥Œ¥¹ĞÍÑ…Éµ}ÁÕÑŒ¡¡…ÈŒ°%1€©™¥±”¤)ì($¡Ù½¥¤™¥±”ì(€}}¥½}ÁÕÑ¡…È¡Œ¤ì(%É•ÑÕÉ¸Œì)ô((¼¨¨(€¨‰É¥•˜A¥½±¥‰Œ¡•±Á•È™Õ¹Ñ¥½¸Ñ¼¥¹ÁÕĞ„¡…É…Ñ•È™É½´„%1ÍÑÉ•…´¸(€¨€€€€€€€Q¡¥ÌÉ•‘¥É•ÑÌÑ¡”¥¹ÁÕĞ™É½´Ñ¡”±½Üµ±•Ù•°}}¥½}•Ñ¡…È™Õ¹Ñ¥½¸¸(€¨Á…É…´™¥±”%1ÍÑÉ•…´Á½¥¹Ñ•È€¡¥¹½É•¤¸(€¨É•ÑÙ…°¥¹ĞQ¡”¡…É…Ñ•ÈÉ•…°…ÍĞÑ¼…¸Õ¹Í¥¹•¡…ÈÑ¡•¸¥¹Ğ¸(€¨¼)ÍÑ…Ñ¥Œ¥¹ĞÍÑ…Éµ}•ÑŒ¡%1€©™¥±”¤)ì(%Õ¹Í¥¹•¡…ÈŒì($¡Ù½¥¤™¥±”ì(€Œ€ô}}¥½}•Ñ¡…È ¤ì(%É•ÑÕÉ¸Œì)ô((¼¼•™¥¹”…¹¥¹¥Ñ¥…±¥é”Ñ¡”ÍÑ…¹‘…É$½<ÍÑÉ•…µÌ™½ÈA¥½±¥‰Œ¸(¼¼Y}MQUA}MQI4½¹¹•ÑÌÑ¡”ÍÑ…Éµ}ÁÕÑŒ…¹ÍÑ…Éµ}•ÑŒ¡•±Á•È™Õ¹Ñ¥½¹ÌÑ¼„%1ÍÑÉÕÑÕÉ”¸(¼¼}Y}MQUA}I\¥¹‘¥…Ñ•ÌÑ¡”ÍÑÉ•…´¥Ì™½ÈÉ•…‘¥¹œ…¹İÉ¥Ñ¥¹œ¸)ÍÑ…Ñ¥Œ%1}}ÍÑ‘¥¼€ôY}MQUA}MQI4¡ÍÑ…Éµ}ÁÕÑŒ°($$$$%ÍÑ…Éµ}•ÑŒ°($$$$%9U10°($$$$%}Y}MQUA}I\¤ì((¼¼ÍÍ¥¸Ñ¡”ÍÑ…¹‘…ÉÍÑÉ•…´Á½¥¹Ñ•ÉÌ€¡ÍÑ‘¥¸°ÍÑ‘½ÕĞ°ÍÑ‘•ÉÈ¤Ñ¼Ñ¡”¥¹¥Ñ¥…±¥é•ÍÑÉ•…´¸(¼¼A¥½±¥‰ŒÕÍ•ÌÑ¡•Í”Á½¥¹Ñ•ÉÌ™½ÈÍÑ…¹‘…É$½<½Á•É…Ñ¥½¹Ì€¡ÁÉ¥¹Ñ˜°Í…¹˜°•ÑŒ¸¤¸)%1€©½¹ÍĞÍÑ‘¥¸€ô€™}}ÍÑ‘¥¼ì)}}ÍÑÉ½¹}É•™•É•¹”¡ÍÑ‘¥¸°ÍÑ‘½ÕĞ¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡ÍÑ‘¥¸°ÍÑ‘•ÉÈ¤ì((¼¼É•…Ñ”ÍÑÉ½¹œ…±¥…Í•Ìµ…ÁÁ¥¹œÍÑ…¹‘…É±¥‰É…Éä™Õ¹Ñ¥½¸¹…µ•Ì€¡İ¥Ñ¡½ÕĞÕ¹‘•ÉÍ½É”¤(¼¼Ñ¼Ñ¡”¥µÁ±•µ•¹Ñ•ÍåÍÑ•´…±°ÍÑÕ‰Ì€¡İ¥Ñ Õ¹‘•ÉÍ½É”¤¸A¥½±¥‰ŒÕÍ•ÌÑ¡•Í”(¼¼ÍÑ…¹‘…É¹…µ•Ì¥¹Ñ•É¹…±±ä°Í¼Ñ¡¥Ì±¥¹­¥¹œ¥ÌÉ•ÅÕ¥É•¸)}}ÍÑÉ½¹}É•™•É•¹”¡}É•…°É•…¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}İÉ¥Ñ”°İÉ¥Ñ”¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}Ñ¥µ•Ì°Ñ¥µ•Ì¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}•á•Ù”°•á•Ù”¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}™½É¬°™½É¬¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}±¥¹¬°±¥¹¬¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}Õ¹±¥¹¬°Õ¹±¥¹¬¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}ÍÑ…Ğ°ÍÑ…Ğ¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}İ…¥Ğ°İ…¥Ğ¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}½Á•¸°½Á•¸¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}±½Í”°±½Í”¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}±Í••¬°±Í••¬¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}¥Í…ÑÑä°¥Í…ÑÑä¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}™ÍÑ…Ğ°™ÍÑ…Ğ¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}•á¥Ğ°•á¥Ğ¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}­¥±°°­¥±°¤ì)}}ÍÑÉ½¹}É•™•É•¹”¡}•ÑÁ¥°•ÑÁ¥¤ì((•¹‘¥˜€¼½}}A%=1%	}|(
+/**
+ ******************************************************************************
+ * @file      syscalls.c
+ * @author    Auto-generated by STM32CubeIDE for Visual Studio Code Extension
+ * @brief     Minimal System calls file
+ *
+ *            For more information about which c-functions
+ *            need which of these lowlevel functions
+ *            please consult the Newlib or Picolibc libc-manual
+ ******************************************************************************
+ * @attention
+ *
+ * Copyright (c) 2025 STMicroelectronics.
+ * All rights reserved.
+ *
+ * This software is licensed under terms that can be found in the LICENSE file
+ * in the root directory of this software component.
+ * If no LICENSE file comes with this software, it is provided AS-IS.
+ *
+ ******************************************************************************
+ */
+
+/* Includes */
+#include <sys/stat.h>
+#include <stdlib.h>
+#include <errno.h>
+#include <stdio.h>
+#include <signal.h>
+#include <time.h>
+#include <sys/time.h>
+#include <sys/times.h>
+
+
+/* Variables */
+extern int __io_putchar(int ch) __attribute__((weak));
+extern int __io_getchar(void) __attribute__((weak));
+
+
+char *__env[1] = { 0 };
+char **environ = __env;
+
+
+/* Functions */
+void initialise_monitor_handles(void)
+{
+}
+
+int _getpid(void)
+{
+  return 1;
+}
+
+int _kill(int pid, int sig)
+{
+  (void)pid;
+  (void)sig;
+  errno = EINVAL;
+  return -1;
+}
+
+void _exit (int status)
+{
+  _kill(status, -1);
+  while (1) {}    /* Make sure we hang here */
+}
+
+__attribute__((weak)) int _read(int file, char *ptr, int len)
+{
+  (void)file;
+  int DataIdx;
+
+  /* `ptr` apunta al bÃºfer que entregÃ³ la biblioteca; cada incremento avanza
+     al siguiente byte que se llenarÃ¡ con la entrada de bajo nivel. */
+  for (DataIdx = 0; DataIdx < len; DataIdx++)
+  {
+    *ptr++ = __io_getchar();
+  }
+
+  return len;
+}
+
+__attribute__((weak)) int _write(int file, char *ptr, int len)
+{
+  (void)file;
+  int DataIdx;
+
+  /* AquÃ­ `ptr` apunta a datos que se leen, no se modifican; se avanza byte a
+     byte hasta enviar los `len` caracteres al dispositivo de salida. */
+  for (DataIdx = 0; DataIdx < len; DataIdx++)
+  {
+    __io_putchar(*ptr++);
+  }
+  return len;
+}
+
+int _close(int file)
+{
+  (void)file;
+  return -1;
+}
+
+
+int _fstat(int file, struct stat *st)
+{
+  (void)file;
+  /* `st` apunta a la estructura del llamador; se llena indicando un terminal. */
+  st->st_mode = S_IFCHR;
+  return 0;
+}
+
+int _isatty(int file)
+{
+  (void)file;
+  return 1;
+}
+
+int _lseek(int file, int ptr, int dir)
+{
+  (void)file;
+  (void)ptr;
+  (void)dir;
+  return 0;
+}
+
+int _open(char *path, int flags, ...)
+{
+  (void)path;
+  (void)flags;
+  /* Pretend like we always fail */
+  return -1;
+}
+
+int _wait(int *status)
+{
+  (void)status;
+  errno = ECHILD;
+  return -1;
+}
+
+int _unlink(char *name)
+{
+  (void)name;
+  errno = ENOENT;
+  return -1;
+}
+
+clock_t _times(struct tms *buf)
+{
+  (void)buf;
+  return -1;
+}
+
+int _stat(const char *file, struct stat *st)
+{
+  (void)file;
+  st->st_mode = S_IFCHR;
+  return 0;
+}
+
+int _link(char *old, char *new)
+{
+  (void)old;
+  (void)new;
+  errno = EMLINK;
+  return -1;
+}
+
+int _fork(void)
+{
+  errno = EAGAIN;
+  return -1;
+}
+
+int _execve(char *name, char **argv, char **env)
+{
+  (void)name;
+  (void)argv;
+  (void)env;
+  errno = ENOMEM;
+  return -1;
+}
+
+// --- Picolibc Specific Section ---
+#if defined(__PICOLIBC__)
+
+/**
+ * @brief Picolibc helper function to output a character to a FILE stream.
+ *        This redirects the output to the low-level __io_putchar function.
+ * @param c Character to write.
+ * @param file FILE stream pointer (ignored).
+ * @retval int The character written.
+ */
+static int starm_putc(char c, FILE *file)
+{
+	(void) file;
+  __io_putchar(c);
+	return c;
+}
+
+/**
+ * @brief Picolibc helper function to input a character from a FILE stream.
+ *        This redirects the input from the low-level __io_getchar function.
+ * @param file FILE stream pointer (ignored).
+ * @retval int The character read, cast to an unsigned char then int.
+ */
+static int starm_getc(FILE *file)
+{
+	unsigned char c;
+	(void) file;
+  c = __io_getchar();
+	return c;
+}
+
+// Define and initialize the standard I/O streams for Picolibc.
+// FDEV_SETUP_STREAM connects the starm_putc and starm_getc helper functions to a FILE structure.
+// _FDEV_SETUP_RW indicates the stream is for reading and writing.
+static FILE __stdio = FDEV_SETUP_STREAM(starm_putc,
+					starm_getc,
+					NULL,
+					_FDEV_SETUP_RW);
+
+// Assign the standard stream pointers (stdin, stdout, stderr) to the initialized stream.
+// Picolibc uses these pointers for standard I/O operations (printf, scanf, etc.).
+FILE *const stdin = &__stdio;
+__strong_reference(stdin, stdout);
+__strong_reference(stdin, stderr);
+
+// Create strong aliases mapping standard C library function names (without underscore)
+// to the implemented system call stubs (with underscore). Picolibc uses these
+// standard names internally, so this linking is required.
+__strong_reference(_read, read);
+__strong_reference(_write, write);
+__strong_reference(_times, times);
+__strong_reference(_execve, execve);
+__strong_reference(_fork, fork);
+__strong_reference(_link, link);
+__strong_reference(_unlink, unlink);
+__strong_reference(_stat, stat);
+__strong_reference(_wait, wait);
+__strong_reference(_open, open);
+__strong_reference(_close, close);
+__strong_reference(_lseek, lseek);
+__strong_reference(_isatty, isatty);
+__strong_reference(_fstat, fstat);
+__strong_reference(_exit, exit);
+__strong_reference(_kill, kill);
+__strong_reference(_getpid, getpid);
+
+#endif //__PICOLIBC__

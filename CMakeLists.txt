@@ -1,1 +1,108 @@
-¨¥yÛhr·šµë-­æ¦}Ó©z¶­Š‰ç¢Ú^®h­µçEj)^vÚ­æ­zËky©Ÿtê^­«b¢yè¶—«š+myÑZŠW¶‡+y«^²ÚÞjgÝ:—«jØ¨žz-¥êæŠÛ^tŒ5…­”Ù•ÉÍ¥½¸É•ÅÕ¥É•‰äÑ¡¥ÌÁÉ½©•Ð¸)µ…­•}µ¥¹¥µÕµ}É•ÅÕ¥É•¡YIM%=8€Ì¸ÈÀ¤((ŒáÁ½ÉÐ½µÁ¥±”½µµ…¹‘ÌÍ¼Ñ½½±ÌÍÕ …Ì±…¹…¸Õ¹‘•ÉÍÑ…¹Ñ¡”ÁÉ½©•Ð¸)Í•Ð¡5-}aA=IQ}=5A%1}=559LQIU¤)Í•Ð¡5-}}=5A%1I}=IQIU¤)Í•Ð¡5-}aa}=5A%1I}=IQIU¤((Œ•Ù¥”…¹I4Í•ÑÑ¥¹ÌÕÍ•‰äÑ¡”•¹•É…Ñ•ÁÉ½©•Ð¸)¥¹±Õ‘” ‘í5-}UII9Q}M=UI}%Iô½µ…­”½Ñ…É•Ð¹µ…­”¤)¥¹±Õ‘” ‘í5-}UII9Q}M=UI}%Iô½µ…­”½Œµ…É´µ¹½¹”µ•…‰¤¹µ…­”¤((ŒAÉ½©•Ð‘•™¥¹¥Ñ¥½¸…¹ÍÕÁÁ½ÉÑ•±…¹Õ…•Ì¸)ÁÉ½©•Ð¡A…É¥…±}Ù¥•É¹•Ìa`M4¤)Í•Ð¡AI=)Q}95A…É¥…±}Ù¥•É¹•Ì¤((ŒMQ4ÌÉÕ‰”Á…­…”ÍÕÁÁ±¥•Ì5M%L¡•…‘•ÉÌ…¹Ñ¡”ÍåÍÑ•´ÍÑ…ÉÑÕÀÍ½ÕÉ”¸)Í•Ð¡5M%M}I==P€ˆ½¡½µ”½µ…Ñ•¼µµ…É¥¸µÍÕ…É•è½ÍÑ´ÌÉÕ‰•}™Ý}˜Ñ}ØÄÈàÌ½MQ4ÌÉÕ‰•}]}Ñ}XÄ¸Èà¸Àˆ(€€€!AQ €‰MQ4ÌÉÕ‰•ÐÁ…­…”É½½Ðˆ¤((ŒM•±•ÐÝ¡¥ …ÁÁ|¨¹Œ™¥±”¥Ì‰Õ¥±ÐÝ¥Ñ Ñ¡”Í¡…É•µ…¥¸¹Œ¸)Í•Ð¡A@€‰¥¹Ñ•É…Ñ•ˆ!MQI%9€‰ÁÁ±¥…Ñ¥½¸Ñ¼‰Õ¥±ˆ¤)Í•Ñ}ÁÉ½Á•ÉÑä¡!A@AI=AIQdMQI%9L‰±¥¹­ä5ÀÄ©½åÍÑ¥¬ÝÌÈàÄÈ¥¹Ñ•É…Ñ•¤(((Œ… …ÁÁ±¥…Ñ¥½¸•ÑÌ¥ÑÌ½Ý¸‘¥É•Ñ½ÉäÕ¹‘•È½É”¸)Í•Ð¡AA}%I}‰±¥¹­ä€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½…ÁÁ|Á}‰±¥¹­äˆ¤)Í•Ð¡AA}%I}5ÀÄ€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½…ÁÁ|Å}5ÀÄˆ¤)Í•Ð¡AA}%I}©½åÍÑ¥¬€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½…ÁÁ|É}©½åÍÑ¥¬ˆ¤)Í•Ð¡AA}%I}ÝÌÈàÄÈ€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½…ÁÁ|Í}ÝÌÈàÄÈˆ¤)Í•Ð¡AA}%I}¥¹Ñ•É…Ñ•€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½…ÁÁ|Ñ}¥¹Ñ•É…Ñ•ˆ¤((ŒI•Í½±Ù”Ñ¡”Í•±•Ñ•…ÁÁ±¥…Ñ¥½¸‘¥É•Ñ½Éä°…¹…Ñ µ¥ÍÍÁ•±±•…ÁÀ¹…µ•Ì¸)ÍÑÉ¥¹œ¡MQI%@€ˆ‘íAAôˆA@¤)¥˜¡A@MQIEU0€‰‰±¥¹­äˆ¤(€€€Í•Ð¡AA}%H€ˆ‘íAA}%I}‰±¥¹­åôˆ¤)•±Í•¥˜¡A@MQIEU0€‰5ÀÄˆ¤(€€€Í•Ð¡AA}%H€ˆ‘íAA}%I}5ÀÅôˆ¤)•±Í•¥˜¡A@MQIEU0€‰©½åÍÑ¥¬ˆ¤(€€€Í•Ð¡AA}%H€ˆ‘íAA}%I}©½åÍÑ¥­ôˆ¤)•±Í•¥˜¡A@MQIEU0€‰ÝÌÈàÄÈˆ¤(€€€Í•Ð¡AA}%H€ˆ‘íAA}%I}ÝÌÈàÄÉôˆ¤)•±Í•¥˜¡A@MQIEU0€‰¥¹Ñ•É…Ñ•ˆ¤(€€€Í•Ð¡AA}%H€ˆ‘íAA}%I}¥¹Ñ•É…Ñ•‘ôˆ¤)•±Í” ¤(€€€µ•ÍÍ…”¡Q1}II=H€‰U¹­¹½Ý¸A@ôœ‘íAAôœ¸Ù…¥±…‰±”…ÁÁ±¥…Ñ¥½¹Ìè‰±¥¹­ä°5ÀÄ°©½åÍÑ¥¬°ÝÌÈàÄÈ°¥¹Ñ•É…Ñ•ˆ¤)•¹‘¥˜ ¤((ŒMÑ½À•…É±äÝ¥Ñ „ÕÍ•™Õ°µ•ÍÍ…”¥˜Ñ¡”•áÑ•É¹…°MQ4ÌÉÕ‰”Á…­…”¥Ìµ¥ÍÍ¥¹œ¸)Í•Ð¡5M%M}Y%}%H€ˆ‘í5M%M}I==Qô½É¥Ù•ÉÌ½5M%L½•Ù¥”½MP½MQ4ÌÉÑáàˆ¤)¥˜¡9=Pa%MQL€ˆ‘í5M%M}Y%}%Iô½M½ÕÉ”½Q•µÁ±…Ñ•Ì½ÍåÍÑ•µ}ÍÑ´ÌÉ˜Ñáà¹Œˆ¤(€€€µ•ÍÍ…”¡Q1}II=H(€€€€€€€€‰MQ4ÌÉÕ‰•Ð¹½Ð™½Õ¹…Ð5M%M}I==Pôœ‘í5M%M}I==Qôœ¸M•Ð5M%M}I==PÑ¼Ñ¡”MQ4ÌÉÕ‰•ÐÁ…­…”‘¥É•Ñ½Éä¸ˆ¤)•¹‘¥˜ ¤((ŒQ¡”Í¡…É••¹ÑÉäÁ½¥¹Ð…±Ý…åÌ‰Õ¥±‘ÌÑ½•Ñ¡•ÈÝ¥Ñ •á…Ñ±ä½¹”…ÁÁ±¥…Ñ¥½¸¸)…‘‘}•á•ÕÑ…‰±” ‘íAI=)Q}95ô€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½MÉŒ½µ…¥¸¹Œˆ¤)Ñ…É•Ñ}Í½ÕÉ•Ì ‘íAI=)Q}95ôAI%YQ€ˆ‘íAA}%Iô½…ÁÀ¹Œˆ¤)µ•ÍÍ…”¡MQQUL€ˆøøø	Õ¥±‘¥¹œA@€ô€‘íAAôˆ¤((Œ5M%LÍåÍÑ•´Í•ÑÕÀ…¹MQ4ÌÈ!0µ½‘Õ±•ÌÕÍ•¹½Ü…¹‰äÕÁ½µ¥¹œ…ÁÁÌ¸)Í•Ð¡!1}MI€ˆ‘í5M%M}I==Qô½É¥Ù•ÉÌ½MQ4ÌÉÑáá}!1}É¥Ù•È½MÉŒˆ¤)Ñ…É•Ñ}Í½ÕÉ•Ì ‘íAI=)Q}95ôAI%YQ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½ÍåÍÑ•´¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½¡•…ÉÑ‰•…Ð¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½µ¼¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½©½åÍÑ¥­}…‘Œ¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½Á½¹œ¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½½±•‘}ÍÍÄÌÀØ¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½ÝÌÈàÄÈ¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½½µµ…¹‘Ì¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½¤É}‰ÕÌ¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸½ÉÑ}ÍÌÀÜà¹Œˆ(€€€€ˆ‘í5M%M}Y%}%Iô½M½ÕÉ”½Q•µÁ±…Ñ•Ì½ÍåÍÑ•µ}ÍÑ´ÌÉ˜Ñáà¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…°¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}ÉŒ¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}É}•à¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}Á¥¼¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}Ñ¥´¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}Ñ¥µ}•à¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}½ÉÑ•à¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}‘µ„¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}™±…Í ¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}ÁÝÈ¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}ÁÝÉ}•à¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}Õ…ÉÐ¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}…‘Œ¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}…‘}•à¹Œˆ(€€€€ˆ‘í!1}MIô½ÍÑ´ÌÉ˜Ñáá}¡…±}¤ÉŒ¹Œˆ(¤((Œ½µµ½¸½µÁ¥±•È™±…Ì°Ñ…É•Ð½µÁ½¹•¹ÑÌ°…¹ÍÑ…ÉÑÕÀ½±¥¹­•È™¥±•Ì¸)¥¹±Õ‘” ‘í5-}UII9Q}M=UI}%Iô½µ…­”½™±…Ì¹µ…­”¤)¥¹±Õ‘” ‘í5-}UII9Q}M=UI}%Iô½µ…­”½½µÁ½¹•¹ÑÌ¹µ…­”¤)¥¹±Õ‘” ‘í5-}UII9Q}M=UI}%Iô½µ…­”½™¥±•Ì¹µ…­”¤((ŒM¡…É•…¹…ÁÀµÍÁ•¥™¥Œ¡•…‘•ÉÌ°Á±ÕÌMQ4ÌÈ!0½5M%L¡•…‘•ÉÌ¸)Ñ…É•Ñ}¥¹±Õ‘•}‘¥É•Ñ½É¥•Ì ‘íAI=)Q}95ôAI%YQ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½%¹Œˆ(€€€€ˆ‘í5-}UII9Q}M=UI}%Iô½½É”½½µµ½¸ˆ(€€€€ˆ‘íAA}%Iôˆ(€€€€ˆ‘í5M%M}I==Qô½É¥Ù•ÉÌ½MQ4ÌÉÑáá}!1}É¥Ù•È½%¹Œˆ(€€€€ˆ‘í5M%M}I==Qô½É¥Ù•ÉÌ½5M%L½½É”½%¹±Õ‘”ˆ(€€€€ˆ‘í5M%M}Y%}%Iô½%¹±Õ‘”ˆ(¤((ŒQ•±°Ñ¡”!0…¹5M%L¡•…‘•ÉÌÝ¡¥ 5TÙ…É¥…¹Ð¥Ì‰•¥¹œ‰Õ¥±Ð¸)Ñ…É•Ñ}½µÁ¥±•}‘•™¥¹¥Ñ¥½¹Ì ‘íAI=)Q}95ôAI%YQMQ4ÌÉÐÄÅá¤(
+# CMake version required by this project.
+cmake_minimum_required(VERSION 3.20)
+
+# Export compile commands so tools such as clangd can understand the project.
+set(CMAKE_EXPORT_COMPILE_COMMANDS TRUE)
+set(CMAKE_C_COMPILER_FORCED TRUE)
+set(CMAKE_CXX_COMPILER_FORCED TRUE)
+
+# Device and ARM GCC settings used by the generated project.
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/target.cmake)
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/gcc-arm-none-eabi.cmake)
+
+# Project definition and supported languages.
+project(Parcial_viernes C CXX ASM)
+set(PROJECT_NAME Parcial_viernes)
+
+# STM32Cube package supplies CMSIS headers and the system startup source.
+set(CMSIS_ROOT "/home/mateo-marin-suarez/stm32cube_fw_f4_v1283/STM32Cube_FW_F4_V1.28.0"
+    CACHE PATH "STM32CubeF4 package root")
+
+# Select which app_*.c file is built with the shared main.c.
+set(APP "integrated" CACHE STRING "Application to build")
+set_property(CACHE APP PROPERTY STRINGS blinky MC01 joystick ws2812 integrated)
+
+
+# Each application gets its own directory under Core.
+set(APP_DIR_blinky "${CMAKE_CURRENT_SOURCE_DIR}/Core/app_0_blinky")
+set(APP_DIR_MC01 "${CMAKE_CURRENT_SOURCE_DIR}/Core/app_1_MC01")
+set(APP_DIR_joystick "${CMAKE_CURRENT_SOURCE_DIR}/Core/app_2_joystick")
+set(APP_DIR_ws2812 "${CMAKE_CURRENT_SOURCE_DIR}/Core/app_3_ws2812")
+set(APP_DIR_integrated "${CMAKE_CURRENT_SOURCE_DIR}/Core/app_4_integrated")
+
+# Resolve the selected application directory, and catch misspelled app names.
+string(STRIP "${APP}" APP)
+if(APP STREQUAL "blinky")
+    set(APP_DIR "${APP_DIR_blinky}")
+elseif(APP STREQUAL "MC01")
+    set(APP_DIR "${APP_DIR_MC01}")
+elseif(APP STREQUAL "joystick")
+    set(APP_DIR "${APP_DIR_joystick}")
+elseif(APP STREQUAL "ws2812")
+    set(APP_DIR "${APP_DIR_ws2812}")
+elseif(APP STREQUAL "integrated")
+    set(APP_DIR "${APP_DIR_integrated}")
+else()
+    message(FATAL_ERROR "Unknown APP='${APP}'. Available applications: blinky, MC01, joystick, ws2812, integrated")
+endif()
+
+# Stop early with a useful message if the external STM32Cube package is missing.
+set(CMSIS_DEVICE_DIR "${CMSIS_ROOT}/Drivers/CMSIS/Device/ST/STM32F4xx")
+if(NOT EXISTS "${CMSIS_DEVICE_DIR}/Source/Templates/system_stm32f4xx.c")
+    message(FATAL_ERROR
+        "STM32CubeF4 not found at CMSIS_ROOT='${CMSIS_ROOT}'. Set CMSIS_ROOT to the STM32CubeF4 package directory.")
+endif()
+
+# The shared entry point always builds together with exactly one application.
+add_executable(${PROJECT_NAME} "${CMAKE_CURRENT_SOURCE_DIR}/Core/Src/main.c")
+target_sources(${PROJECT_NAME} PRIVATE "${APP_DIR}/app.c")
+message(STATUS ">>> Building APP = ${APP}")
+
+# CMSIS system setup and STM32 HAL modules used now and by upcoming apps.
+set(HAL_SRC "${CMSIS_ROOT}/Drivers/STM32F4xx_HAL_Driver/Src")
+target_sources(${PROJECT_NAME} PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/system.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/heartbeat.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/mco.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/joystick_adc.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/pong.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/oled_ssd1306.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/ws2812.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/commands.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/i2c_bus.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common/rtc_sd3078.c"
+    "${CMSIS_DEVICE_DIR}/Source/Templates/system_stm32f4xx.c"
+    "${HAL_SRC}/stm32f4xx_hal.c"
+    "${HAL_SRC}/stm32f4xx_hal_rcc.c"
+    "${HAL_SRC}/stm32f4xx_hal_rcc_ex.c"
+    "${HAL_SRC}/stm32f4xx_hal_gpio.c"
+    "${HAL_SRC}/stm32f4xx_hal_tim.c"
+    "${HAL_SRC}/stm32f4xx_hal_tim_ex.c"
+    "${HAL_SRC}/stm32f4xx_hal_cortex.c"
+    "${HAL_SRC}/stm32f4xx_hal_dma.c"
+    "${HAL_SRC}/stm32f4xx_hal_flash.c"
+    "${HAL_SRC}/stm32f4xx_hal_pwr.c"
+    "${HAL_SRC}/stm32f4xx_hal_pwr_ex.c"
+    "${HAL_SRC}/stm32f4xx_hal_uart.c"
+    "${HAL_SRC}/stm32f4xx_hal_adc.c"
+    "${HAL_SRC}/stm32f4xx_hal_adc_ex.c"
+    "${HAL_SRC}/stm32f4xx_hal_i2c.c"
+)
+
+# Common compiler flags, target components, and startup/linker files.
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/flags.cmake)
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/components.cmake)
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/files.cmake)
+
+# Shared and app-specific headers, plus STM32 HAL/CMSIS headers.
+target_include_directories(${PROJECT_NAME} PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/Inc"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Core/common"
+    "${APP_DIR}"
+    "${CMSIS_ROOT}/Drivers/STM32F4xx_HAL_Driver/Inc"
+    "${CMSIS_ROOT}/Drivers/CMSIS/Core/Include"
+    "${CMSIS_DEVICE_DIR}/Include"
+)
+
+# Tell the HAL and CMSIS headers which MCU variant is being built.
+target_compile_definitions(${PROJECT_NAME} PRIVATE STM32F411xE)

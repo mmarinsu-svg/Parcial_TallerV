@@ -1,1 +1,616 @@
-¨¥yΫhr·µλ-­ζ¦}Σ©z¶­‰ηΆΪ^®h­µηEj)^vΪ­ζ­zΛky©tκ^­«bΆyθ¶—«+myΡZW¶‡+y«^²Ϊήjgέ:—«jΨ¨z-¥κζΫ^tΌ¨¨(€€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€€¨™¥±”€€€ΝΡ΄ΜΙΡαα}΅…°Ή(€€¨…ΥΡ΅½Θ€5ΑΑ±¥…Ρ¥½ΈQ•…΄(€€¨‰Ι¥•€€!0µ½‘Υ±”‘Ι¥Ω•ΘΈ(€€¨€€€€€€€€€Q΅¥Μ¥ΜΡ΅”½µµ½ΈΑ…ΙΠ½Ρ΅”!0¥Ή¥Ρ¥…±¥ι…Ρ¥½Έ(€€¨(€€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€€¨…ΡΡ•ΉΡ¥½Έ(€€¨(€€¨½ΑεΙ¥΅Π€΅¤€ΘΐΔάMQ5¥Ι½•±•ΡΙ½Ή¥ΜΈ(€€¨±°Ι¥΅ΡΜΙ•Ν•ΙΩ•Έ(€€¨(€€¨Q΅¥ΜΝ½™Ρέ…Ι”¥Μ±¥•ΉΝ•ΥΉ‘•ΘΡ•ΙµΜΡ΅…Π…Έ‰”™½ΥΉ¥ΈΡ΅”1%9M™¥±”(€€¨¥ΈΡ΅”Ι½½Π‘¥Ι•Ρ½Ιδ½Ρ΅¥ΜΝ½™Ρέ…Ι”½µΑ½Ή•ΉΠΈ(€€¨%ΉΌ1%9M™¥±”½µ•Μέ¥Ρ Ρ΅¥ΜΝ½™Ρέ…Ι”°¥Π¥ΜΑΙ½Ω¥‘•Lµ%LΈ(€€¨(€€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€Ω•Ι‰…Ρ¥΄(€€ττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€€€€€€€€€€€€€€€€€€€!½άΡΌΥΝ”Ρ΅¥Μ‘Ι¥Ω•Θ€(€€ττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€lΈΉt(€€€Q΅”½µµ½Έ!0‘Ι¥Ω•Θ½ΉΡ…¥ΉΜ„Ν•Π½•Ή•Ι¥…Ή½µµ½ΈA%ΜΡ΅…Π…Έ‰”(€€€ΥΝ•‰δΡ΅”AA@Α•Ι¥Α΅•Ι…°‘Ι¥Ω•ΙΜ…ΉΡ΅”ΥΝ•ΘΡΌΝΡ…ΙΠΥΝ¥ΉΡ΅”!0Έ€(€€€lΈΉt(€€€Q΅”!0½ΉΡ…¥ΉΜΡέΌA%Μ…Ρ•½Ι¥•Μθ€(€€€€€€€€€ ¬¤½µµ½Έ!0A%Μ(€€€€€€€€€ ¬¤M•ΙΩ¥•Μ!0A%Μ((€•Ή‘Ω•Ι‰…Ρ¥΄(€€¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨(€€¨Ό€((Ό¨%Ή±Υ‘•Μ€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(¥Ή±Υ‘”€‰ΝΡ΄ΜΙΡαα}΅…°Ή ((Ό¨¨…‘‘Ρ½Ι½ΥΐMQ4ΜΙΡαα}!1}Ι¥Ω•Θ(€€¨μ(€€¨Ό((Ό¨¨‘•™Ι½Υΐ!0!0(€€¨‰Ι¥•!0µ½‘Υ±”‘Ι¥Ω•ΘΈ(€€¨μ(€€¨Ό((Ό¨AΙ¥Ω…Ρ”ΡεΑ•‘•€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(Ό¨AΙ¥Ω…Ρ”‘•™¥Ή”€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(Ό¨¨…‘‘Ρ½Ι½Υΐ!1}AΙ¥Ω…Ρ•}½ΉΝΡ…ΉΡΜ(€€¨μ(€€¨Ό(Ό¨¨(€€¨‰Ι¥•MQ4ΜΙΡαΰ!0Ι¥Ω•ΘΩ•ΙΝ¥½ΈΉΥµ‰•ΘXΔΈΰΈΤ(€€¨Ό(‘•™¥Ή”}}MQ4ΜΙΡαα}!1}YIM%=9}5%8€€€ ΑΰΐΕT¤€Ό¨„πlΜΔθΘΡtµ…¥ΈΩ•ΙΝ¥½Έ€¨Ό(‘•™¥Ή”}}MQ4ΜΙΡαα}!1}YIM%=9}MUΔ€€€ ΑΰΐαT¤€Ό¨„πlΘΜθΔΩtΝΥΔΩ•ΙΝ¥½Έ€¨Ό(‘•™¥Ή”}}MQ4ΜΙΡαα}!1}YIM%=9}MUΘ€€€ ΑΰΐΥT¤€Ό¨„πlΔΤθαt€ΝΥΘΩ•ΙΝ¥½Έ€¨Ό(‘•™¥Ή”}}MQ4ΜΙΡαα}!1}YIM%=9}I€€€€€ ΑΰΐΑT¤€Ό¨„πlάθΑt€Ι•±•…Ν”…Ή‘¥‘…Ρ”€¨Ό€(‘•™¥Ή”}}MQ4ΜΙΡαα}!1}YIM%=8€€€€€€€€€ ΅}}MQ4ΜΙΡαα}!1}YIM%=9}5%8€ππ€ΘΡT¥p(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€π΅}}MQ4ΜΙΡαα}!1}YIM%=9}MUΔ€ππ€ΔΩT¥p(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€π΅}}MQ4ΜΙΡαα}!1}YIM%=9}MUΘ€ππ€αT€¥p(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€π΅}}MQ4ΜΙΡαα}!1}YIM%=9}I¤¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€(‘•™¥Ή”%=}Y%}5M,€€€€ΑΰΐΐΐΐΑT((Ό¨€΄΄΄΄΄΄΄΄΄΄΄΄IΙ•¥ΝΡ•ΙΜ‰¥Π…‘‘Ι•ΝΜ¥ΈΡ΅”…±¥…ΜΙ•¥½Έ€΄΄΄΄΄΄΄΄΄΄΄€¨Ό(‘•™¥Ή”MeM}=MP€€€€€€€€€€€€€΅MeM}	M€΄AI%A!}	M¤(Ό¨€΄΄΄€55I5@I•¥ΝΡ•Θ€΄΄΄¨Ό€(Ό¨±¥…Μέ½Ι…‘‘Ι•ΝΜ½U	}5=‰¥Π€¨Ό€(‘•™¥Ή”55I5A}=MP€€€€€€€€€€€€MeM}=MP€(‘•™¥Ή”U	}5=}	%Q}9U5	H€€€€€€MeM}55I5A}U	}5=}A½Μ(‘•™¥Ή”U	}5=}	€€€€€€€€€€€€€€€΅Υ¥ΉΠΜΙ}Π¤΅AI%A!}		}	M€¬€΅55I5A}=MP€¨€ΜΙT¤€¬€΅U	}5=}	%Q}9U5	H€¨€ΡT¤¤€((Ό¨€΄΄΄€5AHI•¥ΝΡ•Θ€΄΄΄¨Ό€(Ό¨±¥…Μέ½Ι…‘‘Ι•ΝΜ½5A}A‰¥Π€¨Ό€(‘•™¥Ή”5AI}=MP€€€€€€€€€€€€€€΅MeM}=MP€¬€ΑΰΘΑT¤€(‘•™¥Ή”5A}A}	%Q}9U5	H€€€€€€€€MeM}5AI}5A}A}A½Μ(‘•™¥Ή”5AI}5A}A}	€€€€€€€€€€€΅Υ¥ΉΠΜΙ}Π¤΅AI%A!}		}	M€¬€΅5AI}=MP€¨€ΜΙT¤€¬€΅5A}A}	%Q}9U5	H€¨€ΡT¤¤((Ό¨€΄΄΄€5!1eHI•¥ΝΡ•Θ€΄΄΄¨Ό€(Ό¨±¥…Μέ½Ι…‘‘Ι•ΝΜ½	M-M0‰¥Π€¨Ό€(‘•™¥Ή”5!1eI}=MP€€€€€€€€€€€€΅MeM}=MP€¬€ΑΰΜΑT¤€(‘•™¥Ή”	M-M1}	%Q}9U5	H€€€€€€€€MeM}5!1eI}	M-M1}A½Μ(‘•™¥Ή”5!1eI}	M-M1}	€€€€€€€€΅Υ¥ΉΠΜΙ}Π¤΅AI%A!}		}	M€¬€΅5!1eI}=MP€¨€ΜΙT¤€¬€΅	M-M1}	%Q}9U5	H€¨€ΡT¤¤(Ό¨¨(€€¨τ(€€¨Ό((Ό¨AΙ¥Ω…Ρ”µ…ΙΌ€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(Ό¨AΙ¥Ω…Ρ”Ω…Ι¥…‰±•Μ€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(Ό¨¨…‘‘Ρ½Ι½Υΐ!1}AΙ¥Ω…Ρ•}Y…Ι¥…‰±•Μ(€€¨μ(€€¨Ό)}}%<Υ¥ΉΠΜΙ}ΠΥέQ¥¬μ)Υ¥ΉΠΜΙ}ΠΥέQ¥­AΙ¥Ό€€€τ€ ΕU0€ππ}}9Y%}AI%=}	%QL¤μ€Ό¨%ΉΩ…±¥AI%<€¨Ό)!1}Q¥­Ι•ΕQεΑ••ΥέQ¥­Ι•Δ€τ!1}Q%-}IE}U1Pμ€€Ό¨€Ε-!θ€¨Ό(Ό¨¨(€€¨τ(€€¨Ό(Ό¨AΙ¥Ω…Ρ”™ΥΉΡ¥½ΈΑΙ½Ρ½ΡεΑ•Μ€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό(Ό¨AΙ¥Ω…Ρ”™ΥΉΡ¥½ΉΜ€΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄΄¨Ό((Ό¨¨‘•™Ι½Υΐ!1}αΑ½ΙΡ•‘}ΥΉΡ¥½ΉΜ!0αΑ½ΙΡ•ΥΉΡ¥½ΉΜ(€€¨μ(€€¨Ό((Ό¨¨‘•™Ι½Υΐ!1}αΑ½ΙΡ•‘}ΥΉΡ¥½ΉΝ}Ι½ΥΐΔ%Ή¥Ρ¥…±¥ι…Ρ¥½Έ…Ή‘”µ¥Ή¥Ρ¥…±¥ι…Ρ¥½ΈΥΉΡ¥½ΉΜ€(€¨€‰Ι¥•€€€%Ή¥Ρ¥…±¥ι…Ρ¥½Έ…Ή‘”µ¥Ή¥Ρ¥…±¥ι…Ρ¥½Έ™ΥΉΡ¥½ΉΜ(€¨)Ω•Ι‰…Ρ¥΄€€€€(€τττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€€€€€€€€€€€€%Ή¥Ρ¥…±¥ι…Ρ¥½Έ…Ή½Ή™¥ΥΙ…Ρ¥½Έ™ΥΉΡ¥½ΉΜ€(€τττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€lΈΉt€Q΅¥ΜΝ•Ρ¥½ΈΑΙ½Ω¥‘•Μ™ΥΉΡ¥½ΉΜ…±±½έ¥ΉΡΌθ(€€€€€€ ¬¤%Ή¥Ρ¥…±¥ι•ΜΡ΅”±…Ν ¥ΉΡ•Ι™…”Ρ΅”9Y%…±±½…Ρ¥½Έ…Ή¥Ή¥Ρ¥…°±½¬€(€€€€€€€€€½Ή™¥ΥΙ…Ρ¥½ΈΈ%Π¥Ή¥Ρ¥…±¥ι•ΜΡ΅”ΝεΝΡ¥¬…±ΝΌέ΅•ΈΡ¥µ•½ΥΠ¥ΜΉ••‘•€(€€€€€€€€€…ΉΡ΅”‰…­Υΐ‘½µ…¥Έέ΅•Έ•Ή…‰±•Έ(€€€€€€ ¬¤”µ%Ή¥Ρ¥…±¥ι•Μ½µµ½ΈΑ…ΙΠ½Ρ΅”!0Έ(€€€€€€ ¬¤½Ή™¥ΥΙ”Ρ΅”Ρ¥µ”‰…Ν”Ν½ΥΙ”ΡΌ΅…Ω”€ΕµΜΡ¥µ”‰…Ν”έ¥Ρ „‘•‘¥…Ρ•€(€€€€€€€€€Q¥¬¥ΉΡ•ΙΙΥΑΠΑΙ¥½Ι¥ΡδΈ€(€€€€€€€€ ¬¬¤MεΝQ¥¬Ρ¥µ•Θ¥ΜΥΝ•‰δ‘•™…Υ±Π…ΜΝ½ΥΙ”½Ρ¥µ”‰…Ν”°‰ΥΠΥΝ•Θ(€€€€€€€€€€€€…Έ•Ω•ΉΡΥ…±±δ¥µΑ±•µ•ΉΠ΅¥ΜΑΙ½Α•ΘΡ¥µ”‰…Ν”Ν½ΥΙ”€΅„•Ή•Ι…°ΑΥΙΑ½Ν”€(€€€€€€€€€€€€Ρ¥µ•Θ™½Θ•α…µΑ±”½Θ½Ρ΅•ΘΡ¥µ”Ν½ΥΙ”¤°­••Α¥Ή¥Έµ¥ΉΡ΅…ΠQ¥µ”‰…Ν”€(€€€€€€€€€€€€‘ΥΙ…Ρ¥½ΈΝ΅½Υ±‰”­•ΑΠ€ΕµΜΝ¥Ή”AAA}Q%5=UQ}Y1UΜ…Ι”‘•™¥Ή•…Ή€(€€€€€€€€€€€€΅…Ή‘±•¥Έµ¥±±¥Ν•½Ή‘Μ‰…Ν¥ΜΈ(€€€€€€€€ ¬¬¤Q¥µ”‰…Ν”½Ή™¥ΥΙ…Ρ¥½Έ™ΥΉΡ¥½Έ€΅!1}%Ή¥ΡQ¥¬€ ¤¤¥Μ…±±•…ΥΡ½µ…Ρ¥…±±δ€(€€€€€€€€€€€€…ΠΡ΅”‰•¥ΉΉ¥Ή½Ρ΅”ΑΙ½Ι…΄…™Ρ•ΘΙ•Ν•Π‰δ!1}%Ή¥Π ¤½Θ…Π…ΉδΡ¥µ”€(€€€€€€€€€€€€έ΅•Έ±½¬¥Μ½Ή™¥ΥΙ•°‰δ!1}I}±½­½Ή™¥ ¤Έ€(€€€€€€€€ ¬¬¤M½ΥΙ”½Ρ¥µ”‰…Ν”¥Μ½Ή™¥ΥΙ•€ΡΌ•Ή•Ι…Ρ”¥ΉΡ•ΙΙΥΑΡΜ…ΠΙ•Υ±…Θ€(€€€€€€€€€€€€Ρ¥µ”¥ΉΡ•ΙΩ…±ΜΈ…Ι”µΥΝΠ‰”Ρ…­•Έ¥!1}•±…δ ¤¥Μ…±±•™Ι½΄„€(€€€€€€€€€€€€Α•Ι¥Α΅•Ι…°%MHΑΙ½•ΝΜ°Ρ΅”Q¥¬¥ΉΡ•ΙΙΥΑΠ±¥Ή”µΥΝΠ΅…Ω”΅¥΅•ΘΑΙ¥½Ι¥Ρδ€(€€€€€€€€€€€€΅ΉΥµ•Ι¥…±±δ±½έ•Θ¤Ρ΅…ΈΡ΅”Α•Ι¥Α΅•Ι…°¥ΉΡ•ΙΙΥΑΠΈ=Ρ΅•Ιέ¥Ν”Ρ΅”…±±•Θ€(€€€€€€€€€€€%MHΑΙ½•ΝΜέ¥±°‰”‰±½­•Έ€(€€€€€€€ ¬¬¤™ΥΉΡ¥½ΉΜ…™™•Ρ¥ΉΡ¥µ”‰…Ν”½Ή™¥ΥΙ…Ρ¥½ΉΜ…Ι”‘•±…Ι•…Μ}}έ•…¬€€(€€€€€€€€€€€€ΡΌµ…­”€½Ω•ΙΙ¥‘”Α½ΝΝ¥‰±”€¥Έ…Ν”½½Ρ΅•Θ€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ)•Ή‘Ω•Ι‰…Ρ¥΄(€€¨μ(€€¨Ό((Ό¨¨(€€¨‰Ι¥•€Q΅¥Μ™ΥΉΡ¥½Έ¥ΜΥΝ•ΡΌ¥Ή¥Ρ¥…±¥ι”Ρ΅”!01¥‰Ι…Ιδμ¥ΠµΥΝΠ‰”Ρ΅”™¥ΙΝΠ€(€€¨€€€€€€€€¥ΉΝΡΙΥΡ¥½ΈΡΌ‰”•α•ΥΡ•¥ΈΡ΅”µ…¥ΈΑΙ½Ι…΄€΅‰•™½Ι”ΡΌ…±°…Ήδ½Ρ΅•Θ(€€¨€€€€€€€€!0™ΥΉΡ¥½Έ¤°¥ΠΑ•Ι™½ΙµΜΡ΅”™½±±½έ¥Ήθ(€€¨€€€€€€€€€€½Ή™¥ΥΙ”Ρ΅”±…Ν ΑΙ•™•Ρ °¥ΉΝΡΙΥΡ¥½Έ…Ή…Ρ„…΅•ΜΈ(€€¨€€€€€€€€€€½Ή™¥ΥΙ•ΜΡ΅”MεΝQ¥¬ΡΌ•Ή•Ι…Ρ”…Έ¥ΉΡ•ΙΙΥΑΠ•… €Δµ¥±±¥Ν•½Ή°(€€¨€€€€€€€€€€έ΅¥ ¥Μ±½­•‰δΡ΅”!M$€΅…ΠΡ΅¥ΜΝΡ…”°Ρ΅”±½¬¥ΜΉ½Πε•Π(€€¨€€€€€€€€€€½Ή™¥ΥΙ•…ΉΡ΅ΥΜΡ΅”ΝεΝΡ•΄¥ΜΙΥΉΉ¥Ή™Ι½΄Ρ΅”¥ΉΡ•ΙΉ…°!M$…Π€ΔΨ5!θ¤Έ(€€¨€€€€€€€€€€M•Π9Y%Ι½ΥΐAΙ¥½Ι¥ΡδΡΌ€ΠΈ(€€¨€€€€€€€€€€…±±ΜΡ΅”!1}5ΝΑ%Ή¥Π ¤…±±‰…¬™ΥΉΡ¥½Έ‘•™¥Ή•¥ΈΥΝ•Θ™¥±”€(€€¨€€€€€€€€€€€‰ΝΡ΄ΜΙΡαα}΅…±}µΝΐΉΡΌ‘ΌΡ΅”±½‰…°±½ά±•Ω•°΅…Ι‘έ…Ι”¥Ή¥Ρ¥…±¥ι…Ρ¥½Έ€(€€¨€€€€€€€€€€€€(€€¨Ή½Ρ”€€MεΝQ¥¬¥ΜΥΝ•…ΜΡ¥µ”‰…Ν”™½ΘΡ΅”!1}•±…δ ¤™ΥΉΡ¥½Έ°Ρ΅”…ΑΑ±¥…Ρ¥½Έ(€€¨€€€€€€€€Ή••ΡΌ•ΉΝΥΙ”Ρ΅…ΠΡ΅”MεΝQ¥¬Ρ¥µ”‰…Ν”¥Μ…±έ…εΜΝ•ΠΡΌ€Δµ¥±±¥Ν•½Ή(€€¨€€€€€€€€ΡΌ΅…Ω”½ΙΙ•Π!0½Α•Ι…Ρ¥½ΈΈ(€€¨Ι•ΡΩ…°!0ΝΡ…ΡΥΜ(€€¨Ό)!1}MΡ…ΡΥΝQεΑ••!1}%Ή¥Π΅Ω½¥¤)μ(€€Ό¨½Ή™¥ΥΙ”±…Ν ΑΙ•™•Ρ °%ΉΝΡΙΥΡ¥½Έ…΅”°…Ρ„…΅”€¨Ό€(¥€΅%9MQIUQ%=9}!}9	1€„τ€ΑT¤(€}}!1}1M!}%9MQIUQ%=9}!}9	1 ¤μ(•Ή‘¥€Ό¨%9MQIUQ%=9}!}9	1€¨Ό((¥€΅Q}!}9	1€„τ€ΑT¤(€}}!1}1M!}Q}!}9	1 ¤μ(•Ή‘¥€Ό¨Q}!}9	1€¨Ό((¥€΅AIQ!}9	1€„τ€ΑT¤(€}}!1}1M!}AIQ!}	UI}9	1 ¤μ(•Ή‘¥€Ό¨AIQ!}9	1€¨Ό((€€Ό¨M•Π%ΉΡ•ΙΙΥΑΠΙ½ΥΐAΙ¥½Ι¥Ρδ€¨Ό(€!1}9Y%}M•ΡAΙ¥½Ι¥ΡεΙ½ΥΑ¥Ή΅9Y%}AI%=I%QeI=UA|Π¤μ((€€Ό¨UΝ”ΝεΝΡ¥¬…ΜΡ¥µ”‰…Ν”Ν½ΥΙ”…Ή½Ή™¥ΥΙ”€ΕµΜΡ¥¬€΅‘•™…Υ±Π±½¬…™Ρ•ΘI•Ν•Π¥Μ!M$¤€¨Ό(€!1}%Ή¥ΡQ¥¬΅Q%-}%9Q}AI%=I%Qd¤μ((€€Ό¨%Ή¥ΠΡ΅”±½ά±•Ω•°΅…Ι‘έ…Ι”€¨Ό(€!1}5ΝΑ%Ή¥Π ¤μ((€€Ό¨I•ΡΥΙΈ™ΥΉΡ¥½ΈΝΡ…ΡΥΜ€¨Ό(€Ι•ΡΥΙΈ!1}=,μ)τ((Ό¨¨(€€¨‰Ι¥•€Q΅¥Μ™ΥΉΡ¥½Έ‘”µ%Ή¥Ρ¥…±¥ι•Μ½µµ½ΈΑ…ΙΠ½Ρ΅”!0…ΉΝΡ½ΑΜΡ΅”ΝεΝΡ¥¬Έ(€€¨€€€€€€€€Q΅¥Μ™ΥΉΡ¥½Έ¥Μ½ΑΡ¥½Ή…°Έ€€€(€€¨Ι•ΡΩ…°!0ΝΡ…ΡΥΜ(€€¨Ό)!1}MΡ…ΡΥΝQεΑ••!1}•%Ή¥Π΅Ω½¥¤)μ(€€Ό¨I•Ν•Π½…±°Α•Ι¥Α΅•Ι…±Μ€¨Ό(€}}!1}I}AΕ}=I}IMP ¤μ(€}}!1}I}AΕ}I1M}IMP ¤μ((€}}!1}I}AΙ}=I}IMP ¤μ(€}}!1}I}AΙ}I1M}IMP ¤μ((€}}!1}I}!Ε}=I}IMP ¤μ(€}}!1}I}!Ε}I1M}IMP ¤μ((€}}!1}I}!Ι}=I}IMP ¤μ(€}}!1}I}!Ι}I1M}IMP ¤μ((€}}!1}I}!Ν}=I}IMP ¤μ(€}}!1}I}!Ν}I1M}IMP ¤μ((€€Ό¨”µ%Ή¥ΠΡ΅”±½ά±•Ω•°΅…Ι‘έ…Ι”€¨Ό(€!1}5ΝΑ•%Ή¥Π ¤μ(€€€€(€€Ό¨I•ΡΥΙΈ™ΥΉΡ¥½ΈΝΡ…ΡΥΜ€¨Ό(€Ι•ΡΥΙΈ!1}=,μ)τ((Ό¨¨(€€¨‰Ι¥•€%Ή¥Ρ¥…±¥ι”Ρ΅”5M@Έ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}5ΝΑ%Ή¥Π΅Ω½¥¤)μ(€€Ό¨9=Q€θQ΅¥Μ™ΥΉΡ¥½ΈΝ΅½Υ±Ή½Π‰”µ½‘¥™¥•°έ΅•ΈΡ΅”…±±‰…¬¥ΜΉ••‘•°(€€€€€€€€€€€Ρ΅”!1}5ΝΑ%Ή¥Π½Υ±‰”¥µΑ±•µ•ΉΡ•¥ΈΡ΅”ΥΝ•Θ™¥±”(€€€¨Ό)τ((Ό¨¨(€€¨‰Ι¥•€•%Ή¥Ρ¥…±¥ι•ΜΡ΅”5M@Έ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}5ΝΑ•%Ή¥Π΅Ω½¥¤)μ(€€Ό¨9=Q€θQ΅¥Μ™ΥΉΡ¥½ΈΝ΅½Υ±Ή½Π‰”µ½‘¥™¥•°έ΅•ΈΡ΅”…±±‰…¬¥ΜΉ••‘•°(€€€€€€€€€€€Ρ΅”!1}5ΝΑ•%Ή¥Π½Υ±‰”¥µΑ±•µ•ΉΡ•¥ΈΡ΅”ΥΝ•Θ™¥±”(€€€¨Ό€)τ((Ό¨¨(€€¨‰Ι¥•Q΅¥Μ™ΥΉΡ¥½Έ½Ή™¥ΥΙ•ΜΡ΅”Ν½ΥΙ”½Ρ΅”Ρ¥µ”‰…Ν”Έ(€€¨€€€€€€€Q΅”Ρ¥µ”Ν½ΥΙ”¥Μ½Ή™¥ΥΙ•€ΡΌ΅…Ω”€ΕµΜΡ¥µ”‰…Ν”έ¥Ρ „‘•‘¥…Ρ•€(€€¨€€€€€€€Q¥¬¥ΉΡ•ΙΙΥΑΠΑΙ¥½Ι¥ΡδΈ(€€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ…±±•€…ΥΡ½µ…Ρ¥…±±δ…ΠΡ΅”‰•¥ΉΉ¥Ή½ΑΙ½Ι…΄…™Ρ•Θ(€€¨€€€€€€Ι•Ν•Π‰δ!1}%Ή¥Π ¤½Θ…Π…ΉδΡ¥µ”έ΅•Έ±½¬¥ΜΙ•½Ή™¥ΥΙ•€‰δ!1}I}±½­½Ή™¥ ¤Έ(€€¨Ή½Ρ”%ΈΡ΅”‘•™…Υ±Π¥µΑ±•µ•ΉΡ…Ρ¥½Έ°MεΝQ¥¬Ρ¥µ•Θ¥ΜΡ΅”Ν½ΥΙ”½Ρ¥µ”‰…Ν”Έ€(€€¨€€€€€€%Π¥ΜΥΝ•ΡΌ•Ή•Ι…Ρ”¥ΉΡ•ΙΙΥΑΡΜ…ΠΙ•Υ±…ΘΡ¥µ”¥ΉΡ•ΙΩ…±ΜΈ€(€€¨€€€€€€…Ι”µΥΝΠ‰”Ρ…­•Έ¥!1}•±…δ ¤¥Μ…±±•™Ι½΄„Α•Ι¥Α΅•Ι…°%MHΑΙ½•ΝΜ°€(€€¨€€€€€€Q΅”MεΝQ¥¬¥ΉΡ•ΙΙΥΑΠµΥΝΠ΅…Ω”΅¥΅•ΘΑΙ¥½Ι¥Ρδ€΅ΉΥµ•Ι¥…±±δ±½έ•Θ¤(€€¨€€€€€€Ρ΅…ΈΡ΅”Α•Ι¥Α΅•Ι…°¥ΉΡ•ΙΙΥΑΠΈ=Ρ΅•Ιέ¥Ν”Ρ΅”…±±•Θ%MHΑΙ½•ΝΜέ¥±°‰”‰±½­•Έ(€€¨€€€€€€Q΅”™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬€ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ€¥Έ…Ν”½½Ρ΅•Θ(€€¨€€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½Έ€¥ΈΥΝ•Θ™¥±”Έ(€€¨Α…Ι…΄Q¥­AΙ¥½Ι¥ΡδQ¥¬¥ΉΡ•ΙΙΥΑΠΑΙ¥½Ι¥ΡδΈ(€€¨Ι•ΡΩ…°!0ΝΡ…ΡΥΜ(€€¨Ό)}}έ•…¬!1}MΡ…ΡΥΝQεΑ••!1}%Ή¥ΡQ¥¬΅Υ¥ΉΠΜΙ}ΠQ¥­AΙ¥½Ι¥Ρδ¤)μ(€€Ό¨½Ή™¥ΥΙ”Ρ΅”MεΝQ¥¬ΡΌ΅…Ω”¥ΉΡ•ΙΙΥΑΠ¥Έ€ΕµΜΡ¥µ”‰…Ν¥Μ¨Ό(€¥€΅!1}MeMQ%-}½Ή™¥΅MεΝΡ•µ½Ι•±½¬€Ό€ ΔΐΐΑT€ΌΥέQ¥­Ι•Δ¤¤€ψ€ΑT¤(€μ(€€€Ι•ΡΥΙΈ!1}II=Hμ(€τ((€€Ό¨½Ή™¥ΥΙ”Ρ΅”MεΝQ¥¬%IDΑΙ¥½Ι¥Ρδ€¨Ό(€¥€΅Q¥­AΙ¥½Ι¥Ρδ€π€ ΕU0€ππ}}9Y%}AI%=}	%QL¤¤(€μ(€€€!1}9Y%}M•ΡAΙ¥½Ι¥Ρδ΅MεΝQ¥­}%IEΈ°Q¥­AΙ¥½Ι¥Ρδ°€ΑT¤μ(€€€ΥέQ¥­AΙ¥Ό€τQ¥­AΙ¥½Ι¥Ρδμ(€τ(€•±Ν”(€μ(€€€Ι•ΡΥΙΈ!1}II=Hμ(€τ((€€Ό¨I•ΡΥΙΈ™ΥΉΡ¥½ΈΝΡ…ΡΥΜ€¨Ό(€Ι•ΡΥΙΈ!1}=,μ)τ((Ό¨¨(€€¨τ(€€¨Ό((Ό¨¨‘•™Ι½Υΐ!1}αΑ½ΙΡ•‘}ΥΉΡ¥½ΉΝ}Ι½ΥΐΘ!0½ΉΡΙ½°™ΥΉΡ¥½ΉΜ€(€¨€‰Ι¥•€€€!0½ΉΡΙ½°™ΥΉΡ¥½ΉΜ(€¨)Ω•Ι‰…Ρ¥΄(€τττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€€€€€€€€€€€€€€€€€€€€!0½ΉΡΙ½°™ΥΉΡ¥½ΉΜ€(€τττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττττ(€€€lΈΉt€Q΅¥ΜΝ•Ρ¥½ΈΑΙ½Ω¥‘•Μ™ΥΉΡ¥½ΉΜ…±±½έ¥ΉΡΌθ(€€€€€€ ¬¤AΙ½Ω¥‘”„Ρ¥¬Ω…±Υ”¥Έµ¥±±¥Ν•½Ή(€€€€€€ ¬¤AΙ½Ω¥‘”„‰±½­¥Ή‘•±…δ¥Έµ¥±±¥Ν•½Ή(€€€€€€ ¬¤MΥΝΑ•ΉΡ΅”Ρ¥µ”‰…Ν”Ν½ΥΙ”¥ΉΡ•ΙΙΥΑΠ(€€€€€€ ¬¤I•ΝΥµ”Ρ΅”Ρ¥µ”‰…Ν”Ν½ΥΙ”¥ΉΡ•ΙΙΥΑΠ(€€€€€€ ¬¤•ΠΡ΅”!0A$‘Ι¥Ω•ΘΩ•ΙΝ¥½Έ(€€€€€€ ¬¤•ΠΡ΅”‘•Ω¥”¥‘•ΉΡ¥™¥•Θ(€€€€€€ ¬¤•ΠΡ΅”‘•Ω¥”Ι•Ω¥Ν¥½Έ¥‘•ΉΡ¥™¥•Θ(€€€€€€ ¬¤Ή…‰±”½¥Ν…‰±”•‰Υµ½‘Υ±”‘ΥΙ¥ΉM1@µ½‘”(€€€€€€ ¬¤Ή…‰±”½¥Ν…‰±”•‰Υµ½‘Υ±”‘ΥΙ¥ΉMQ=@µ½‘”(€€€€€€ ¬¤Ή…‰±”½¥Ν…‰±”•‰Υµ½‘Υ±”‘ΥΙ¥ΉMQ9	dµ½‘”()•Ή‘Ω•Ι‰…Ρ¥΄(€€¨μ(€€¨Ό((Ό¨¨(€€¨‰Ι¥•Q΅¥Μ™ΥΉΡ¥½Έ¥Μ…±±•ΡΌ¥ΉΙ•µ•ΉΠ€„±½‰…°Ω…Ι¥…‰±”€‰ΥέQ¥¬(€€¨€€€€€€€ΥΝ•…Μ…ΑΑ±¥…Ρ¥½ΈΡ¥µ”‰…Ν”Έ(€€¨Ή½Ρ”%ΈΡ΅”‘•™…Υ±Π¥µΑ±•µ•ΉΡ…Ρ¥½Έ°Ρ΅¥ΜΩ…Ι¥…‰±”¥Μ¥ΉΙ•µ•ΉΡ••… €ΕµΜ(€€¨€€€€€€¥ΈMεΝQ¥¬%MHΈ(€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ¥Έ…Ν”½½Ρ΅•Θ€(€€¨€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}%ΉQ¥¬΅Ω½¥¤)μ(€ΥέQ¥¬€¬τΥέQ¥­Ι•Δμ)τ((Ό¨¨(€€¨‰Ι¥•AΙ½Ω¥‘•Μ„Ρ¥¬Ω…±Υ”¥Έµ¥±±¥Ν•½ΉΈ(€€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ¥Έ…Ν”½½Ρ΅•Θ€(€€¨€€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ(€€¨Ι•ΡΩ…°Ρ¥¬Ω…±Υ”(€€¨Ό)}}έ•…¬Υ¥ΉΠΜΙ}Π!1}•ΡQ¥¬΅Ω½¥¤)μ(€Ι•ΡΥΙΈΥέQ¥¬μ)τ((Ό¨¨(€€¨‰Ι¥•Q΅¥Μ™ΥΉΡ¥½ΈΙ•ΡΥΙΉΜ„Ρ¥¬ΑΙ¥½Ι¥ΡδΈ(€€¨Ι•ΡΩ…°Ρ¥¬ΑΙ¥½Ι¥Ρδ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡQ¥­AΙ¥Ό΅Ω½¥¤)μ(€Ι•ΡΥΙΈΥέQ¥­AΙ¥Όμ)τ((Ό¨¨(€€¨‰Ι¥•M•ΠΉ•άΡ¥¬Ι•ΔΈ(€€¨Ι•ΡΩ…°MΡ…ΡΥΜ(€€¨Ό)!1}MΡ…ΡΥΝQεΑ••!1}M•ΡQ¥­Ι•Δ΅!1}Q¥­Ι•ΕQεΑ••Ι•Δ¤)μ(€!1}MΡ…ΡΥΝQεΑ••ΝΡ…ΡΥΜ€€τ!1}=,μ(€!1}Q¥­Ι•ΕQεΑ••ΑΙ•ΩQ¥­Ι•Δμ((€…ΝΝ•ΙΡ}Α…Ι…΄΅%M}Q%-ID΅Ι•Δ¤¤μ((€¥€΅ΥέQ¥­Ι•Δ€„τΙ•Δ¤(€μ(€€€€Ό¨	…¬ΥΐΥέQ¥­Ι•Δ™Ι•ΕΥ•Ήδ€¨Ό(€€€ΑΙ•ΩQ¥­Ι•Δ€τΥέQ¥­Ι•Δμ((€€€€Ό¨UΑ‘…Ρ”ΥέQ¥­Ι•Δ±½‰…°Ω…Ι¥…‰±”ΥΝ•‰δ!1}%Ή¥ΡQ¥¬ ¤€¨Ό(€€€ΥέQ¥­Ι•Δ€τΙ•Δμ((€€€€Ό¨ΑΑ±δΡ΅”Ή•άΡ¥¬Ι•Δ€€¨Ό(€€€ΝΡ…ΡΥΜ€τ!1}%Ή¥ΡQ¥¬΅ΥέQ¥­AΙ¥Ό¤μ((€€€¥€΅ΝΡ…ΡΥΜ€„τ!1}=,¤(€€€μ(€€€€€€Ό¨I•ΝΡ½Ι”ΑΙ•Ω¥½ΥΜΡ¥¬™Ι•ΕΥ•Ήδ€¨Ό(€€€€€ΥέQ¥­Ι•Δ€τΑΙ•ΩQ¥­Ι•Δμ(€€€τ(€τ((€Ι•ΡΥΙΈΝΡ…ΡΥΜμ)τ((Ό¨¨(€€¨‰Ι¥•I•ΡΥΙΈΡ¥¬™Ι•ΕΥ•ΉδΈ(€€¨Ι•ΡΩ…°Q¥¬™Ι•ΕΥ•ΉδΈ(€€¨€€€€€€€€Y…±Υ”½Ι•!1}Q¥­Ι•ΕQεΑ••Έ(€€¨Ό)!1}Q¥­Ι•ΕQεΑ••!1}•ΡQ¥­Ι•Δ΅Ω½¥¤)μ(€Ι•ΡΥΙΈΥέQ¥­Ι•Δμ)τ((Ό¨¨(€€¨‰Ι¥•Q΅¥Μ™ΥΉΡ¥½ΈΑΙ½Ω¥‘•Μµ¥Ή¥µΥ΄‘•±…δ€΅¥Έµ¥±±¥Ν•½Ή‘Μ¤‰…Ν•€(€€¨€€€€€€€½ΈΩ…Ι¥…‰±”¥ΉΙ•µ•ΉΡ•Έ(€€¨Ή½Ρ”%ΈΡ΅”‘•™…Υ±Π¥µΑ±•µ•ΉΡ…Ρ¥½Έ€°MεΝQ¥¬Ρ¥µ•Θ¥ΜΡ΅”Ν½ΥΙ”½Ρ¥µ”‰…Ν”Έ(€€¨€€€€€€%Π¥ΜΥΝ•ΡΌ•Ή•Ι…Ρ”¥ΉΡ•ΙΙΥΑΡΜ…ΠΙ•Υ±…ΘΡ¥µ”¥ΉΡ•ΙΩ…±Μέ΅•Ι”ΥέQ¥¬(€€¨€€€€€€¥Μ¥ΉΙ•µ•ΉΡ•Έ(€€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ¥Έ…Ν”½½Ρ΅•Θ(€€¨€€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ(€€¨Α…Ι…΄•±…δΝΑ•¥™¥•ΜΡ΅”‘•±…δΡ¥µ”±•ΉΡ °¥Έµ¥±±¥Ν•½Ή‘ΜΈ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}•±…δ΅Υ¥ΉΠΜΙ}Π•±…δ¤)μ(€Υ¥ΉΠΜΙ}ΠΡ¥­ΝΡ…ΙΠ€τ!1}•ΡQ¥¬ ¤μ(€Υ¥ΉΠΜΙ}Πέ…¥Π€τ•±…δμ((€€Ό¨‘„™Ι•ΔΡΌΥ…Ι…ΉΡ•”µ¥Ή¥µΥ΄έ…¥Π€¨Ό(€¥€΅έ…¥Π€π!1}5a}1d¤(€μ(€€€έ…¥Π€¬τ€΅Υ¥ΉΠΜΙ}Π¤΅ΥέQ¥­Ι•Δ¤μ(€τ((€έ΅¥±” ΅!1}•ΡQ¥¬ ¤€΄Ρ¥­ΝΡ…ΙΠ¤€πέ…¥Π¤(€μ(€τ)τ((Ό¨¨(€€¨‰Ι¥•MΥΝΑ•ΉQ¥¬¥ΉΙ•µ•ΉΠΈ(€€¨Ή½Ρ”%ΈΡ΅”‘•™…Υ±Π¥µΑ±•µ•ΉΡ…Ρ¥½Έ€°MεΝQ¥¬Ρ¥µ•Θ¥ΜΡ΅”Ν½ΥΙ”½Ρ¥µ”‰…Ν”Έ%Π¥Μ(€€¨€€€€€€ΥΝ•ΡΌ•Ή•Ι…Ρ”¥ΉΡ•ΙΙΥΑΡΜ…ΠΙ•Υ±…ΘΡ¥µ”¥ΉΡ•ΙΩ…±ΜΈ=Ή”!1}MΥΝΑ•Ή‘Q¥¬ ¤(€€¨€€€€€€¥Μ…±±•°Ρ΅”MεΝQ¥¬¥ΉΡ•ΙΙΥΑΠέ¥±°‰”‘¥Ν…‰±•…ΉΝΌQ¥¬¥ΉΙ•µ•ΉΠ€(€€¨€€€€€€¥ΜΝΥΝΑ•Ή‘•Έ(€€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ¥Έ…Ν”½½Ρ΅•Θ(€€¨€€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}MΥΝΑ•Ή‘Q¥¬΅Ω½¥¤)μ(€€Ό¨¥Ν…‰±”MεΝQ¥¬%ΉΡ•ΙΙΥΑΠ€¨Ό(€MεΝQ¥¬΄ωQI0€τωMεΝQ¥­}QI1}Q%-%9Q}5Ν¬μ)τ((Ό¨¨(€€¨‰Ι¥•I•ΝΥµ”Q¥¬¥ΉΙ•µ•ΉΠΈ(€€¨Ή½Ρ”%ΈΡ΅”‘•™…Υ±Π¥µΑ±•µ•ΉΡ…Ρ¥½Έ€°MεΝQ¥¬Ρ¥µ•Θ¥ΜΡ΅”Ν½ΥΙ”½Ρ¥µ”‰…Ν”Έ%Π¥Μ(€€¨€€€€€€ΥΝ•ΡΌ•Ή•Ι…Ρ”¥ΉΡ•ΙΙΥΑΡΜ…ΠΙ•Υ±…ΘΡ¥µ”¥ΉΡ•ΙΩ…±ΜΈ=Ή”!1}I•ΝΥµ•Q¥¬ ¤(€€¨€€€€€€¥Μ…±±•°Ρ΅”MεΝQ¥¬¥ΉΡ•ΙΙΥΑΠέ¥±°‰”•Ή…‰±•…ΉΝΌQ¥¬¥ΉΙ•µ•ΉΠ€(€€¨€€€€€€¥ΜΙ•ΝΥµ•Έ(€€¨Ή½Ρ”Q΅¥Μ™ΥΉΡ¥½Έ¥Μ‘•±…Ι•…Μ}}έ•…¬ΡΌ‰”½Ω•ΙέΙ¥ΡΡ•Έ¥Έ…Ν”½½Ρ΅•Θ(€€¨€€€€€€¥µΑ±•µ•ΉΡ…Ρ¥½ΉΜ¥ΈΥΝ•Θ™¥±”Έ(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)}}έ•…¬Ω½¥!1}I•ΝΥµ•Q¥¬΅Ω½¥¤)μ(€€Ό¨Ή…‰±”MεΝQ¥¬%ΉΡ•ΙΙΥΑΠ€¨Ό(€MεΝQ¥¬΄ωQI0€πτMεΝQ¥­}QI1}Q%-%9Q}5Ν¬μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜΡ΅”!0Ι•Ω¥Ν¥½Έ(€€¨Ι•ΡΩ…°Ω•ΙΝ¥½Έ€θ€ΑαaeiH€ α‰¥ΡΜ™½Θ•… ‘•¥µ…°°H™½ΘI¤(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•Ρ!…±Y•ΙΝ¥½Έ΅Ω½¥¤)μ(€Ι•ΡΥΙΈ}}MQ4ΜΙΡαα}!1}YIM%=8μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜΡ΅”‘•Ω¥”Ι•Ω¥Ν¥½Έ¥‘•ΉΡ¥™¥•ΘΈ(€€¨Ι•ΡΩ…°•Ω¥”Ι•Ω¥Ν¥½Έ¥‘•ΉΡ¥™¥•Θ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡIY%΅Ω½¥¤)μ(€Ι•ΡΥΙΈ ΅	5T΄ω%=¤€ψψ€ΔΩT¤μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜΡ΅”‘•Ω¥”¥‘•ΉΡ¥™¥•ΘΈ(€€¨Ι•ΡΩ…°•Ω¥”¥‘•ΉΡ¥™¥•Θ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡY%΅Ω½¥¤)μ(€Ι•ΡΥΙΈ ΅	5T΄ω%=¤€%=}Y%}5M,¤μ)τ((Ό¨¨(€€¨‰Ι¥•€Ή…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉM1@µ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}Ή…‰±•	M±••Α5½‘”΅Ω½¥¤)μ(€MQ}	%P΅	5T΄ωH°	5U}I}	}M1@¤μ)τ((Ό¨¨(€€¨‰Ι¥•€¥Ν…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉM1@µ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}¥Ν…‰±•	M±••Α5½‘”΅Ω½¥¤)μ(€1I}	%P΅	5T΄ωH°	5U}I}	}M1@¤μ)τ((Ό¨¨(€€¨‰Ι¥•€Ή…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉMQ=@µ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}Ή…‰±•	MΡ½Α5½‘”΅Ω½¥¤)μ(€MQ}	%P΅	5T΄ωH°	5U}I}	}MQ=@¤μ)τ((Ό¨¨(€€¨‰Ι¥•€¥Ν…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉMQ=@µ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}¥Ν…‰±•	MΡ½Α5½‘”΅Ω½¥¤)μ(€1I}	%P΅	5T΄ωH°	5U}I}	}MQ=@¤μ)τ((Ό¨¨(€€¨‰Ι¥•€Ή…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉMQ9	dµ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}Ή…‰±•	MΡ…Ή‘‰ε5½‘”΅Ω½¥¤)μ(€MQ}	%P΅	5T΄ωH°	5U}I}	}MQ9	d¤μ)τ((Ό¨¨(€€¨‰Ι¥•€¥Ν…‰±”Ρ΅”•‰Υ5½‘Υ±”‘ΥΙ¥ΉMQ9	dµ½‘”(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}	5U}¥Ν…‰±•	MΡ…Ή‘‰ε5½‘”΅Ω½¥¤)μ(€1I}	%P΅	5T΄ωH°	5U}I}	}MQ9	d¤μ)τ((Ό¨¨(€€¨‰Ι¥•€Ή…‰±•ΜΡ΅”$½<½µΑ•ΉΝ…Ρ¥½Έ•±°Έ(€€¨Ή½Ρ”€€Q΅”$½<½µΑ•ΉΝ…Ρ¥½Έ•±°…Έ‰”ΥΝ•½Ή±δέ΅•ΈΡ΅”‘•Ω¥”ΝΥΑΑ±δ(€€¨€€€€€€€€Ω½±Ρ…”Ι…Ή•Μ™Ι½΄€ΘΈΠΡΌ€ΜΈΨXΈ€€(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}Ή…‰±•½µΑ•ΉΝ…Ρ¥½Ή•±°΅Ω½¥¤)μ(€€¨΅}}%<Υ¥ΉΠΜΙ}Π€¨¥5AI}5A}A}	€τ€΅Υ¥ΉΠΜΙ}Π¥9	1μ)τ((Ό¨¨(€€¨‰Ι¥•€A½έ•Θµ‘½έΈΡ΅”$½<½µΑ•ΉΝ…Ρ¥½Έ•±°Έ(€€¨Ή½Ρ”€€Q΅”$½<½µΑ•ΉΝ…Ρ¥½Έ•±°…Έ‰”ΥΝ•½Ή±δέ΅•ΈΡ΅”‘•Ω¥”ΝΥΑΑ±δ(€€¨€€€€€€€€Ω½±Ρ…”Ι…Ή•Μ™Ι½΄€ΘΈΠΡΌ€ΜΈΨXΈ€€(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}¥Ν…‰±•½µΑ•ΉΝ…Ρ¥½Ή•±°΅Ω½¥¤)μ(€€¨΅}}%<Υ¥ΉΠΜΙ}Π€¨¥5AI}5A}A}	€τ€΅Υ¥ΉΠΜΙ}Π¥%M	1μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜ™¥ΙΝΠέ½Ι½Ρ΅”ΥΉ¥ΕΥ”‘•Ω¥”¥‘•ΉΡ¥™¥•Θ€΅U%‰…Ν•½Έ€δΨ‰¥ΡΜ¤(€€¨Ι•ΡΩ…°•Ω¥”¥‘•ΉΡ¥™¥•Θ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡU%άΐ΅Ω½¥¤)μ(€Ι•ΡΥΙΈ€΅I}I ¨ ΅Υ¥ΉΠΜΙ}Π€¨¥U%}	M¤¤¤μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜΝ•½Ήέ½Ι½Ρ΅”ΥΉ¥ΕΥ”‘•Ω¥”¥‘•ΉΡ¥™¥•Θ€΅U%‰…Ν•½Έ€δΨ‰¥ΡΜ¤(€€¨Ι•ΡΩ…°•Ω¥”¥‘•ΉΡ¥™¥•Θ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡU%άΔ΅Ω½¥¤)μ(€Ι•ΡΥΙΈ€΅I}I ¨ ΅Υ¥ΉΠΜΙ}Π€¨¤΅U%}	M€¬€ΡT¤¤¤¤μ)τ((Ό¨¨(€€¨‰Ι¥•€I•ΡΥΙΉΜΡ΅¥Ιέ½Ι½Ρ΅”ΥΉ¥ΕΥ”‘•Ω¥”¥‘•ΉΡ¥™¥•Θ€΅U%‰…Ν•½Έ€δΨ‰¥ΡΜ¤(€€¨Ι•ΡΩ…°•Ω¥”¥‘•ΉΡ¥™¥•Θ(€€¨Ό)Υ¥ΉΠΜΙ}Π!1}•ΡU%άΘ΅Ω½¥¤)μ(€Ι•ΡΥΙΈ€΅I}I ¨ ΅Υ¥ΉΠΜΙ}Π€¨¤΅U%}	M€¬€αT¤¤¤¤μ)τ((¥‘•™¥Ή•΅MQ4ΜΙΠΘέαΰ¤ρπ‘•™¥Ή•΅MQ4ΜΙΠΜέαΰ¤ρπ‘•™¥Ή•΅MQ4ΜΙΠΘεαΰ¥ρπ‘•™¥Ή•΅MQ4ΜΙΠΜεαΰ¤ρρp(€€€‘•™¥Ή•΅MQ4ΜΙΠΨεαΰ¤ρπ‘•™¥Ή•΅MQ4ΜΙΠάεαΰ¤(Ό¨¨(€€¨‰Ι¥•€Ή…‰±•ΜΡ΅”%ΉΡ•ΙΉ…°1M 	…Ή¬Mέ…ΑΑ¥ΉΈ(€€¨€€€(€€¨Ή½Ρ”€€Q΅¥Μ™ΥΉΡ¥½Έ…Έ‰”ΥΝ•½Ή±δ™½ΘMQ4ΜΙΠΙααΰΌΠΝααΰΌΠΨεαΰΌΠάεαΰ‘•Ω¥•ΜΈ€(€€¨(€€¨Ή½Ρ”€€±…Ν 	…Ή¬Θµ…ΑΑ•…Π€Αΰΐΰΐΐΐΐΐΐ€΅…Ή…±¥…Ν• Αΰΐΐΐΐΐΐΐΐ¤€(€€¨€€€€€€€€…Ή±…Ν 	…Ή¬Δµ…ΑΑ•…Π€ΑΰΐΰΔΐΐΐΐΐ€΅…Ή…±¥…Ν•…Π€ΑΰΐΐΔΐΐΐΐΐ¤€€€(€€¨(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}Ή…‰±•5•µ½ΙεMέ…ΑΑ¥Ή	…Ή¬΅Ω½¥¤)μ(€€¨΅}}%<Υ¥ΉΠΜΙ}Π€¨¥U	}5=}	€τ€΅Υ¥ΉΠΜΙ}Π¥9	1μ)τ((Ό¨¨(€€¨‰Ι¥•€¥Ν…‰±•ΜΡ΅”%ΉΡ•ΙΉ…°1M 	…Ή¬Mέ…ΑΑ¥ΉΈ(€€¨€€€(€€¨Ή½Ρ”€€Q΅¥Μ™ΥΉΡ¥½Έ…Έ‰”ΥΝ•½Ή±δ™½ΘMQ4ΜΙΠΙααΰΌΠΝααΰΌΠΨεαΰΌΠάεαΰ‘•Ω¥•ΜΈ€(€€¨(€€¨Ή½Ρ”€€Q΅”‘•™…Υ±ΠΝΡ…Ρ”€θ±…Ν 	…Ή¬Δµ…ΑΑ•…Π€Αΰΐΰΐΐΐΐΐΐ€΅…Ή…±¥…Ν• Αΰΐΐΐΐΐΐΐΐ¤€(€€¨€€€€€€€€…Ή±…Ν 	…Ή¬Θµ…ΑΑ•…Π€ΑΰΐΰΔΐΐΐΐΐ€΅…Ή…±¥…Ν•…Π€ΑΰΐΐΔΐΐΐΐΐ¤€(€€¨€€€€€€€€€€€(€€¨Ι•ΡΩ…°9½Ή”(€€¨Ό)Ω½¥!1}¥Ν…‰±•5•µ½ΙεMέ…ΑΑ¥Ή	…Ή¬΅Ω½¥¤)μ(€€¨΅}}%<Υ¥ΉΠΜΙ}Π€¨¥U	}5=}	€τ€΅Υ¥ΉΠΜΙ}Π¥%M	1μ)τ(•Ή‘¥€Ό¨MQ4ΜΙΠΘέαΰρπMQ4ΜΙΠΜέαΰρπMQ4ΜΙΠΘεαΰρπMQ4ΜΙΠΜεαΰρπMQ4ΜΙΠΨεαΰρπMQ4ΜΙΠάεαΰ€¨Ό(Ό¨¨(€€¨τ(€€¨Ό((Ό¨¨(€€¨τ(€€¨Ό((Ό¨¨(€€¨τ(€€¨Ό((Ό¨¨(€€¨τ(€€¨Ό((
+/**
+  ******************************************************************************
+  * @file    stm32f4xx_hal.c
+  * @author  MCD Application Team
+  * @brief   HAL module driver.
+  *          This is the common part of the HAL initialization
+  *
+  ******************************************************************************
+  * @attention
+  *
+  * Copyright (c) 2017 STMicroelectronics.
+  * All rights reserved.
+  *
+  * This software is licensed under terms that can be found in the LICENSE file
+  * in the root directory of this software component.
+  * If no LICENSE file comes with this software, it is provided AS-IS.
+  *
+  ******************************************************************************
+  @verbatim
+  ==============================================================================
+                     ##### How to use this driver #####
+  ==============================================================================
+    [..]
+    The common HAL driver contains a set of generic and common APIs that can be
+    used by the PPP peripheral drivers and the user to start using the HAL. 
+    [..]
+    The HAL contains two APIs' categories: 
+         (+) Common HAL APIs
+         (+) Services HAL APIs
+
+  @endverbatim
+  ******************************************************************************
+  */ 
+
+/* Includes ------------------------------------------------------------------*/
+#include "stm32f4xx_hal.h"
+
+/** @addtogroup STM32F4xx_HAL_Driver
+  * @{
+  */
+
+/** @defgroup HAL HAL
+  * @brief HAL module driver.
+  * @{
+  */
+
+/* Private typedef -----------------------------------------------------------*/
+/* Private define ------------------------------------------------------------*/
+/** @addtogroup HAL_Private_Constants
+  * @{
+  */
+/**
+  * @brief STM32F4xx HAL Driver version number V1.8.5
+  */
+#define __STM32F4xx_HAL_VERSION_MAIN   (0x01U) /*!< [31:24] main version */
+#define __STM32F4xx_HAL_VERSION_SUB1   (0x08U) /*!< [23:16] sub1 version */
+#define __STM32F4xx_HAL_VERSION_SUB2   (0x05U) /*!< [15:8]  sub2 version */
+#define __STM32F4xx_HAL_VERSION_RC     (0x00U) /*!< [7:0]  release candidate */ 
+#define __STM32F4xx_HAL_VERSION         ((__STM32F4xx_HAL_VERSION_MAIN << 24U)\
+                                        |(__STM32F4xx_HAL_VERSION_SUB1 << 16U)\
+                                        |(__STM32F4xx_HAL_VERSION_SUB2 << 8U )\
+                                        |(__STM32F4xx_HAL_VERSION_RC))
+                                        
+#define IDCODE_DEVID_MASK    0x00000FFFU
+
+/* ------------ RCC registers bit address in the alias region ----------- */
+#define SYSCFG_OFFSET             (SYSCFG_BASE - PERIPH_BASE)
+/* ---  MEMRMP Register ---*/ 
+/* Alias word address of UFB_MODE bit */ 
+#define MEMRMP_OFFSET             SYSCFG_OFFSET 
+#define UFB_MODE_BIT_NUMBER       SYSCFG_MEMRMP_UFB_MODE_Pos
+#define UFB_MODE_BB               (uint32_t)(PERIPH_BB_BASE + (MEMRMP_OFFSET * 32U) + (UFB_MODE_BIT_NUMBER * 4U)) 
+
+/* ---  CMPCR Register ---*/ 
+/* Alias word address of CMP_PD bit */ 
+#define CMPCR_OFFSET              (SYSCFG_OFFSET + 0x20U) 
+#define CMP_PD_BIT_NUMBER         SYSCFG_CMPCR_CMP_PD_Pos
+#define CMPCR_CMP_PD_BB           (uint32_t)(PERIPH_BB_BASE + (CMPCR_OFFSET * 32U) + (CMP_PD_BIT_NUMBER * 4U))
+
+/* ---  MCHDLYCR Register ---*/ 
+/* Alias word address of BSCKSEL bit */ 
+#define MCHDLYCR_OFFSET            (SYSCFG_OFFSET + 0x30U) 
+#define BSCKSEL_BIT_NUMBER         SYSCFG_MCHDLYCR_BSCKSEL_Pos
+#define MCHDLYCR_BSCKSEL_BB        (uint32_t)(PERIPH_BB_BASE + (MCHDLYCR_OFFSET * 32U) + (BSCKSEL_BIT_NUMBER * 4U))
+/**
+  * @}
+  */
+
+/* Private macro -------------------------------------------------------------*/
+/* Private variables ---------------------------------------------------------*/
+/** @addtogroup HAL_Private_Variables
+  * @{
+  */
+__IO uint32_t uwTick;
+uint32_t uwTickPrio   = (1UL << __NVIC_PRIO_BITS); /* Invalid PRIO */
+HAL_TickFreqTypeDef uwTickFreq = HAL_TICK_FREQ_DEFAULT;  /* 1KHz */
+/**
+  * @}
+  */
+/* Private function prototypes -----------------------------------------------*/
+/* Private functions ---------------------------------------------------------*/
+
+/** @defgroup HAL_Exported_Functions HAL Exported Functions
+  * @{
+  */
+
+/** @defgroup HAL_Exported_Functions_Group1 Initialization and de-initialization Functions 
+ *  @brief    Initialization and de-initialization functions
+ *
+@verbatim    
+ ===============================================================================
+              ##### Initialization and Configuration functions #####
+ ===============================================================================
+    [..]  This section provides functions allowing to:
+      (+) Initializes the Flash interface the NVIC allocation and initial clock 
+          configuration. It initializes the systick also when timeout is needed 
+          and the backup domain when enabled.
+      (+) De-Initializes common part of the HAL.
+      (+) Configure the time base source to have 1ms time base with a dedicated 
+          Tick interrupt priority. 
+        (++) SysTick timer is used by default as source of time base, but user
+             can eventually implement his proper time base source (a general purpose 
+             timer for example or other time source), keeping in mind that Time base 
+             duration should be kept 1ms since PPP_TIMEOUT_VALUEs are defined and 
+             handled in milliseconds basis.
+        (++) Time base configuration function (HAL_InitTick ()) is called automatically 
+             at the beginning of the program after reset by HAL_Init() or at any time 
+             when clock is configured, by HAL_RCC_ClockConfig(). 
+        (++) Source of time base is configured  to generate interrupts at regular 
+             time intervals. Care must be taken if HAL_Delay() is called from a 
+             peripheral ISR process, the Tick interrupt line must have higher priority 
+            (numerically lower) than the peripheral interrupt. Otherwise the caller 
+            ISR process will be blocked. 
+       (++) functions affecting time base configurations are declared as __weak  
+             to make  override possible  in case of other  implementations in user file.
+@endverbatim
+  * @{
+  */
+
+/**
+  * @brief  This function is used to initialize the HAL Library; it must be the first 
+  *         instruction to be executed in the main program (before to call any other
+  *         HAL function), it performs the following:
+  *           Configure the Flash prefetch, instruction and Data caches.
+  *           Configures the SysTick to generate an interrupt each 1 millisecond,
+  *           which is clocked by the HSI (at this stage, the clock is not yet
+  *           configured and thus the system is running from the internal HSI at 16 MHz).
+  *           Set NVIC Group Priority to 4.
+  *           Calls the HAL_MspInit() callback function defined in user file 
+  *           "stm32f4xx_hal_msp.c" to do the global low level hardware initialization 
+  *            
+  * @note   SysTick is used as time base for the HAL_Delay() function, the application
+  *         need to ensure that the SysTick time base is always set to 1 millisecond
+  *         to have correct HAL operation.
+  * @retval HAL status
+  */
+HAL_StatusTypeDef HAL_Init(void)
+{
+  /* Configure Flash prefetch, Instruction cache, Data cache */ 
+#if (INSTRUCTION_CACHE_ENABLE != 0U)
+  __HAL_FLASH_INSTRUCTION_CACHE_ENABLE();
+#endif /* INSTRUCTION_CACHE_ENABLE */
+
+#if (DATA_CACHE_ENABLE != 0U)
+  __HAL_FLASH_DATA_CACHE_ENABLE();
+#endif /* DATA_CACHE_ENABLE */
+
+#if (PREFETCH_ENABLE != 0U)
+  __HAL_FLASH_PREFETCH_BUFFER_ENABLE();
+#endif /* PREFETCH_ENABLE */
+
+  /* Set Interrupt Group Priority */
+  HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+
+  /* Use systick as time base source and configure 1ms tick (default clock after Reset is HSI) */
+  HAL_InitTick(TICK_INT_PRIORITY);
+
+  /* Init the low level hardware */
+  HAL_MspInit();
+
+  /* Return function status */
+  return HAL_OK;
+}
+
+/**
+  * @brief  This function de-Initializes common part of the HAL and stops the systick.
+  *         This function is optional.   
+  * @retval HAL status
+  */
+HAL_StatusTypeDef HAL_DeInit(void)
+{
+  /* Reset of all peripherals */
+  __HAL_RCC_APB1_FORCE_RESET();
+  __HAL_RCC_APB1_RELEASE_RESET();
+
+  __HAL_RCC_APB2_FORCE_RESET();
+  __HAL_RCC_APB2_RELEASE_RESET();
+
+  __HAL_RCC_AHB1_FORCE_RESET();
+  __HAL_RCC_AHB1_RELEASE_RESET();
+
+  __HAL_RCC_AHB2_FORCE_RESET();
+  __HAL_RCC_AHB2_RELEASE_RESET();
+
+  __HAL_RCC_AHB3_FORCE_RESET();
+  __HAL_RCC_AHB3_RELEASE_RESET();
+
+  /* De-Init the low level hardware */
+  HAL_MspDeInit();
+    
+  /* Return function status */
+  return HAL_OK;
+}
+
+/**
+  * @brief  Initialize the MSP.
+  * @retval None
+  */
+__weak void HAL_MspInit(void)
+{
+  /* NOTE : This function should not be modified, when the callback is needed,
+            the HAL_MspInit could be implemented in the user file
+   */
+}
+
+/**
+  * @brief  DeInitializes the MSP.
+  * @retval None
+  */
+__weak void HAL_MspDeInit(void)
+{
+  /* NOTE : This function should not be modified, when the callback is needed,
+            the HAL_MspDeInit could be implemented in the user file
+   */ 
+}
+
+/**
+  * @brief This function configures the source of the time base.
+  *        The time source is configured  to have 1ms time base with a dedicated 
+  *        Tick interrupt priority.
+  * @note This function is called  automatically at the beginning of program after
+  *       reset by HAL_Init() or at any time when clock is reconfigured  by HAL_RCC_ClockConfig().
+  * @note In the default implementation, SysTick timer is the source of time base. 
+  *       It is used to generate interrupts at regular time intervals. 
+  *       Care must be taken if HAL_Delay() is called from a peripheral ISR process, 
+  *       The SysTick interrupt must have higher priority (numerically lower)
+  *       than the peripheral interrupt. Otherwise the caller ISR process will be blocked.
+  *       The function is declared as __weak  to be overwritten  in case of other
+  *       implementation  in user file.
+  * @param TickPriority Tick interrupt priority.
+  * @retval HAL status
+  */
+__weak HAL_StatusTypeDef HAL_InitTick(uint32_t TickPriority)
+{
+  /* Configure the SysTick to have interrupt in 1ms time basis*/
+  if (HAL_SYSTICK_Config(SystemCoreClock / (1000U / uwTickFreq)) > 0U)
+  {
+    return HAL_ERROR;
+  }
+
+  /* Configure the SysTick IRQ priority */
+  if (TickPriority < (1UL << __NVIC_PRIO_BITS))
+  {
+    HAL_NVIC_SetPriority(SysTick_IRQn, TickPriority, 0U);
+    uwTickPrio = TickPriority;
+  }
+  else
+  {
+    return HAL_ERROR;
+  }
+
+  /* Return function status */
+  return HAL_OK;
+}
+
+/**
+  * @}
+  */
+
+/** @defgroup HAL_Exported_Functions_Group2 HAL Control functions 
+ *  @brief    HAL Control functions
+ *
+@verbatim
+ ===============================================================================
+                      ##### HAL Control functions #####
+ ===============================================================================
+    [..]  This section provides functions allowing to:
+      (+) Provide a tick value in millisecond
+      (+) Provide a blocking delay in millisecond
+      (+) Suspend the time base source interrupt
+      (+) Resume the time base source interrupt
+      (+) Get the HAL API driver version
+      (+) Get the device identifier
+      (+) Get the device revision identifier
+      (+) Enable/Disable Debug module during SLEEP mode
+      (+) Enable/Disable Debug module during STOP mode
+      (+) Enable/Disable Debug module during STANDBY mode
+
+@endverbatim
+  * @{
+  */
+
+/**
+  * @brief This function is called to increment  a global variable "uwTick"
+  *        used as application time base.
+  * @note In the default implementation, this variable is incremented each 1ms
+  *       in SysTick ISR.
+ * @note This function is declared as __weak to be overwritten in case of other 
+  *      implementations in user file.
+  * @retval None
+  */
+__weak void HAL_IncTick(void)
+{
+  uwTick += uwTickFreq;
+}
+
+/**
+  * @brief Provides a tick value in millisecond.
+  * @note This function is declared as __weak to be overwritten in case of other 
+  *       implementations in user file.
+  * @retval tick value
+  */
+__weak uint32_t HAL_GetTick(void)
+{
+  return uwTick;
+}
+
+/**
+  * @brief This function returns a tick priority.
+  * @retval tick priority
+  */
+uint32_t HAL_GetTickPrio(void)
+{
+  return uwTickPrio;
+}
+
+/**
+  * @brief Set new tick Freq.
+  * @retval Status
+  */
+HAL_StatusTypeDef HAL_SetTickFreq(HAL_TickFreqTypeDef Freq)
+{
+  HAL_StatusTypeDef status  = HAL_OK;
+  HAL_TickFreqTypeDef prevTickFreq;
+
+  assert_param(IS_TICKFREQ(Freq));
+
+  if (uwTickFreq != Freq)
+  {
+    /* Back up uwTickFreq frequency */
+    prevTickFreq = uwTickFreq;
+
+    /* Update uwTickFreq global variable used by HAL_InitTick() */
+    uwTickFreq = Freq;
+
+    /* Apply the new tick Freq  */
+    status = HAL_InitTick(uwTickPrio);
+
+    if (status != HAL_OK)
+    {
+      /* Restore previous tick frequency */
+      uwTickFreq = prevTickFreq;
+    }
+  }
+
+  return status;
+}
+
+/**
+  * @brief Return tick frequency.
+  * @retval Tick frequency.
+  *         Value of @ref HAL_TickFreqTypeDef.
+  */
+HAL_TickFreqTypeDef HAL_GetTickFreq(void)
+{
+  return uwTickFreq;
+}
+
+/**
+  * @brief This function provides minimum delay (in milliseconds) based 
+  *        on variable incremented.
+  * @note In the default implementation , SysTick timer is the source of time base.
+  *       It is used to generate interrupts at regular time intervals where uwTick
+  *       is incremented.
+  * @note This function is declared as __weak to be overwritten in case of other
+  *       implementations in user file.
+  * @param Delay specifies the delay time length, in milliseconds.
+  * @retval None
+  */
+__weak void HAL_Delay(uint32_t Delay)
+{
+  uint32_t tickstart = HAL_GetTick();
+  uint32_t wait = Delay;
+
+  /* Add a freq to guarantee minimum wait */
+  if (wait < HAL_MAX_DELAY)
+  {
+    wait += (uint32_t)(uwTickFreq);
+  }
+
+  while((HAL_GetTick() - tickstart) < wait)
+  {
+  }
+}
+
+/**
+  * @brief Suspend Tick increment.
+  * @note In the default implementation , SysTick timer is the source of time base. It is
+  *       used to generate interrupts at regular time intervals. Once HAL_SuspendTick()
+  *       is called, the SysTick interrupt will be disabled and so Tick increment 
+  *       is suspended.
+  * @note This function is declared as __weak to be overwritten in case of other
+  *       implementations in user file.
+  * @retval None
+  */
+__weak void HAL_SuspendTick(void)
+{
+  /* Disable SysTick Interrupt */
+  SysTick->CTRL &= ~SysTick_CTRL_TICKINT_Msk;
+}
+
+/**
+  * @brief Resume Tick increment.
+  * @note In the default implementation , SysTick timer is the source of time base. It is
+  *       used to generate interrupts at regular time intervals. Once HAL_ResumeTick()
+  *       is called, the SysTick interrupt will be enabled and so Tick increment 
+  *       is resumed.
+  * @note This function is declared as __weak to be overwritten in case of other
+  *       implementations in user file.
+  * @retval None
+  */
+__weak void HAL_ResumeTick(void)
+{
+  /* Enable SysTick Interrupt */
+  SysTick->CTRL  |= SysTick_CTRL_TICKINT_Msk;
+}
+
+/**
+  * @brief  Returns the HAL revision
+  * @retval version : 0xXYZR (8bits for each decimal, R for RC)
+  */
+uint32_t HAL_GetHalVersion(void)
+{
+  return __STM32F4xx_HAL_VERSION;
+}
+
+/**
+  * @brief  Returns the device revision identifier.
+  * @retval Device revision identifier
+  */
+uint32_t HAL_GetREVID(void)
+{
+  return((DBGMCU->IDCODE) >> 16U);
+}
+
+/**
+  * @brief  Returns the device identifier.
+  * @retval Device identifier
+  */
+uint32_t HAL_GetDEVID(void)
+{
+  return((DBGMCU->IDCODE) & IDCODE_DEVID_MASK);
+}
+
+/**
+  * @brief  Enable the Debug Module during SLEEP mode
+  * @retval None
+  */
+void HAL_DBGMCU_EnableDBGSleepMode(void)
+{
+  SET_BIT(DBGMCU->CR, DBGMCU_CR_DBG_SLEEP);
+}
+
+/**
+  * @brief  Disable the Debug Module during SLEEP mode
+  * @retval None
+  */
+void HAL_DBGMCU_DisableDBGSleepMode(void)
+{
+  CLEAR_BIT(DBGMCU->CR, DBGMCU_CR_DBG_SLEEP);
+}
+
+/**
+  * @brief  Enable the Debug Module during STOP mode
+  * @retval None
+  */
+void HAL_DBGMCU_EnableDBGStopMode(void)
+{
+  SET_BIT(DBGMCU->CR, DBGMCU_CR_DBG_STOP);
+}
+
+/**
+  * @brief  Disable the Debug Module during STOP mode
+  * @retval None
+  */
+void HAL_DBGMCU_DisableDBGStopMode(void)
+{
+  CLEAR_BIT(DBGMCU->CR, DBGMCU_CR_DBG_STOP);
+}
+
+/**
+  * @brief  Enable the Debug Module during STANDBY mode
+  * @retval None
+  */
+void HAL_DBGMCU_EnableDBGStandbyMode(void)
+{
+  SET_BIT(DBGMCU->CR, DBGMCU_CR_DBG_STANDBY);
+}
+
+/**
+  * @brief  Disable the Debug Module during STANDBY mode
+  * @retval None
+  */
+void HAL_DBGMCU_DisableDBGStandbyMode(void)
+{
+  CLEAR_BIT(DBGMCU->CR, DBGMCU_CR_DBG_STANDBY);
+}
+
+/**
+  * @brief  Enables the I/O Compensation Cell.
+  * @note   The I/O compensation cell can be used only when the device supply
+  *         voltage ranges from 2.4 to 3.6 V.  
+  * @retval None
+  */
+void HAL_EnableCompensationCell(void)
+{
+  *(__IO uint32_t *)CMPCR_CMP_PD_BB = (uint32_t)ENABLE;
+}
+
+/**
+  * @brief  Power-down the I/O Compensation Cell.
+  * @note   The I/O compensation cell can be used only when the device supply
+  *         voltage ranges from 2.4 to 3.6 V.  
+  * @retval None
+  */
+void HAL_DisableCompensationCell(void)
+{
+  *(__IO uint32_t *)CMPCR_CMP_PD_BB = (uint32_t)DISABLE;
+}
+
+/**
+  * @brief  Returns first word of the unique device identifier (UID based on 96 bits)
+  * @retval Device identifier
+  */
+uint32_t HAL_GetUIDw0(void)
+{
+  return (READ_REG(*((uint32_t *)UID_BASE)));
+}
+
+/**
+  * @brief  Returns second word of the unique device identifier (UID based on 96 bits)
+  * @retval Device identifier
+  */
+uint32_t HAL_GetUIDw1(void)
+{
+  return (READ_REG(*((uint32_t *)(UID_BASE + 4U))));
+}
+
+/**
+  * @brief  Returns third word of the unique device identifier (UID based on 96 bits)
+  * @retval Device identifier
+  */
+uint32_t HAL_GetUIDw2(void)
+{
+  return (READ_REG(*((uint32_t *)(UID_BASE + 8U))));
+}
+
+#if defined(STM32F427xx) || defined(STM32F437xx) || defined(STM32F429xx)|| defined(STM32F439xx) ||\
+    defined(STM32F469xx) || defined(STM32F479xx)
+/**
+  * @brief  Enables the Internal FLASH Bank Swapping.
+  *   
+  * @note   This function can be used only for STM32F42xxx/43xxx/469xx/479xx devices. 
+  *
+  * @note   Flash Bank2 mapped at 0x08000000 (and aliased @0x00000000) 
+  *         and Flash Bank1 mapped at 0x08100000 (and aliased at 0x00100000)   
+  *
+  * @retval None
+  */
+void HAL_EnableMemorySwappingBank(void)
+{
+  *(__IO uint32_t *)UFB_MODE_BB = (uint32_t)ENABLE;
+}
+
+/**
+  * @brief  Disables the Internal FLASH Bank Swapping.
+  *   
+  * @note   This function can be used only for STM32F42xxx/43xxx/469xx/479xx devices. 
+  *
+  * @note   The default state : Flash Bank1 mapped at 0x08000000 (and aliased @0x00000000) 
+  *         and Flash Bank2 mapped at 0x08100000 (and aliased at 0x00100000) 
+  *           
+  * @retval None
+  */
+void HAL_DisableMemorySwappingBank(void)
+{
+  *(__IO uint32_t *)UFB_MODE_BB = (uint32_t)DISABLE;
+}
+#endif /* STM32F427xx || STM32F437xx || STM32F429xx || STM32F439xx || STM32F469xx || STM32F479xx */
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
+
